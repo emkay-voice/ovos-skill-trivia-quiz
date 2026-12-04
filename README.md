@@ -1,4 +1,4 @@
-# Trivia Quiz — a design document, not a working skill yet
+# <img src='icon.png' card_color='#F39C12' width='50' height='50' style='vertical-align:bottom'/> Trivia Quiz — a design document, not a working skill yet
 
 **Status: idea and architecture stage.** Deliberately NOT part of the
 `*-practice` family - a genuine category distinction, not just a

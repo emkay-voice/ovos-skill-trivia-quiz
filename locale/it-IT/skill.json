@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-skill-trivia-quiz.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-trivia-quiz",
+  "package_name": "ovos-skill-trivia-quiz",
+  "pip_spec": "ovos-skill-trivia-quiz",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Quiz di cultura generale",
+  "description": "Quiz di cultura generale - un gioco su arte, libri, musica, geografia, natura e altro, dieci domande con tre risposte ciascuna. Completamente offline.",
+  "examples": [
+    "inizia un quiz",
+    "giochiamo a quiz",
+    "trivia su arte",
+    "trivia su geografia",
+    "trivia su musica",
+    "trivia su emkay"
+  ],
+  "tags": [
+    "quiz",
+    "cultura generale",
+    "gioco",
+    "famiglia",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-trivia-quiz/main/icon.png"
+}

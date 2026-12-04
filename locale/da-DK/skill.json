@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-trivia-quiz.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-trivia-quiz",
+  "package_name": "ovos-skill-trivia-quiz",
+  "pip_spec": "ovos-skill-trivia-quiz",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Trivia Quiz",
+  "description": "Trivia Quiz - et spil om almen viden: kunst, bøger, musik, geografi, natur og meget mere, ti spørgsmål med tre svarmuligheder. Fuldstændig offline.",
+  "examples": [
+    "start en trivia quiz",
+    "lad os spille trivia",
+    "trivia om kunst",
+    "trivia om geografi",
+    "musik trivia",
+    "trivia om Emkay"
+  ],
+  "tags": [
+    "trivia",
+    "quiz",
+    "spil",
+    "almen viden",
+    "familie",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-trivia-quiz/main/icon.png"
+}

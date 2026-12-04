@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-trivia-quiz.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-trivia-quiz",
+  "package_name": "ovos-skill-trivia-quiz",
+  "pip_spec": "ovos-skill-trivia-quiz",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Trivia Quiz",
+  "description": "Trivia Quiz - een spel over algemene kennis: kunst, boeken, muziek, aardrijkskunde, natuur en meer, tien vragen met elk drie antwoorden. Volledig offline.",
+  "examples": [
+    "start een trivia quiz",
+    "laten we trivia spelen",
+    "trivia over kunst",
+    "trivia over aardrijkskunde",
+    "muziek trivia",
+    "trivia over emkay"
+  ],
+  "tags": [
+    "trivia",
+    "quiz",
+    "spel",
+    "algemene kennis",
+    "familie",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-trivia-quiz/main/icon.png"
+}

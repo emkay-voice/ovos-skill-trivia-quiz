@@ -1,0 +1,28 @@
+{
+  "skillMetadata": {
+    "sections": [
+      {
+        "name": "Game",
+        "fields": [
+          {
+            "name": "questions_per_round",
+            "type": "number",
+            "label": "Questions per round",
+            "value": "10"
+          }
+        ]
+      },
+      {
+        "name": "Screen",
+        "fields": [
+          {
+            "name": "show_pictures",
+            "type": "checkbox",
+            "label": "Show the questions on the screen",
+            "value": "true"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{"utterance": "comença un qüestionari", "lang": "ca-ES", "skill_id": "ovos-skill-trivia-quiz.emkay-voice", "intent_label": "play"}
+{"utterance": "juguem al trivial", "lang": "ca-ES", "skill_id": "ovos-skill-trivia-quiz.emkay-voice", "intent_label": "play"}
+{"utterance": "trivial d'art", "lang": "ca-ES", "skill_id": "ovos-skill-trivia-quiz.emkay-voice", "intent_label": "play_category"}
+{"utterance": "trivial de geografia", "lang": "ca-ES", "skill_id": "ovos-skill-trivia-quiz.emkay-voice", "intent_label": "play_category"}
+{"utterance": "trivial de música", "lang": "ca-ES", "skill_id": "ovos-skill-trivia-quiz.emkay-voice", "intent_label": "play_category"}
+{"utterance": "trivial d'emkay", "lang": "ca-ES", "skill_id": "ovos-skill-trivia-quiz.emkay-voice", "intent_label": "play_category"}

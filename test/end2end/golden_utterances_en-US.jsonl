@@ -1,0 +1,6 @@
+{"utterance": "start a trivia quiz", "lang": "en-US", "skill_id": "ovos-skill-trivia-quiz.emkay-voice", "intent_label": "play"}
+{"utterance": "let's play trivia", "lang": "en-US", "skill_id": "ovos-skill-trivia-quiz.emkay-voice", "intent_label": "play"}
+{"utterance": "quiz me on art trivia", "lang": "en-US", "skill_id": "ovos-skill-trivia-quiz.emkay-voice", "intent_label": "play_category"}
+{"utterance": "quiz me on geography trivia", "lang": "en-US", "skill_id": "ovos-skill-trivia-quiz.emkay-voice", "intent_label": "play_category"}
+{"utterance": "music trivia", "lang": "en-US", "skill_id": "ovos-skill-trivia-quiz.emkay-voice", "intent_label": "play_category"}
+{"utterance": "trivia about emkay", "lang": "en-US", "skill_id": "ovos-skill-trivia-quiz.emkay-voice", "intent_label": "play_category"}

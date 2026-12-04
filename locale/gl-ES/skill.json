@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-trivia-quiz.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-trivia-quiz",
+  "package_name": "ovos-skill-trivia-quiz",
+  "pip_spec": "ovos-skill-trivia-quiz",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Trivial",
+  "description": "Trivial - un xogo de cultura xeral: arte, libros, música, xeografía, natureza e máis, dez preguntas con tres opcións cada unha. Totalmente sen conexión.",
+  "examples": [
+    "comeza un cuestionario",
+    "xoguemos ao trivial",
+    "trivial de arte",
+    "trivial de xeografía",
+    "trivial de música",
+    "trivial de emkay"
+  ],
+  "tags": [
+    "trivial",
+    "cuestionario",
+    "xogo",
+    "cultura xeral",
+    "familia",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-trivia-quiz/main/icon.png"
+}

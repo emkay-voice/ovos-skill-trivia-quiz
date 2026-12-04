@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-trivia-quiz.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-trivia-quiz",
+  "package_name": "ovos-skill-trivia-quiz",
+  "pip_spec": "ovos-skill-trivia-quiz",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Trivia-Quiz",
+  "description": "Trivia-Quiz - ein Spiel rund ums Allgemeinwissen: Kunst, Bücher, Musik, Geografie, Natur und mehr, zehn Fragen mit je drei Antworten. Komplett offline.",
+  "examples": [
+    "starte ein trivia quiz",
+    "lass uns trivia spielen",
+    "trivia über kunst",
+    "trivia über geografie",
+    "musik trivia",
+    "trivia über emkay"
+  ],
+  "tags": [
+    "trivia",
+    "quiz",
+    "spiel",
+    "allgemeinwissen",
+    "familie",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-trivia-quiz/main/icon.png"
+}

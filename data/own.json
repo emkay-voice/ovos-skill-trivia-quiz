@@ -1,0 +1,2885 @@
+{
+ "about": "Our own questions, written for this skill (Apache-2.0). The right option is first; the skill shuffles them.",
+ "questions": [
+  {
+   "id": "octopus_hearts",
+   "category": "nature",
+   "question": {
+    "en-US": "How many hearts does an octopus have?",
+    "da-DK": "Hvor mange hjerter har en blæksprutte med otte arme?",
+    "de-DE": "Wie viele Herzen hat ein Oktopus?",
+    "es-ES": "¿Cuántos corazones tiene un pulpo?",
+    "fr-FR": "Combien de cœurs a une pieuvre ?",
+    "it-IT": "Quanti cuori ha un polpo?",
+    "nl-NL": "Hoeveel harten heeft een octopus?",
+    "pt-BR": "Quantos corações tem um polvo?",
+    "pt-PT": "Quantos corações tem um polvo?",
+    "ca-ES": "Quants cors té un pop?",
+    "gl-ES": "Cantos corazóns ten un polbo?",
+    "eu-ES": "Zenbat bihotz ditu olagarro batek?"
+   },
+   "options": {
+    "en-US": [
+     "3",
+     "1",
+     "8"
+    ],
+    "da-DK": [
+     "3",
+     "1",
+     "8"
+    ],
+    "de-DE": [
+     "3",
+     "1",
+     "8"
+    ],
+    "es-ES": [
+     "3",
+     "1",
+     "8"
+    ],
+    "fr-FR": [
+     "3",
+     "1",
+     "8"
+    ],
+    "it-IT": [
+     "3",
+     "1",
+     "8"
+    ],
+    "nl-NL": [
+     "3",
+     "1",
+     "8"
+    ],
+    "pt-BR": [
+     "3",
+     "1",
+     "8"
+    ],
+    "pt-PT": [
+     "3",
+     "1",
+     "8"
+    ],
+    "ca-ES": [
+     "3",
+     "1",
+     "8"
+    ],
+    "gl-ES": [
+     "3",
+     "1",
+     "8"
+    ],
+    "eu-ES": [
+     "3",
+     "1",
+     "8"
+    ]
+   }
+  },
+  {
+   "id": "bat_flies",
+   "category": "nature",
+   "question": {
+    "en-US": "Which is the only mammal that can really fly?",
+    "da-DK": "Hvilket pattedyr er det eneste, der rigtigt kan flyve?",
+    "de-DE": "Welches Säugetier ist das einzige, das richtig fliegen kann?",
+    "es-ES": "¿Cuál es el único mamífero que puede volar de verdad?",
+    "fr-FR": "Quel est le seul mammifère qui sait vraiment voler ?",
+    "it-IT": "Qual è l'unico mammifero che sa volare davvero?",
+    "nl-NL": "Welk zoogdier is het enige dat echt kan vliegen?",
+    "pt-BR": "Qual é o único mamífero que realmente voa?",
+    "pt-PT": "Qual é o único mamífero que voa a sério?",
+    "ca-ES": "Quin és l'únic mamífer que pot volar de debò?",
+    "gl-ES": "Cal é o único mamífero que pode voar de verdade?",
+    "eu-ES": "Zein da benetan hegan egin dezakeen ugaztun bakarra?"
+   },
+   "options": {
+    "en-US": [
+     "the bat",
+     "the flying squirrel",
+     "the penguin"
+    ],
+    "da-DK": [
+     "flagermusen",
+     "flyveegernet",
+     "pingvinen"
+    ],
+    "de-DE": [
+     "die Fledermaus",
+     "das Gleithörnchen",
+     "der Pinguin"
+    ],
+    "es-ES": [
+     "el murciélago",
+     "la ardilla voladora",
+     "el pingüino"
+    ],
+    "fr-FR": [
+     "la chauve-souris",
+     "l'écureuil volant",
+     "le manchot"
+    ],
+    "it-IT": [
+     "il pipistrello",
+     "lo scoiattolo volante",
+     "il pinguino"
+    ],
+    "nl-NL": [
+     "de vleermuis",
+     "de vliegende eekhoorn",
+     "de pinguïn"
+    ],
+    "pt-BR": [
+     "o morcego",
+     "o esquilo-voador",
+     "o pinguim"
+    ],
+    "pt-PT": [
+     "o morcego",
+     "o esquilo-voador",
+     "o pinguim"
+    ],
+    "ca-ES": [
+     "el ratpenat",
+     "l'esquirol volador",
+     "el pingüí"
+    ],
+    "gl-ES": [
+     "o morcego",
+     "o esquío voador",
+     "o pingüín"
+    ],
+    "eu-ES": [
+     "saguzarra",
+     "katagorri hegalaria",
+     "pinguinoa"
+    ]
+   }
+  },
+  {
+   "id": "spider_legs",
+   "category": "nature",
+   "question": {
+    "en-US": "How many legs does a spider have?",
+    "da-DK": "Hvor mange ben har en edderkop?",
+    "de-DE": "Wie viele Beine hat eine Spinne?",
+    "es-ES": "¿Cuántas patas tiene una araña?",
+    "fr-FR": "Combien de pattes a une araignée ?",
+    "it-IT": "Quante zampe ha un ragno?",
+    "nl-NL": "Hoeveel poten heeft een spin?",
+    "pt-BR": "Quantas patas tem uma aranha?",
+    "pt-PT": "Quantas patas tem uma aranha?",
+    "ca-ES": "Quantes potes té una aranya?",
+    "gl-ES": "Cantas patas ten unha araña?",
+    "eu-ES": "Zenbat hanka ditu armiarma batek?"
+   },
+   "options": {
+    "en-US": [
+     "8",
+     "6",
+     "10"
+    ],
+    "da-DK": [
+     "8",
+     "6",
+     "10"
+    ],
+    "de-DE": [
+     "8",
+     "6",
+     "10"
+    ],
+    "es-ES": [
+     "8",
+     "6",
+     "10"
+    ],
+    "fr-FR": [
+     "8",
+     "6",
+     "10"
+    ],
+    "it-IT": [
+     "8",
+     "6",
+     "10"
+    ],
+    "nl-NL": [
+     "8",
+     "6",
+     "10"
+    ],
+    "pt-BR": [
+     "8",
+     "6",
+     "10"
+    ],
+    "pt-PT": [
+     "8",
+     "6",
+     "10"
+    ],
+    "ca-ES": [
+     "8",
+     "6",
+     "10"
+    ],
+    "gl-ES": [
+     "8",
+     "6",
+     "10"
+    ],
+    "eu-ES": [
+     "8",
+     "6",
+     "10"
+    ]
+   }
+  },
+  {
+   "id": "insect_legs",
+   "category": "nature",
+   "question": {
+    "en-US": "How many legs does an insect have?",
+    "da-DK": "Hvor mange ben har et insekt?",
+    "de-DE": "Wie viele Beine hat ein Insekt?",
+    "es-ES": "¿Cuántas patas tiene un insecto?",
+    "fr-FR": "Combien de pattes a un insecte ?",
+    "it-IT": "Quante zampe ha un insetto?",
+    "nl-NL": "Hoeveel poten heeft een insect?",
+    "pt-BR": "Quantas patas tem um inseto?",
+    "pt-PT": "Quantas patas tem um inseto?",
+    "ca-ES": "Quantes potes té un insecte?",
+    "gl-ES": "Cantas patas ten un insecto?",
+    "eu-ES": "Zenbat hanka ditu intsektu batek?"
+   },
+   "options": {
+    "en-US": [
+     "6",
+     "8",
+     "4"
+    ],
+    "da-DK": [
+     "6",
+     "8",
+     "4"
+    ],
+    "de-DE": [
+     "6",
+     "8",
+     "4"
+    ],
+    "es-ES": [
+     "6",
+     "8",
+     "4"
+    ],
+    "fr-FR": [
+     "6",
+     "8",
+     "4"
+    ],
+    "it-IT": [
+     "6",
+     "8",
+     "4"
+    ],
+    "nl-NL": [
+     "6",
+     "8",
+     "4"
+    ],
+    "pt-BR": [
+     "6",
+     "8",
+     "4"
+    ],
+    "pt-PT": [
+     "6",
+     "8",
+     "4"
+    ],
+    "ca-ES": [
+     "6",
+     "8",
+     "4"
+    ],
+    "gl-ES": [
+     "6",
+     "8",
+     "4"
+    ],
+    "eu-ES": [
+     "6",
+     "8",
+     "4"
+    ]
+   }
+  },
+  {
+   "id": "polar_bear_skin",
+   "category": "nature",
+   "question": {
+    "en-US": "What colour is a polar bear's skin under its fur?",
+    "da-DK": "Hvilken farve har isbjørnens hud under pelsen?",
+    "de-DE": "Welche Farbe hat die Haut eines Eisbären unter dem Fell?",
+    "es-ES": "¿De qué color es la piel del oso polar bajo el pelo?",
+    "fr-FR": "De quelle couleur est la peau de l'ours polaire sous sa fourrure ?",
+    "it-IT": "Di che colore è la pelle dell'orso polare sotto la pelliccia?",
+    "nl-NL": "Welke kleur heeft de huid van een ijsbeer onder de vacht?",
+    "pt-BR": "De que cor é a pele do urso-polar debaixo do pelo?",
+    "pt-PT": "De que cor é a pele do urso-polar debaixo do pelo?",
+    "ca-ES": "De quin color és la pell de l'ós polar sota el pelatge?",
+    "gl-ES": "De que cor é a pel do oso polar debaixo do pelo?",
+    "eu-ES": "Zer kolore du hartz zuriaren larruak ilearen azpian?"
+   },
+   "options": {
+    "en-US": [
+     "black",
+     "white",
+     "pink"
+    ],
+    "da-DK": [
+     "sort",
+     "hvid",
+     "lyserød"
+    ],
+    "de-DE": [
+     "schwarz",
+     "weiß",
+     "rosa"
+    ],
+    "es-ES": [
+     "negra",
+     "blanca",
+     "rosa"
+    ],
+    "fr-FR": [
+     "noire",
+     "blanche",
+     "rose"
+    ],
+    "it-IT": [
+     "nera",
+     "bianca",
+     "rosa"
+    ],
+    "nl-NL": [
+     "zwart",
+     "wit",
+     "roze"
+    ],
+    "pt-BR": [
+     "preta",
+     "branca",
+     "rosa"
+    ],
+    "pt-PT": [
+     "preta",
+     "branca",
+     "cor-de-rosa"
+    ],
+    "ca-ES": [
+     "negra",
+     "blanca",
+     "rosa"
+    ],
+    "gl-ES": [
+     "negra",
+     "branca",
+     "rosa"
+    ],
+    "eu-ES": [
+     "beltza",
+     "zuria",
+     "arrosa"
+    ]
+   }
+  },
+  {
+   "id": "largest_animal",
+   "category": "nature",
+   "question": {
+    "en-US": "Which is the largest animal that has ever lived?",
+    "da-DK": "Hvilket dyr er det største, der nogensinde har levet?",
+    "de-DE": "Welches ist das größte Tier, das je gelebt hat?",
+    "es-ES": "¿Cuál es el animal más grande que ha existido?",
+    "fr-FR": "Quel est le plus grand animal ayant jamais vécu ?",
+    "it-IT": "Qual è l'animale più grande mai esistito?",
+    "nl-NL": "Wat is het grootste dier dat ooit heeft geleefd?",
+    "pt-BR": "Qual é o maior animal que já existiu?",
+    "pt-PT": "Qual é o maior animal que alguma vez existiu?",
+    "ca-ES": "Quin és l'animal més gran que ha existit mai?",
+    "gl-ES": "Cal é o animal máis grande que existiu nunca?",
+    "eu-ES": "Zein da inoiz bizi izan den animaliarik handiena?"
+   },
+   "options": {
+    "en-US": [
+     "the blue whale",
+     "the African elephant",
+     "Tyrannosaurus rex"
+    ],
+    "da-DK": [
+     "blåhvalen",
+     "den afrikanske elefant",
+     "Tyrannosaurus rex"
+    ],
+    "de-DE": [
+     "der Blauwal",
+     "der Afrikanische Elefant",
+     "Tyrannosaurus rex"
+    ],
+    "es-ES": [
+     "la ballena azul",
+     "el elefante africano",
+     "el Tyrannosaurus rex"
+    ],
+    "fr-FR": [
+     "la baleine bleue",
+     "l'éléphant d'Afrique",
+     "le tyrannosaure"
+    ],
+    "it-IT": [
+     "la balenottera azzurra",
+     "l'elefante africano",
+     "il tirannosauro"
+    ],
+    "nl-NL": [
+     "de blauwe vinvis",
+     "de Afrikaanse olifant",
+     "Tyrannosaurus rex"
+    ],
+    "pt-BR": [
+     "a baleia-azul",
+     "o elefante-africano",
+     "o tiranossauro"
+    ],
+    "pt-PT": [
+     "a baleia-azul",
+     "o elefante-africano",
+     "o tiranossauro"
+    ],
+    "ca-ES": [
+     "la balena blava",
+     "l'elefant africà",
+     "el tiranosaure"
+    ],
+    "gl-ES": [
+     "a balea azul",
+     "o elefante africano",
+     "o tiranosauro"
+    ],
+    "eu-ES": [
+     "balea urdina",
+     "Afrikako elefantea",
+     "tiranosauroa"
+    ]
+   }
+  },
+  {
+   "id": "ostrich_egg",
+   "category": "nature",
+   "question": {
+    "en-US": "Which bird lays the biggest eggs?",
+    "da-DK": "Hvilken fugl lægger de største æg?",
+    "de-DE": "Welcher Vogel legt die größten Eier?",
+    "es-ES": "¿Qué ave pone los huevos más grandes?",
+    "fr-FR": "Quel oiseau pond les plus gros œufs ?",
+    "it-IT": "Quale uccello depone le uova più grandi?",
+    "nl-NL": "Welke vogel legt de grootste eieren?",
+    "pt-BR": "Qual ave põe os maiores ovos?",
+    "pt-PT": "Qual ave põe os maiores ovos?",
+    "ca-ES": "Quin ocell pon els ous més grossos?",
+    "gl-ES": "Que ave pon os ovos máis grandes?",
+    "eu-ES": "Zein hegaztik erruten ditu arrautzarik handienak?"
+   },
+   "options": {
+    "en-US": [
+     "the ostrich",
+     "the eagle",
+     "the swan"
+    ],
+    "da-DK": [
+     "strudsen",
+     "ørnen",
+     "svanen"
+    ],
+    "de-DE": [
+     "der Strauß",
+     "der Adler",
+     "der Schwan"
+    ],
+    "es-ES": [
+     "el avestruz",
+     "el águila",
+     "el cisne"
+    ],
+    "fr-FR": [
+     "l'autruche",
+     "l'aigle",
+     "le cygne"
+    ],
+    "it-IT": [
+     "lo struzzo",
+     "l'aquila",
+     "il cigno"
+    ],
+    "nl-NL": [
+     "de struisvogel",
+     "de adelaar",
+     "de zwaan"
+    ],
+    "pt-BR": [
+     "o avestruz",
+     "a águia",
+     "o cisne"
+    ],
+    "pt-PT": [
+     "a avestruz",
+     "a águia",
+     "o cisne"
+    ],
+    "ca-ES": [
+     "l'estruç",
+     "l'àguila",
+     "el cigne"
+    ],
+    "gl-ES": [
+     "o avestruz",
+     "a aguia",
+     "o cisne"
+    ],
+    "eu-ES": [
+     "ostruka",
+     "arranoa",
+     "beltxarga"
+    ]
+   }
+  },
+  {
+   "id": "whale_is_mammal",
+   "category": "nature",
+   "question": {
+    "en-US": "What kind of animal is a whale?",
+    "da-DK": "Hvad slags dyr er en hval?",
+    "de-DE": "Was für ein Tier ist ein Wal?",
+    "es-ES": "¿Qué tipo de animal es una ballena?",
+    "fr-FR": "Quel genre d'animal est une baleine ?",
+    "it-IT": "Che tipo di animale è una balena?",
+    "nl-NL": "Wat voor dier is een walvis?",
+    "pt-BR": "Que tipo de animal é uma baleia?",
+    "pt-PT": "Que tipo de animal é uma baleia?",
+    "ca-ES": "Quina mena d'animal és una balena?",
+    "gl-ES": "Que tipo de animal é unha balea?",
+    "eu-ES": "Zer animalia mota da balea?"
+   },
+   "options": {
+    "en-US": [
+     "a mammal",
+     "a fish",
+     "a reptile"
+    ],
+    "da-DK": [
+     "et pattedyr",
+     "en fisk",
+     "et krybdyr"
+    ],
+    "de-DE": [
+     "ein Säugetier",
+     "ein Fisch",
+     "ein Reptil"
+    ],
+    "es-ES": [
+     "un mamífero",
+     "un pez",
+     "un reptil"
+    ],
+    "fr-FR": [
+     "un mammifère",
+     "un poisson",
+     "un reptile"
+    ],
+    "it-IT": [
+     "un mammifero",
+     "un pesce",
+     "un rettile"
+    ],
+    "nl-NL": [
+     "een zoogdier",
+     "een vis",
+     "een reptiel"
+    ],
+    "pt-BR": [
+     "um mamífero",
+     "um peixe",
+     "um réptil"
+    ],
+    "pt-PT": [
+     "um mamífero",
+     "um peixe",
+     "um réptil"
+    ],
+    "ca-ES": [
+     "un mamífer",
+     "un peix",
+     "un rèptil"
+    ],
+    "gl-ES": [
+     "un mamífero",
+     "un peixe",
+     "un réptil"
+    ],
+    "eu-ES": [
+     "ugaztuna",
+     "arraina",
+     "narrastia"
+    ]
+   }
+  },
+  {
+   "id": "penguin_is_bird",
+   "category": "nature",
+   "question": {
+    "en-US": "What kind of animal is a penguin?",
+    "da-DK": "Hvad slags dyr er en pingvin?",
+    "de-DE": "Was für ein Tier ist ein Pinguin?",
+    "es-ES": "¿Qué tipo de animal es un pingüino?",
+    "fr-FR": "Quel genre d'animal est un manchot ?",
+    "it-IT": "Che tipo di animale è un pinguino?",
+    "nl-NL": "Wat voor dier is een pinguïn?",
+    "pt-BR": "Que tipo de animal é um pinguim?",
+    "pt-PT": "Que tipo de animal é um pinguim?",
+    "ca-ES": "Quina mena d'animal és un pingüí?",
+    "gl-ES": "Que tipo de animal é un pingüín?",
+    "eu-ES": "Zer animalia mota da pinguinoa?"
+   },
+   "options": {
+    "en-US": [
+     "a bird",
+     "a mammal",
+     "a fish"
+    ],
+    "da-DK": [
+     "en fugl",
+     "et pattedyr",
+     "en fisk"
+    ],
+    "de-DE": [
+     "ein Vogel",
+     "ein Säugetier",
+     "ein Fisch"
+    ],
+    "es-ES": [
+     "un ave",
+     "un mamífero",
+     "un pez"
+    ],
+    "fr-FR": [
+     "un oiseau",
+     "un mammifère",
+     "un poisson"
+    ],
+    "it-IT": [
+     "un uccello",
+     "un mammifero",
+     "un pesce"
+    ],
+    "nl-NL": [
+     "een vogel",
+     "een zoogdier",
+     "een vis"
+    ],
+    "pt-BR": [
+     "uma ave",
+     "um mamífero",
+     "um peixe"
+    ],
+    "pt-PT": [
+     "uma ave",
+     "um mamífero",
+     "um peixe"
+    ],
+    "ca-ES": [
+     "un ocell",
+     "un mamífer",
+     "un peix"
+    ],
+    "gl-ES": [
+     "unha ave",
+     "un mamífero",
+     "un peixe"
+    ],
+    "eu-ES": [
+     "hegaztia",
+     "ugaztuna",
+     "arraina"
+    ]
+   }
+  },
+  {
+   "id": "seahorse_is_fish",
+   "category": "nature",
+   "question": {
+    "en-US": "What kind of animal is a seahorse?",
+    "da-DK": "Hvad slags dyr er en søhest?",
+    "de-DE": "Was für ein Tier ist ein Seepferdchen?",
+    "es-ES": "¿Qué tipo de animal es un caballito de mar?",
+    "fr-FR": "Quel genre d'animal est un hippocampe ?",
+    "it-IT": "Che tipo di animale è un cavalluccio marino?",
+    "nl-NL": "Wat voor dier is een zeepaardje?",
+    "pt-BR": "Que tipo de animal é um cavalo-marinho?",
+    "pt-PT": "Que tipo de animal é um cavalo-marinho?",
+    "ca-ES": "Quina mena d'animal és un cavallet de mar?",
+    "gl-ES": "Que tipo de animal é un cabaliño de mar?",
+    "eu-ES": "Zer animalia mota da itsas zalditxoa?"
+   },
+   "options": {
+    "en-US": [
+     "a fish",
+     "a mammal",
+     "an insect"
+    ],
+    "da-DK": [
+     "en fisk",
+     "et pattedyr",
+     "et insekt"
+    ],
+    "de-DE": [
+     "ein Fisch",
+     "ein Säugetier",
+     "ein Insekt"
+    ],
+    "es-ES": [
+     "un pez",
+     "un mamífero",
+     "un insecto"
+    ],
+    "fr-FR": [
+     "un poisson",
+     "un mammifère",
+     "un insecte"
+    ],
+    "it-IT": [
+     "un pesce",
+     "un mammifero",
+     "un insetto"
+    ],
+    "nl-NL": [
+     "een vis",
+     "een zoogdier",
+     "een insect"
+    ],
+    "pt-BR": [
+     "um peixe",
+     "um mamífero",
+     "um inseto"
+    ],
+    "pt-PT": [
+     "um peixe",
+     "um mamífero",
+     "um inseto"
+    ],
+    "ca-ES": [
+     "un peix",
+     "un mamífer",
+     "un insecte"
+    ],
+    "gl-ES": [
+     "un peixe",
+     "un mamífero",
+     "un insecto"
+    ],
+    "eu-ES": [
+     "arraina",
+     "ugaztuna",
+     "intsektua"
+    ]
+   }
+  },
+  {
+   "id": "plants_take_in",
+   "category": "nature",
+   "question": {
+    "en-US": "Which gas do plants take in from the air to grow?",
+    "da-DK": "Hvilken luftart optager planter fra luften for at vokse?",
+    "de-DE": "Welches Gas nehmen Pflanzen aus der Luft auf, um zu wachsen?",
+    "es-ES": "¿Qué gas toman las plantas del aire para crecer?",
+    "fr-FR": "Quel gaz les plantes prennent-elles dans l'air pour pousser ?",
+    "it-IT": "Quale gas assorbono le piante dall'aria per crescere?",
+    "nl-NL": "Welk gas halen planten uit de lucht om te groeien?",
+    "pt-BR": "Que gás as plantas tiram do ar para crescer?",
+    "pt-PT": "Que gás as plantas retiram do ar para crescer?",
+    "ca-ES": "Quin gas prenen les plantes de l'aire per créixer?",
+    "gl-ES": "Que gas toman as plantas do aire para medrar?",
+    "eu-ES": "Zein gas hartzen dute landareek airetik hazteko?"
+   },
+   "options": {
+    "en-US": [
+     "carbon dioxide",
+     "oxygen",
+     "helium"
+    ],
+    "da-DK": [
+     "kuldioxid",
+     "ilt",
+     "helium"
+    ],
+    "de-DE": [
+     "Kohlendioxid",
+     "Sauerstoff",
+     "Helium"
+    ],
+    "es-ES": [
+     "dióxido de carbono",
+     "oxígeno",
+     "helio"
+    ],
+    "fr-FR": [
+     "le dioxyde de carbone",
+     "l'oxygène",
+     "l'hélium"
+    ],
+    "it-IT": [
+     "l'anidride carbonica",
+     "l'ossigeno",
+     "l'elio"
+    ],
+    "nl-NL": [
+     "koolstofdioxide",
+     "zuurstof",
+     "helium"
+    ],
+    "pt-BR": [
+     "gás carbônico",
+     "oxigênio",
+     "hélio"
+    ],
+    "pt-PT": [
+     "dióxido de carbono",
+     "oxigénio",
+     "hélio"
+    ],
+    "ca-ES": [
+     "diòxid de carboni",
+     "oxigen",
+     "heli"
+    ],
+    "gl-ES": [
+     "dióxido de carbono",
+     "osíxeno",
+     "helio"
+    ],
+    "eu-ES": [
+     "karbono dioxidoa",
+     "oxigenoa",
+     "helioa"
+    ]
+   }
+  },
+  {
+   "id": "bones_adult",
+   "category": "nature",
+   "question": {
+    "en-US": "About how many bones does a grown-up have?",
+    "da-DK": "Cirka hvor mange knogler har et voksent menneske?",
+    "de-DE": "Etwa wie viele Knochen hat ein erwachsener Mensch?",
+    "es-ES": "¿Unos cuántos huesos tiene una persona adulta?",
+    "fr-FR": "Environ combien d'os a un adulte ?",
+    "it-IT": "Circa quante ossa ha un adulto?",
+    "nl-NL": "Ongeveer hoeveel botten heeft een volwassene?",
+    "pt-BR": "Mais ou menos quantos ossos tem um adulto?",
+    "pt-PT": "Mais ou menos quantos ossos tem um adulto?",
+    "ca-ES": "Uns quants ossos té una persona adulta?",
+    "gl-ES": "Arredor de cantos ósos ten unha persoa adulta?",
+    "eu-ES": "Gutxi gorabehera zenbat hezur ditu heldu batek?"
+   },
+   "options": {
+    "en-US": [
+     "206",
+     "106",
+     "306"
+    ],
+    "da-DK": [
+     "206",
+     "106",
+     "306"
+    ],
+    "de-DE": [
+     "206",
+     "106",
+     "306"
+    ],
+    "es-ES": [
+     "206",
+     "106",
+     "306"
+    ],
+    "fr-FR": [
+     "206",
+     "106",
+     "306"
+    ],
+    "it-IT": [
+     "206",
+     "106",
+     "306"
+    ],
+    "nl-NL": [
+     "206",
+     "106",
+     "306"
+    ],
+    "pt-BR": [
+     "206",
+     "106",
+     "306"
+    ],
+    "pt-PT": [
+     "206",
+     "106",
+     "306"
+    ],
+    "ca-ES": [
+     "206",
+     "106",
+     "306"
+    ],
+    "gl-ES": [
+     "206",
+     "106",
+     "306"
+    ],
+    "eu-ES": [
+     "206",
+     "106",
+     "306"
+    ]
+   }
+  },
+  {
+   "id": "largest_organ",
+   "category": "nature",
+   "question": {
+    "en-US": "What is the biggest organ of the human body?",
+    "da-DK": "Hvad er menneskekroppens største organ?",
+    "de-DE": "Was ist das größte Organ des menschlichen Körpers?",
+    "es-ES": "¿Cuál es el órgano más grande del cuerpo humano?",
+    "fr-FR": "Quel est le plus grand organe du corps humain ?",
+    "it-IT": "Qual è l'organo più grande del corpo umano?",
+    "nl-NL": "Wat is het grootste orgaan van het menselijk lichaam?",
+    "pt-BR": "Qual é o maior órgão do corpo humano?",
+    "pt-PT": "Qual é o maior órgão do corpo humano?",
+    "ca-ES": "Quin és l'òrgan més gran del cos humà?",
+    "gl-ES": "Cal é o órgano máis grande do corpo humano?",
+    "eu-ES": "Zein da giza gorputzeko organorik handiena?"
+   },
+   "options": {
+    "en-US": [
+     "the skin",
+     "the liver",
+     "the brain"
+    ],
+    "da-DK": [
+     "huden",
+     "leveren",
+     "hjernen"
+    ],
+    "de-DE": [
+     "die Haut",
+     "die Leber",
+     "das Gehirn"
+    ],
+    "es-ES": [
+     "la piel",
+     "el hígado",
+     "el cerebro"
+    ],
+    "fr-FR": [
+     "la peau",
+     "le foie",
+     "le cerveau"
+    ],
+    "it-IT": [
+     "la pelle",
+     "il fegato",
+     "il cervello"
+    ],
+    "nl-NL": [
+     "de huid",
+     "de lever",
+     "de hersenen"
+    ],
+    "pt-BR": [
+     "a pele",
+     "o fígado",
+     "o cérebro"
+    ],
+    "pt-PT": [
+     "a pele",
+     "o fígado",
+     "o cérebro"
+    ],
+    "ca-ES": [
+     "la pell",
+     "el fetge",
+     "el cervell"
+    ],
+    "gl-ES": [
+     "a pel",
+     "o fígado",
+     "o cerebro"
+    ],
+    "eu-ES": [
+     "azala",
+     "gibela",
+     "garuna"
+    ]
+   }
+  },
+  {
+   "id": "hardest",
+   "category": "nature",
+   "question": {
+    "en-US": "Which is the hardest material found in nature?",
+    "da-DK": "Hvilket materiale er det hårdeste, der findes i naturen?",
+    "de-DE": "Welches ist das härteste Material in der Natur?",
+    "es-ES": "¿Cuál es el material natural más duro?",
+    "fr-FR": "Quel est le matériau naturel le plus dur ?",
+    "it-IT": "Qual è il materiale naturale più duro?",
+    "nl-NL": "Wat is het hardste materiaal dat in de natuur voorkomt?",
+    "pt-BR": "Qual é o material natural mais duro?",
+    "pt-PT": "Qual é o material natural mais duro?",
+    "ca-ES": "Quin és el material natural més dur?",
+    "gl-ES": "Cal é o material natural máis duro?",
+    "eu-ES": "Zein da naturako materialik gogorrena?"
+   },
+   "options": {
+    "en-US": [
+     "diamond",
+     "gold",
+     "iron"
+    ],
+    "da-DK": [
+     "diamant",
+     "guld",
+     "jern"
+    ],
+    "de-DE": [
+     "Diamant",
+     "Gold",
+     "Eisen"
+    ],
+    "es-ES": [
+     "el diamante",
+     "el oro",
+     "el hierro"
+    ],
+    "fr-FR": [
+     "le diamant",
+     "l'or",
+     "le fer"
+    ],
+    "it-IT": [
+     "il diamante",
+     "l'oro",
+     "il ferro"
+    ],
+    "nl-NL": [
+     "diamant",
+     "goud",
+     "ijzer"
+    ],
+    "pt-BR": [
+     "o diamante",
+     "o ouro",
+     "o ferro"
+    ],
+    "pt-PT": [
+     "o diamante",
+     "o ouro",
+     "o ferro"
+    ],
+    "ca-ES": [
+     "el diamant",
+     "l'or",
+     "el ferro"
+    ],
+    "gl-ES": [
+     "o diamante",
+     "o ouro",
+     "o ferro"
+    ],
+    "eu-ES": [
+     "diamantea",
+     "urrea",
+     "burdina"
+    ]
+   }
+  },
+  {
+   "id": "sunlight_time",
+   "category": "nature",
+   "question": {
+    "en-US": "About how long does sunlight take to reach the Earth?",
+    "da-DK": "Cirka hvor lang tid tager det sollyset at nå Jorden?",
+    "de-DE": "Etwa wie lange braucht das Sonnenlicht bis zur Erde?",
+    "es-ES": "¿Más o menos cuánto tarda la luz del sol en llegar a la Tierra?",
+    "fr-FR": "Combien de temps environ met la lumière du soleil pour atteindre la Terre ?",
+    "it-IT": "Circa quanto ci mette la luce del sole ad arrivare sulla Terra?",
+    "nl-NL": "Hoe lang doet zonlicht er ongeveer over om de aarde te bereiken?",
+    "pt-BR": "Mais ou menos quanto tempo a luz do sol leva para chegar à Terra?",
+    "pt-PT": "Mais ou menos quanto tempo demora a luz do sol a chegar à Terra?",
+    "ca-ES": "Més o menys quant triga la llum del sol a arribar a la Terra?",
+    "gl-ES": "Máis ou menos canto tarda a luz do sol en chegar á Terra?",
+    "eu-ES": "Gutxi gorabehera zenbat behar du eguzkiaren argiak Lurrera iristeko?"
+   },
+   "options": {
+    "en-US": [
+     "8 minutes",
+     "8 seconds",
+     "8 hours"
+    ],
+    "da-DK": [
+     "8 minutter",
+     "8 sekunder",
+     "8 timer"
+    ],
+    "de-DE": [
+     "8 Minuten",
+     "8 Sekunden",
+     "8 Stunden"
+    ],
+    "es-ES": [
+     "8 minutos",
+     "8 segundos",
+     "8 horas"
+    ],
+    "fr-FR": [
+     "8 minutes",
+     "8 secondes",
+     "8 heures"
+    ],
+    "it-IT": [
+     "8 minuti",
+     "8 secondi",
+     "8 ore"
+    ],
+    "nl-NL": [
+     "8 minuten",
+     "8 seconden",
+     "8 uur"
+    ],
+    "pt-BR": [
+     "8 minutos",
+     "8 segundos",
+     "8 horas"
+    ],
+    "pt-PT": [
+     "8 minutos",
+     "8 segundos",
+     "8 horas"
+    ],
+    "ca-ES": [
+     "8 minuts",
+     "8 segons",
+     "8 hores"
+    ],
+    "gl-ES": [
+     "8 minutos",
+     "8 segundos",
+     "8 horas"
+    ],
+    "eu-ES": [
+     "8 minutu",
+     "8 segundo",
+     "8 ordu"
+    ]
+   }
+  },
+  {
+   "id": "largest_ocean",
+   "category": "geography",
+   "question": {
+    "en-US": "Which is the largest ocean?",
+    "da-DK": "Hvilket hav er det største?",
+    "de-DE": "Welcher ist der größte Ozean?",
+    "es-ES": "¿Cuál es el océano más grande?",
+    "fr-FR": "Quel est le plus grand océan ?",
+    "it-IT": "Qual è l'oceano più grande?",
+    "nl-NL": "Wat is de grootste oceaan?",
+    "pt-BR": "Qual é o maior oceano?",
+    "pt-PT": "Qual é o maior oceano?",
+    "ca-ES": "Quin és l'oceà més gran?",
+    "gl-ES": "Cal é o océano máis grande?",
+    "eu-ES": "Zein da ozeanorik handiena?"
+   },
+   "options": {
+    "en-US": [
+     "the Pacific",
+     "the Atlantic",
+     "the Indian Ocean"
+    ],
+    "da-DK": [
+     "Stillehavet",
+     "Atlanterhavet",
+     "Det Indiske Ocean"
+    ],
+    "de-DE": [
+     "der Pazifik",
+     "der Atlantik",
+     "der Indische Ozean"
+    ],
+    "es-ES": [
+     "el Pacífico",
+     "el Atlántico",
+     "el Índico"
+    ],
+    "fr-FR": [
+     "le Pacifique",
+     "l'Atlantique",
+     "l'océan Indien"
+    ],
+    "it-IT": [
+     "il Pacifico",
+     "l'Atlantico",
+     "l'Oceano Indiano"
+    ],
+    "nl-NL": [
+     "de Grote Oceaan",
+     "de Atlantische Oceaan",
+     "de Indische Oceaan"
+    ],
+    "pt-BR": [
+     "o Pacífico",
+     "o Atlântico",
+     "o Índico"
+    ],
+    "pt-PT": [
+     "o Pacífico",
+     "o Atlântico",
+     "o Índico"
+    ],
+    "ca-ES": [
+     "el Pacífic",
+     "l'Atlàntic",
+     "l'Índic"
+    ],
+    "gl-ES": [
+     "o Pacífico",
+     "o Atlántico",
+     "o Índico"
+    ],
+    "eu-ES": [
+     "Ozeano Barea",
+     "Ozeano Atlantikoa",
+     "Ozeano Indikoa"
+    ]
+   }
+  },
+  {
+   "id": "coldest_continent",
+   "category": "geography",
+   "question": {
+    "en-US": "Which is the coldest continent?",
+    "da-DK": "Hvilket kontinent er det koldeste?",
+    "de-DE": "Welcher ist der kälteste Kontinent?",
+    "es-ES": "¿Cuál es el continente más frío?",
+    "fr-FR": "Quel est le continent le plus froid ?",
+    "it-IT": "Qual è il continente più freddo?",
+    "nl-NL": "Wat is het koudste continent?",
+    "pt-BR": "Qual é o continente mais frio?",
+    "pt-PT": "Qual é o continente mais frio?",
+    "ca-ES": "Quin és el continent més fred?",
+    "gl-ES": "Cal é o continente máis frío?",
+    "eu-ES": "Zein da kontinenterik hotzena?"
+   },
+   "options": {
+    "en-US": [
+     "Antarctica",
+     "Europe",
+     "Asia"
+    ],
+    "da-DK": [
+     "Antarktis",
+     "Europa",
+     "Asien"
+    ],
+    "de-DE": [
+     "die Antarktis",
+     "Europa",
+     "Asien"
+    ],
+    "es-ES": [
+     "la Antártida",
+     "Europa",
+     "Asia"
+    ],
+    "fr-FR": [
+     "l'Antarctique",
+     "l'Europe",
+     "l'Asie"
+    ],
+    "it-IT": [
+     "l'Antartide",
+     "l'Europa",
+     "l'Asia"
+    ],
+    "nl-NL": [
+     "Antarctica",
+     "Europa",
+     "Azië"
+    ],
+    "pt-BR": [
+     "a Antártida",
+     "a Europa",
+     "a Ásia"
+    ],
+    "pt-PT": [
+     "a Antártida",
+     "a Europa",
+     "a Ásia"
+    ],
+    "ca-ES": [
+     "l'Antàrtida",
+     "Europa",
+     "Àsia"
+    ],
+    "gl-ES": [
+     "a Antártida",
+     "Europa",
+     "Asia"
+    ],
+    "eu-ES": [
+     "Antartika",
+     "Europa",
+     "Asia"
+    ]
+   }
+  },
+  {
+   "id": "highest_mountain",
+   "category": "geography",
+   "question": {
+    "en-US": "Which is the highest mountain above sea level?",
+    "da-DK": "Hvilket bjerg er det højeste over havets overflade?",
+    "de-DE": "Welcher ist der höchste Berg über dem Meeresspiegel?",
+    "es-ES": "¿Cuál es la montaña más alta sobre el nivel del mar?",
+    "fr-FR": "Quelle est la plus haute montagne au-dessus du niveau de la mer ?",
+    "it-IT": "Qual è la montagna più alta sul livello del mare?",
+    "nl-NL": "Wat is de hoogste berg boven zeeniveau?",
+    "pt-BR": "Qual é a montanha mais alta acima do nível do mar?",
+    "pt-PT": "Qual é a montanha mais alta acima do nível do mar?",
+    "ca-ES": "Quina és la muntanya més alta sobre el nivell del mar?",
+    "gl-ES": "Cal é a montaña máis alta sobre o nivel do mar?",
+    "eu-ES": "Zein da itsas mailaren gaineko mendirik altuena?"
+   },
+   "options": {
+    "en-US": [
+     "Mount Everest",
+     "K2",
+     "Kilimanjaro"
+    ],
+    "da-DK": [
+     "Mount Everest",
+     "K2",
+     "Kilimanjaro"
+    ],
+    "de-DE": [
+     "der Mount Everest",
+     "der K2",
+     "der Kilimandscharo"
+    ],
+    "es-ES": [
+     "el Everest",
+     "el K2",
+     "el Kilimanjaro"
+    ],
+    "fr-FR": [
+     "l'Everest",
+     "le K2",
+     "le Kilimandjaro"
+    ],
+    "it-IT": [
+     "l'Everest",
+     "il K2",
+     "il Kilimangiaro"
+    ],
+    "nl-NL": [
+     "de Mount Everest",
+     "de K2",
+     "de Kilimanjaro"
+    ],
+    "pt-BR": [
+     "o Everest",
+     "o K2",
+     "o Kilimanjaro"
+    ],
+    "pt-PT": [
+     "o Evereste",
+     "o K2",
+     "o Kilimanjaro"
+    ],
+    "ca-ES": [
+     "l'Everest",
+     "el K2",
+     "el Kilimanjaro"
+    ],
+    "gl-ES": [
+     "o Everest",
+     "o K2",
+     "o Kilimanjaro"
+    ],
+    "eu-ES": [
+     "Everest",
+     "K2",
+     "Kilimanjaro"
+    ]
+   }
+  },
+  {
+   "id": "smallest_country",
+   "category": "geography",
+   "question": {
+    "en-US": "Which is the smallest country in the world?",
+    "da-DK": "Hvilket land er verdens mindste?",
+    "de-DE": "Welches ist das kleinste Land der Welt?",
+    "es-ES": "¿Cuál es el país más pequeño del mundo?",
+    "fr-FR": "Quel est le plus petit pays du monde ?",
+    "it-IT": "Qual è il paese più piccolo del mondo?",
+    "nl-NL": "Wat is het kleinste land ter wereld?",
+    "pt-BR": "Qual é o menor país do mundo?",
+    "pt-PT": "Qual é o país mais pequeno do mundo?",
+    "ca-ES": "Quin és el país més petit del món?",
+    "gl-ES": "Cal é o país máis pequeno do mundo?",
+    "eu-ES": "Zein da munduko herrialderik txikiena?"
+   },
+   "options": {
+    "en-US": [
+     "Vatican City",
+     "Monaco",
+     "Luxembourg"
+    ],
+    "da-DK": [
+     "Vatikanstaten",
+     "Monaco",
+     "Luxembourg"
+    ],
+    "de-DE": [
+     "die Vatikanstadt",
+     "Monaco",
+     "Luxemburg"
+    ],
+    "es-ES": [
+     "la Ciudad del Vaticano",
+     "Mónaco",
+     "Luxemburgo"
+    ],
+    "fr-FR": [
+     "le Vatican",
+     "Monaco",
+     "le Luxembourg"
+    ],
+    "it-IT": [
+     "la Città del Vaticano",
+     "Monaco",
+     "il Lussemburgo"
+    ],
+    "nl-NL": [
+     "Vaticaanstad",
+     "Monaco",
+     "Luxemburg"
+    ],
+    "pt-BR": [
+     "o Vaticano",
+     "Mônaco",
+     "Luxemburgo"
+    ],
+    "pt-PT": [
+     "o Vaticano",
+     "Mónaco",
+     "Luxemburgo"
+    ],
+    "ca-ES": [
+     "la Ciutat del Vaticà",
+     "Mònaco",
+     "Luxemburg"
+    ],
+    "gl-ES": [
+     "o Vaticano",
+     "Mónaco",
+     "Luxemburgo"
+    ],
+    "eu-ES": [
+     "Vatikano Hiria",
+     "Monako",
+     "Luxenburgo"
+    ]
+   }
+  },
+  {
+   "id": "boot_country",
+   "category": "geography",
+   "question": {
+    "en-US": "Which country is shaped like a boot?",
+    "da-DK": "Hvilket land er formet som en støvle?",
+    "de-DE": "Welches Land hat die Form eines Stiefels?",
+    "es-ES": "¿Qué país tiene forma de bota?",
+    "fr-FR": "Quel pays a la forme d'une botte ?",
+    "it-IT": "Quale paese ha la forma di uno stivale?",
+    "nl-NL": "Welk land heeft de vorm van een laars?",
+    "pt-BR": "Que país tem formato de bota?",
+    "pt-PT": "Que país tem a forma de uma bota?",
+    "ca-ES": "Quin país té forma de bota?",
+    "gl-ES": "Que país ten forma de bota?",
+    "eu-ES": "Zein herrialdek du bota baten forma?"
+   },
+   "options": {
+    "en-US": [
+     "Italy",
+     "Spain",
+     "Greece"
+    ],
+    "da-DK": [
+     "Italien",
+     "Spanien",
+     "Grækenland"
+    ],
+    "de-DE": [
+     "Italien",
+     "Spanien",
+     "Griechenland"
+    ],
+    "es-ES": [
+     "Italia",
+     "España",
+     "Grecia"
+    ],
+    "fr-FR": [
+     "l'Italie",
+     "l'Espagne",
+     "la Grèce"
+    ],
+    "it-IT": [
+     "l'Italia",
+     "la Spagna",
+     "la Grecia"
+    ],
+    "nl-NL": [
+     "Italië",
+     "Spanje",
+     "Griekenland"
+    ],
+    "pt-BR": [
+     "a Itália",
+     "a Espanha",
+     "a Grécia"
+    ],
+    "pt-PT": [
+     "a Itália",
+     "a Espanha",
+     "a Grécia"
+    ],
+    "ca-ES": [
+     "Itàlia",
+     "Espanya",
+     "Grècia"
+    ],
+    "gl-ES": [
+     "Italia",
+     "España",
+     "Grecia"
+    ],
+    "eu-ES": [
+     "Italia",
+     "Espainia",
+     "Grezia"
+    ]
+   }
+  },
+  {
+   "id": "sahara",
+   "category": "geography",
+   "question": {
+    "en-US": "On which continent is the Sahara desert?",
+    "da-DK": "På hvilket kontinent ligger Saharaørkenen?",
+    "de-DE": "Auf welchem Kontinent liegt die Wüste Sahara?",
+    "es-ES": "¿En qué continente está el desierto del Sahara?",
+    "fr-FR": "Sur quel continent se trouve le désert du Sahara ?",
+    "it-IT": "In quale continente si trova il deserto del Sahara?",
+    "nl-NL": "Op welk continent ligt de Sahara?",
+    "pt-BR": "Em que continente fica o deserto do Saara?",
+    "pt-PT": "Em que continente fica o deserto do Sara?",
+    "ca-ES": "A quin continent és el desert del Sàhara?",
+    "gl-ES": "En que continente está o deserto do Sáhara?",
+    "eu-ES": "Zein kontinentetan dago Sahara basamortua?"
+   },
+   "options": {
+    "en-US": [
+     "Africa",
+     "Asia",
+     "Australia"
+    ],
+    "da-DK": [
+     "Afrika",
+     "Asien",
+     "Australien"
+    ],
+    "de-DE": [
+     "Afrika",
+     "Asien",
+     "Australien"
+    ],
+    "es-ES": [
+     "África",
+     "Asia",
+     "Australia"
+    ],
+    "fr-FR": [
+     "l'Afrique",
+     "l'Asie",
+     "l'Australie"
+    ],
+    "it-IT": [
+     "l'Africa",
+     "l'Asia",
+     "l'Australia"
+    ],
+    "nl-NL": [
+     "Afrika",
+     "Azië",
+     "Australië"
+    ],
+    "pt-BR": [
+     "a África",
+     "a Ásia",
+     "a Austrália"
+    ],
+    "pt-PT": [
+     "a África",
+     "a Ásia",
+     "a Austrália"
+    ],
+    "ca-ES": [
+     "Àfrica",
+     "Àsia",
+     "Austràlia"
+    ],
+    "gl-ES": [
+     "África",
+     "Asia",
+     "Australia"
+    ],
+    "eu-ES": [
+     "Afrika",
+     "Asia",
+     "Australia"
+    ]
+   }
+  },
+  {
+   "id": "ugly_duckling",
+   "category": "books",
+   "question": {
+    "en-US": "Who wrote The Ugly Duckling?",
+    "da-DK": "Hvem skrev Den grimme ælling?",
+    "de-DE": "Wer schrieb Das hässliche Entlein?",
+    "es-ES": "¿Quién escribió El patito feo?",
+    "fr-FR": "Qui a écrit Le Vilain Petit Canard ?",
+    "it-IT": "Chi ha scritto Il brutto anatroccolo?",
+    "nl-NL": "Wie schreef Het lelijke jonge eendje?",
+    "pt-BR": "Quem escreveu O Patinho Feio?",
+    "pt-PT": "Quem escreveu O Patinho Feio?",
+    "ca-ES": "Qui va escriure L'aneguet lleig?",
+    "gl-ES": "Quen escribiu O patiño feo?",
+    "eu-ES": "Nork idatzi zuen Ahatetxo itsusia?"
+   },
+   "options": {
+    "en-US": [
+     "Hans Christian Andersen",
+     "the Brothers Grimm",
+     "Charles Perrault"
+    ],
+    "da-DK": [
+     "H.C. Andersen",
+     "Brødrene Grimm",
+     "Charles Perrault"
+    ],
+    "de-DE": [
+     "Hans Christian Andersen",
+     "die Brüder Grimm",
+     "Charles Perrault"
+    ],
+    "es-ES": [
+     "Hans Christian Andersen",
+     "los hermanos Grimm",
+     "Charles Perrault"
+    ],
+    "fr-FR": [
+     "Hans Christian Andersen",
+     "les frères Grimm",
+     "Charles Perrault"
+    ],
+    "it-IT": [
+     "Hans Christian Andersen",
+     "i fratelli Grimm",
+     "Charles Perrault"
+    ],
+    "nl-NL": [
+     "Hans Christian Andersen",
+     "de gebroeders Grimm",
+     "Charles Perrault"
+    ],
+    "pt-BR": [
+     "Hans Christian Andersen",
+     "os irmãos Grimm",
+     "Charles Perrault"
+    ],
+    "pt-PT": [
+     "Hans Christian Andersen",
+     "os irmãos Grimm",
+     "Charles Perrault"
+    ],
+    "ca-ES": [
+     "Hans Christian Andersen",
+     "els germans Grimm",
+     "Charles Perrault"
+    ],
+    "gl-ES": [
+     "Hans Christian Andersen",
+     "os irmáns Grimm",
+     "Charles Perrault"
+    ],
+    "eu-ES": [
+     "Hans Christian Andersen",
+     "Grimm anaiak",
+     "Charles Perrault"
+    ]
+   }
+  },
+  {
+   "id": "snow_white",
+   "category": "books",
+   "question": {
+    "en-US": "Who wrote down the fairy tale Snow White, as most of us know it?",
+    "da-DK": "Hvem skrev eventyret Snehvide ned, sådan som de fleste kender det?",
+    "de-DE": "Wer schrieb das Märchen Schneewittchen so auf, wie wir es kennen?",
+    "es-ES": "¿Quién escribió el cuento de Blancanieves tal como lo conocemos?",
+    "fr-FR": "Qui a mis par écrit le conte de Blanche-Neige tel qu'on le connaît ?",
+    "it-IT": "Chi ha scritto la fiaba di Biancaneve come la conosciamo?",
+    "nl-NL": "Wie schreef het sprookje Sneeuwwitje op zoals we het kennen?",
+    "pt-BR": "Quem escreveu o conto da Branca de Neve como o conhecemos?",
+    "pt-PT": "Quem escreveu o conto da Branca de Neve tal como o conhecemos?",
+    "ca-ES": "Qui va escriure el conte de la Blancaneu tal com el coneixem?",
+    "gl-ES": "Quen escribiu o conto de Brancaneves tal como o coñecemos?",
+    "eu-ES": "Nork idatzi zuen Elurzuri ipuina ezagutzen dugun bezala?"
+   },
+   "options": {
+    "en-US": [
+     "the Brothers Grimm",
+     "Hans Christian Andersen",
+     "Aesop"
+    ],
+    "da-DK": [
+     "Brødrene Grimm",
+     "H.C. Andersen",
+     "Æsop"
+    ],
+    "de-DE": [
+     "die Brüder Grimm",
+     "Hans Christian Andersen",
+     "Äsop"
+    ],
+    "es-ES": [
+     "los hermanos Grimm",
+     "Hans Christian Andersen",
+     "Esopo"
+    ],
+    "fr-FR": [
+     "les frères Grimm",
+     "Hans Christian Andersen",
+     "Ésope"
+    ],
+    "it-IT": [
+     "i fratelli Grimm",
+     "Hans Christian Andersen",
+     "Esopo"
+    ],
+    "nl-NL": [
+     "de gebroeders Grimm",
+     "Hans Christian Andersen",
+     "Aesopus"
+    ],
+    "pt-BR": [
+     "os irmãos Grimm",
+     "Hans Christian Andersen",
+     "Esopo"
+    ],
+    "pt-PT": [
+     "os irmãos Grimm",
+     "Hans Christian Andersen",
+     "Esopo"
+    ],
+    "ca-ES": [
+     "els germans Grimm",
+     "Hans Christian Andersen",
+     "Isop"
+    ],
+    "gl-ES": [
+     "os irmáns Grimm",
+     "Hans Christian Andersen",
+     "Esopo"
+    ],
+    "eu-ES": [
+     "Grimm anaiak",
+     "Hans Christian Andersen",
+     "Esopo"
+    ]
+   }
+  },
+  {
+   "id": "guitar_strings",
+   "category": "music",
+   "question": {
+    "en-US": "How many strings does an ordinary guitar have?",
+    "da-DK": "Hvor mange strenge har en almindelig guitar?",
+    "de-DE": "Wie viele Saiten hat eine normale Gitarre?",
+    "es-ES": "¿Cuántas cuerdas tiene una guitarra normal?",
+    "fr-FR": "Combien de cordes a une guitare ordinaire ?",
+    "it-IT": "Quante corde ha una chitarra normale?",
+    "nl-NL": "Hoeveel snaren heeft een gewone gitaar?",
+    "pt-BR": "Quantas cordas tem um violão comum?",
+    "pt-PT": "Quantas cordas tem uma guitarra normal?",
+    "ca-ES": "Quantes cordes té una guitarra normal?",
+    "gl-ES": "Cantas cordas ten unha guitarra normal?",
+    "eu-ES": "Zenbat soka ditu gitarra arrunt batek?"
+   },
+   "options": {
+    "en-US": [
+     "6",
+     "4",
+     "12"
+    ],
+    "da-DK": [
+     "6",
+     "4",
+     "12"
+    ],
+    "de-DE": [
+     "6",
+     "4",
+     "12"
+    ],
+    "es-ES": [
+     "6",
+     "4",
+     "12"
+    ],
+    "fr-FR": [
+     "6",
+     "4",
+     "12"
+    ],
+    "it-IT": [
+     "6",
+     "4",
+     "12"
+    ],
+    "nl-NL": [
+     "6",
+     "4",
+     "12"
+    ],
+    "pt-BR": [
+     "6",
+     "4",
+     "12"
+    ],
+    "pt-PT": [
+     "6",
+     "4",
+     "12"
+    ],
+    "ca-ES": [
+     "6",
+     "4",
+     "12"
+    ],
+    "gl-ES": [
+     "6",
+     "4",
+     "12"
+    ],
+    "eu-ES": [
+     "6",
+     "4",
+     "12"
+    ]
+   }
+  },
+  {
+   "id": "piano_keys",
+   "category": "music",
+   "question": {
+    "en-US": "How many keys does a normal piano have?",
+    "da-DK": "Hvor mange tangenter har et almindeligt klaver?",
+    "de-DE": "Wie viele Tasten hat ein normales Klavier?",
+    "es-ES": "¿Cuántas teclas tiene un piano normal?",
+    "fr-FR": "Combien de touches a un piano normal ?",
+    "it-IT": "Quanti tasti ha un pianoforte normale?",
+    "nl-NL": "Hoeveel toetsen heeft een gewone piano?",
+    "pt-BR": "Quantas teclas tem um piano normal?",
+    "pt-PT": "Quantas teclas tem um piano normal?",
+    "ca-ES": "Quantes tecles té un piano normal?",
+    "gl-ES": "Cantas teclas ten un piano normal?",
+    "eu-ES": "Zenbat tekla ditu piano arrunt batek?"
+   },
+   "options": {
+    "en-US": [
+     "88",
+     "66",
+     "100"
+    ],
+    "da-DK": [
+     "88",
+     "66",
+     "100"
+    ],
+    "de-DE": [
+     "88",
+     "66",
+     "100"
+    ],
+    "es-ES": [
+     "88",
+     "66",
+     "100"
+    ],
+    "fr-FR": [
+     "88",
+     "66",
+     "100"
+    ],
+    "it-IT": [
+     "88",
+     "66",
+     "100"
+    ],
+    "nl-NL": [
+     "88",
+     "66",
+     "100"
+    ],
+    "pt-BR": [
+     "88",
+     "66",
+     "100"
+    ],
+    "pt-PT": [
+     "88",
+     "66",
+     "100"
+    ],
+    "ca-ES": [
+     "88",
+     "66",
+     "100"
+    ],
+    "gl-ES": [
+     "88",
+     "66",
+     "100"
+    ],
+    "eu-ES": [
+     "88",
+     "66",
+     "100"
+    ]
+   }
+  },
+  {
+   "id": "orchestra_conductor",
+   "category": "music",
+   "question": {
+    "en-US": "What do you call the person who leads an orchestra?",
+    "da-DK": "Hvad kalder man den person, der leder et orkester?",
+    "de-DE": "Wie nennt man die Person, die ein Orchester leitet?",
+    "es-ES": "¿Cómo se llama la persona que dirige una orquesta?",
+    "fr-FR": "Comment appelle-t-on la personne qui dirige un orchestre ?",
+    "it-IT": "Come si chiama la persona che dirige un'orchestra?",
+    "nl-NL": "Hoe noem je de persoon die een orkest leidt?",
+    "pt-BR": "Como se chama a pessoa que rege uma orquestra?",
+    "pt-PT": "Como se chama a pessoa que dirige uma orquestra?",
+    "ca-ES": "Com es diu la persona que dirigeix una orquestra?",
+    "gl-ES": "Como se chama a persoa que dirixe unha orquestra?",
+    "eu-ES": "Nola deitzen da orkestra bat zuzentzen duen pertsona?"
+   },
+   "options": {
+    "en-US": [
+     "a conductor",
+     "a composer",
+     "a drummer"
+    ],
+    "da-DK": [
+     "en dirigent",
+     "en komponist",
+     "en trommeslager"
+    ],
+    "de-DE": [
+     "ein Dirigent",
+     "ein Komponist",
+     "ein Schlagzeuger"
+    ],
+    "es-ES": [
+     "un director",
+     "un compositor",
+     "un batería"
+    ],
+    "fr-FR": [
+     "un chef d'orchestre",
+     "un compositeur",
+     "un batteur"
+    ],
+    "it-IT": [
+     "un direttore d'orchestra",
+     "un compositore",
+     "un batterista"
+    ],
+    "nl-NL": [
+     "een dirigent",
+     "een componist",
+     "een drummer"
+    ],
+    "pt-BR": [
+     "um maestro",
+     "um compositor",
+     "um baterista"
+    ],
+    "pt-PT": [
+     "um maestro",
+     "um compositor",
+     "um baterista"
+    ],
+    "ca-ES": [
+     "un director",
+     "un compositor",
+     "un bateria"
+    ],
+    "gl-ES": [
+     "un director",
+     "un compositor",
+     "un batería"
+    ],
+    "eu-ES": [
+     "zuzendaria",
+     "konpositorea",
+     "bateria-jolea"
+    ]
+   }
+  },
+  {
+   "id": "blue_yellow",
+   "category": "everyday",
+   "question": {
+    "en-US": "Which colour do you get when you mix blue and yellow?",
+    "da-DK": "Hvilken farve får man, når man blander blå og gul?",
+    "de-DE": "Welche Farbe bekommt man, wenn man Blau und Gelb mischt?",
+    "es-ES": "¿Qué color sale al mezclar azul y amarillo?",
+    "fr-FR": "Quelle couleur obtient-on en mélangeant du bleu et du jaune ?",
+    "it-IT": "Che colore si ottiene mescolando blu e giallo?",
+    "nl-NL": "Welke kleur krijg je als je blauw en geel mengt?",
+    "pt-BR": "Que cor dá quando se mistura azul e amarelo?",
+    "pt-PT": "Que cor se obtém ao misturar azul e amarelo?",
+    "ca-ES": "Quin color surt si barreges blau i groc?",
+    "gl-ES": "Que cor sae ao mesturar azul e amarelo?",
+    "eu-ES": "Zer kolore lortzen da urdina eta horia nahastuta?"
+   },
+   "options": {
+    "en-US": [
+     "green",
+     "purple",
+     "orange"
+    ],
+    "da-DK": [
+     "grøn",
+     "lilla",
+     "orange"
+    ],
+    "de-DE": [
+     "Grün",
+     "Lila",
+     "Orange"
+    ],
+    "es-ES": [
+     "verde",
+     "morado",
+     "naranja"
+    ],
+    "fr-FR": [
+     "vert",
+     "violet",
+     "orange"
+    ],
+    "it-IT": [
+     "verde",
+     "viola",
+     "arancione"
+    ],
+    "nl-NL": [
+     "groen",
+     "paars",
+     "oranje"
+    ],
+    "pt-BR": [
+     "verde",
+     "roxo",
+     "laranja"
+    ],
+    "pt-PT": [
+     "verde",
+     "roxo",
+     "cor de laranja"
+    ],
+    "ca-ES": [
+     "verd",
+     "lila",
+     "taronja"
+    ],
+    "gl-ES": [
+     "verde",
+     "morado",
+     "laranxa"
+    ],
+    "eu-ES": [
+     "berdea",
+     "morea",
+     "laranja"
+    ]
+   }
+  },
+  {
+   "id": "hexagon_sides",
+   "category": "everyday",
+   "question": {
+    "en-US": "How many sides does a hexagon have?",
+    "da-DK": "Hvor mange sider har en sekskant?",
+    "de-DE": "Wie viele Seiten hat ein Sechseck?",
+    "es-ES": "¿Cuántos lados tiene un hexágono?",
+    "fr-FR": "Combien de côtés a un hexagone ?",
+    "it-IT": "Quanti lati ha un esagono?",
+    "nl-NL": "Hoeveel zijden heeft een zeshoek?",
+    "pt-BR": "Quantos lados tem um hexágono?",
+    "pt-PT": "Quantos lados tem um hexágono?",
+    "ca-ES": "Quants costats té un hexàgon?",
+    "gl-ES": "Cantos lados ten un hexágono?",
+    "eu-ES": "Zenbat alde ditu hexagono batek?"
+   },
+   "options": {
+    "en-US": [
+     "6",
+     "5",
+     "8"
+    ],
+    "da-DK": [
+     "6",
+     "5",
+     "8"
+    ],
+    "de-DE": [
+     "6",
+     "5",
+     "8"
+    ],
+    "es-ES": [
+     "6",
+     "5",
+     "8"
+    ],
+    "fr-FR": [
+     "6",
+     "5",
+     "8"
+    ],
+    "it-IT": [
+     "6",
+     "5",
+     "8"
+    ],
+    "nl-NL": [
+     "6",
+     "5",
+     "8"
+    ],
+    "pt-BR": [
+     "6",
+     "5",
+     "8"
+    ],
+    "pt-PT": [
+     "6",
+     "5",
+     "8"
+    ],
+    "ca-ES": [
+     "6",
+     "5",
+     "8"
+    ],
+    "gl-ES": [
+     "6",
+     "5",
+     "8"
+    ],
+    "eu-ES": [
+     "6",
+     "5",
+     "8"
+    ]
+   }
+  },
+  {
+   "id": "minutes_day",
+   "category": "everyday",
+   "question": {
+    "en-US": "How many minutes are there in a day?",
+    "da-DK": "Hvor mange minutter er der i et døgn?",
+    "de-DE": "Wie viele Minuten hat ein Tag?",
+    "es-ES": "¿Cuántos minutos tiene un día?",
+    "fr-FR": "Combien de minutes y a-t-il dans une journée ?",
+    "it-IT": "Quanti minuti ci sono in un giorno?",
+    "nl-NL": "Hoeveel minuten zitten er in een dag?",
+    "pt-BR": "Quantos minutos tem um dia?",
+    "pt-PT": "Quantos minutos tem um dia?",
+    "ca-ES": "Quants minuts té un dia?",
+    "gl-ES": "Cantos minutos ten un día?",
+    "eu-ES": "Zenbat minutu ditu egun batek?"
+   },
+   "options": {
+    "en-US": [
+     "1440",
+     "1240",
+     "1000"
+    ],
+    "da-DK": [
+     "1440",
+     "1240",
+     "1000"
+    ],
+    "de-DE": [
+     "1440",
+     "1240",
+     "1000"
+    ],
+    "es-ES": [
+     "1440",
+     "1240",
+     "1000"
+    ],
+    "fr-FR": [
+     "1440",
+     "1240",
+     "1000"
+    ],
+    "it-IT": [
+     "1440",
+     "1240",
+     "1000"
+    ],
+    "nl-NL": [
+     "1440",
+     "1240",
+     "1000"
+    ],
+    "pt-BR": [
+     "1440",
+     "1240",
+     "1000"
+    ],
+    "pt-PT": [
+     "1440",
+     "1240",
+     "1000"
+    ],
+    "ca-ES": [
+     "1440",
+     "1240",
+     "1000"
+    ],
+    "gl-ES": [
+     "1440",
+     "1240",
+     "1000"
+    ],
+    "eu-ES": [
+     "1440",
+     "1240",
+     "1000"
+    ]
+   }
+  },
+  {
+   "id": "football_players",
+   "category": "everyday",
+   "question": {
+    "en-US": "How many players does a soccer team have on the field?",
+    "da-DK": "Hvor mange spillere har et fodboldhold på banen?",
+    "de-DE": "Wie viele Spieler hat eine Fußballmannschaft auf dem Platz?",
+    "es-ES": "¿Cuántos jugadores tiene un equipo de fútbol en el campo?",
+    "fr-FR": "Combien de joueurs une équipe de football a-t-elle sur le terrain ?",
+    "it-IT": "Quanti giocatori ha una squadra di calcio in campo?",
+    "nl-NL": "Hoeveel spelers heeft een voetbalteam op het veld?",
+    "pt-BR": "Quantos jogadores um time de futebol tem em campo?",
+    "pt-PT": "Quantos jogadores tem uma equipa de futebol em campo?",
+    "ca-ES": "Quants jugadors té un equip de futbol al camp?",
+    "gl-ES": "Cantos xogadores ten un equipo de fútbol no campo?",
+    "eu-ES": "Zenbat jokalari ditu futbol talde batek zelaian?"
+   },
+   "options": {
+    "en-US": [
+     "11",
+     "9",
+     "7"
+    ],
+    "da-DK": [
+     "11",
+     "9",
+     "7"
+    ],
+    "de-DE": [
+     "11",
+     "9",
+     "7"
+    ],
+    "es-ES": [
+     "11",
+     "9",
+     "7"
+    ],
+    "fr-FR": [
+     "11",
+     "9",
+     "7"
+    ],
+    "it-IT": [
+     "11",
+     "9",
+     "7"
+    ],
+    "nl-NL": [
+     "11",
+     "9",
+     "7"
+    ],
+    "pt-BR": [
+     "11",
+     "9",
+     "7"
+    ],
+    "pt-PT": [
+     "11",
+     "9",
+     "7"
+    ],
+    "ca-ES": [
+     "11",
+     "9",
+     "7"
+    ],
+    "gl-ES": [
+     "11",
+     "9",
+     "7"
+    ],
+    "eu-ES": [
+     "11",
+     "9",
+     "7"
+    ]
+   }
+  },
+  {
+   "id": "olympics_origin",
+   "category": "everyday",
+   "question": {
+    "en-US": "In which country were the Olympic Games first held, in ancient times?",
+    "da-DK": "I hvilket land blev de olympiske lege holdt første gang, i oldtiden?",
+    "de-DE": "In welchem Land fanden die Olympischen Spiele in der Antike zuerst statt?",
+    "es-ES": "¿En qué país se celebraron por primera vez los Juegos Olímpicos, en la Antigüedad?",
+    "fr-FR": "Dans quel pays les Jeux olympiques ont-ils eu lieu pour la première fois, dans l'Antiquité ?",
+    "it-IT": "In quale paese si tennero per la prima volta i Giochi olimpici, nell'antichità?",
+    "nl-NL": "In welk land werden de Olympische Spelen in de oudheid voor het eerst gehouden?",
+    "pt-BR": "Em que país foram realizados os primeiros Jogos Olímpicos, na Antiguidade?",
+    "pt-PT": "Em que país se realizaram os primeiros Jogos Olímpicos, na Antiguidade?",
+    "ca-ES": "A quin país es van fer per primer cop els Jocs Olímpics, a l'antiguitat?",
+    "gl-ES": "En que país se celebraron por primeira vez os Xogos Olímpicos, na antigüidade?",
+    "eu-ES": "Zein herrialdetan egin ziren lehen aldiz Joko Olinpikoak, antzinaroan?"
+   },
+   "options": {
+    "en-US": [
+     "Greece",
+     "Italy",
+     "Egypt"
+    ],
+    "da-DK": [
+     "Grækenland",
+     "Italien",
+     "Egypten"
+    ],
+    "de-DE": [
+     "Griechenland",
+     "Italien",
+     "Ägypten"
+    ],
+    "es-ES": [
+     "Grecia",
+     "Italia",
+     "Egipto"
+    ],
+    "fr-FR": [
+     "la Grèce",
+     "l'Italie",
+     "l'Égypte"
+    ],
+    "it-IT": [
+     "la Grecia",
+     "l'Italia",
+     "l'Egitto"
+    ],
+    "nl-NL": [
+     "Griekenland",
+     "Italië",
+     "Egypte"
+    ],
+    "pt-BR": [
+     "Grécia",
+     "Itália",
+     "Egito"
+    ],
+    "pt-PT": [
+     "Grécia",
+     "Itália",
+     "Egito"
+    ],
+    "ca-ES": [
+     "Grècia",
+     "Itàlia",
+     "Egipte"
+    ],
+    "gl-ES": [
+     "Grecia",
+     "Italia",
+     "Exipto"
+    ],
+    "eu-ES": [
+     "Grezia",
+     "Italia",
+     "Egipto"
+    ]
+   }
+  },
+  {
+   "id": "emkay_name",
+   "category": "emkay",
+   "question": {
+    "en-US": "Where does Emkay's name come from?",
+    "da-DK": "Hvor kommer navnet Emkay fra?",
+    "de-DE": "Woher kommt der Name Emkay?",
+    "es-ES": "¿De dónde viene el nombre de Emkay?",
+    "fr-FR": "D'où vient le nom d'Emkay ?",
+    "it-IT": "Da dove viene il nome Emkay?",
+    "nl-NL": "Waar komt de naam Emkay vandaan?",
+    "pt-BR": "De onde vem o nome Emkay?",
+    "pt-PT": "De onde vem o nome Emkay?",
+    "ca-ES": "D'on ve el nom d'Emkay?",
+    "gl-ES": "De onde vén o nome Emkay?",
+    "eu-ES": "Nondik dator Emkay izena?"
+   },
+   "options": {
+    "en-US": [
+     "Mycroft's Mark 1 and Mark II",
+     "a robot in a cartoon",
+     "a kind of mushroom"
+    ],
+    "da-DK": [
+     "Mycrofts Mark 1 og Mark II",
+     "en robot fra en tegnefilm",
+     "en slags svamp"
+    ],
+    "de-DE": [
+     "Mycrofts Mark 1 und Mark II",
+     "ein Roboter aus einem Zeichentrickfilm",
+     "eine Pilzsorte"
+    ],
+    "es-ES": [
+     "el Mark 1 y el Mark II de Mycroft",
+     "un robot de dibujos animados",
+     "un tipo de seta"
+    ],
+    "fr-FR": [
+     "les Mark 1 et Mark II de Mycroft",
+     "un robot de dessin animé",
+     "une sorte de champignon"
+    ],
+    "it-IT": [
+     "il Mark 1 e il Mark II di Mycroft",
+     "un robot dei cartoni animati",
+     "un tipo di fungo"
+    ],
+    "nl-NL": [
+     "Mycrofts Mark 1 en Mark II",
+     "een robot uit een tekenfilm",
+     "een soort paddenstoel"
+    ],
+    "pt-BR": [
+     "o Mark 1 e o Mark II do Mycroft",
+     "um robô de desenho animado",
+     "um tipo de cogumelo"
+    ],
+    "pt-PT": [
+     "o Mark 1 e o Mark II do Mycroft",
+     "um robô de desenhos animados",
+     "um tipo de cogumelo"
+    ],
+    "ca-ES": [
+     "el Mark 1 i el Mark II de Mycroft",
+     "un robot de dibuixos animats",
+     "una mena de bolet"
+    ],
+    "gl-ES": [
+     "o Mark 1 e o Mark II de Mycroft",
+     "un robot de debuxos animados",
+     "un tipo de cogomelo"
+    ],
+    "eu-ES": [
+     "Mycroft-en Mark 1 eta Mark II",
+     "marrazki bizidunetako robot bat",
+     "perretxiko mota bat"
+    ]
+   }
+  },
+  {
+   "id": "emkay_built_on",
+   "category": "emkay",
+   "question": {
+    "en-US": "Which open source voice assistant is Emkay built on?",
+    "da-DK": "Hvilken open source-stemmeassistent er Emkay bygget på?",
+    "de-DE": "Auf welchem Open-Source-Sprachassistenten baut Emkay auf?",
+    "es-ES": "¿Sobre qué asistente de voz de código abierto está hecho Emkay?",
+    "fr-FR": "Sur quel assistant vocal open source Emkay est-il construit ?",
+    "it-IT": "Su quale assistente vocale open source è costruito Emkay?",
+    "nl-NL": "Op welke open source spraakassistent is Emkay gebouwd?",
+    "pt-BR": "Em qual assistente de voz de código aberto o Emkay é baseado?",
+    "pt-PT": "Em que assistente de voz de código aberto se baseia o Emkay?",
+    "ca-ES": "Sobre quin assistent de veu de codi obert està fet l'Emkay?",
+    "gl-ES": "Sobre que asistente de voz de código aberto está feito Emkay?",
+    "eu-ES": "Zein kode irekiko ahots-laguntzailetan oinarritzen da Emkay?"
+   },
+   "options": {
+    "en-US": [
+     "OpenVoiceOS",
+     "Alexa",
+     "Siri"
+    ],
+    "da-DK": [
+     "OpenVoiceOS",
+     "Alexa",
+     "Siri"
+    ],
+    "de-DE": [
+     "OpenVoiceOS",
+     "Alexa",
+     "Siri"
+    ],
+    "es-ES": [
+     "OpenVoiceOS",
+     "Alexa",
+     "Siri"
+    ],
+    "fr-FR": [
+     "OpenVoiceOS",
+     "Alexa",
+     "Siri"
+    ],
+    "it-IT": [
+     "OpenVoiceOS",
+     "Alexa",
+     "Siri"
+    ],
+    "nl-NL": [
+     "OpenVoiceOS",
+     "Alexa",
+     "Siri"
+    ],
+    "pt-BR": [
+     "OpenVoiceOS",
+     "Alexa",
+     "Siri"
+    ],
+    "pt-PT": [
+     "OpenVoiceOS",
+     "Alexa",
+     "Siri"
+    ],
+    "ca-ES": [
+     "OpenVoiceOS",
+     "Alexa",
+     "Siri"
+    ],
+    "gl-ES": [
+     "OpenVoiceOS",
+     "Alexa",
+     "Siri"
+    ],
+    "eu-ES": [
+     "OpenVoiceOS",
+     "Alexa",
+     "Siri"
+    ]
+   }
+  },
+  {
+   "id": "emkay_thinks",
+   "category": "emkay",
+   "question": {
+    "en-US": "Where does Emkay think, unless you choose something else?",
+    "da-DK": "Hvor tænker Emkay, hvis man ikke vælger andet?",
+    "de-DE": "Wo denkt Emkay, wenn man nichts anderes wählt?",
+    "es-ES": "¿Dónde piensa Emkay si no eliges otra cosa?",
+    "fr-FR": "Où Emkay réfléchit-il, si on ne choisit rien d'autre ?",
+    "it-IT": "Dove pensa Emkay, se non scegli altro?",
+    "nl-NL": "Waar denkt Emkay, als je niets anders kiest?",
+    "pt-BR": "Onde o Emkay pensa, se você não escolher outra coisa?",
+    "pt-PT": "Onde é que o Emkay pensa, se não escolheres outra coisa?",
+    "ca-ES": "On pensa l'Emkay, si no tries una altra cosa?",
+    "gl-ES": "Onde pensa Emkay, se non escolles outra cousa?",
+    "eu-ES": "Non pentsatzen du Emkayk, beste ezer aukeratzen ez baduzu?"
+   },
+   "options": {
+    "en-US": [
+     "right here on the device",
+     "in a big data centre",
+     "on the Moon"
+    ],
+    "da-DK": [
+     "lige her på enheden",
+     "i et stort datacenter",
+     "på Månen"
+    ],
+    "de-DE": [
+     "direkt hier auf dem Gerät",
+     "in einem großen Rechenzentrum",
+     "auf dem Mond"
+    ],
+    "es-ES": [
+     "aquí mismo, en el dispositivo",
+     "en un gran centro de datos",
+     "en la Luna"
+    ],
+    "fr-FR": [
+     "ici même, sur l'appareil",
+     "dans un grand centre de données",
+     "sur la Lune"
+    ],
+    "it-IT": [
+     "proprio qui sul dispositivo",
+     "in un grande data center",
+     "sulla Luna"
+    ],
+    "nl-NL": [
+     "gewoon hier op het apparaat",
+     "in een groot datacenter",
+     "op de maan"
+    ],
+    "pt-BR": [
+     "aqui mesmo no aparelho",
+     "num grande data center",
+     "na Lua"
+    ],
+    "pt-PT": [
+     "aqui mesmo no aparelho",
+     "num grande centro de dados",
+     "na Lua"
+    ],
+    "ca-ES": [
+     "aquí mateix, al dispositiu",
+     "en un gran centre de dades",
+     "a la Lluna"
+    ],
+    "gl-ES": [
+     "aquí mesmo, no dispositivo",
+     "nun gran centro de datos",
+     "na Lúa"
+    ],
+    "eu-ES": [
+     "hementxe, gailuan bertan",
+     "datu-zentro handi batean",
+     "Ilargian"
+    ]
+   }
+  },
+  {
+   "id": "ovos_before",
+   "category": "emkay",
+   "question": {
+    "en-US": "OpenVoiceOS grew out of which earlier voice assistant?",
+    "da-DK": "OpenVoiceOS voksede ud af hvilken tidligere stemmeassistent?",
+    "de-DE": "Aus welchem früheren Sprachassistenten ist OpenVoiceOS entstanden?",
+    "es-ES": "¿De qué asistente de voz anterior nació OpenVoiceOS?",
+    "fr-FR": "De quel assistant vocal plus ancien OpenVoiceOS est-il né ?",
+    "it-IT": "Da quale assistente vocale precedente è nato OpenVoiceOS?",
+    "nl-NL": "Uit welke eerdere spraakassistent is OpenVoiceOS gegroeid?",
+    "pt-BR": "De qual assistente de voz anterior surgiu o OpenVoiceOS?",
+    "pt-PT": "De que assistente de voz anterior nasceu o OpenVoiceOS?",
+    "ca-ES": "De quin assistent de veu anterior va néixer OpenVoiceOS?",
+    "gl-ES": "De que asistente de voz anterior naceu OpenVoiceOS?",
+    "eu-ES": "Zein ahots-laguntzaile zaharragotatik sortu zen OpenVoiceOS?"
+   },
+   "options": {
+    "en-US": [
+     "Mycroft",
+     "Sherlock",
+     "Watson"
+    ],
+    "da-DK": [
+     "Mycroft",
+     "Sherlock",
+     "Watson"
+    ],
+    "de-DE": [
+     "Mycroft",
+     "Sherlock",
+     "Watson"
+    ],
+    "es-ES": [
+     "Mycroft",
+     "Sherlock",
+     "Watson"
+    ],
+    "fr-FR": [
+     "Mycroft",
+     "Sherlock",
+     "Watson"
+    ],
+    "it-IT": [
+     "Mycroft",
+     "Sherlock",
+     "Watson"
+    ],
+    "nl-NL": [
+     "Mycroft",
+     "Sherlock",
+     "Watson"
+    ],
+    "pt-BR": [
+     "Mycroft",
+     "Sherlock",
+     "Watson"
+    ],
+    "pt-PT": [
+     "Mycroft",
+     "Sherlock",
+     "Watson"
+    ],
+    "ca-ES": [
+     "Mycroft",
+     "Sherlock",
+     "Watson"
+    ],
+    "gl-ES": [
+     "Mycroft",
+     "Sherlock",
+     "Watson"
+    ],
+    "eu-ES": [
+     "Mycroft",
+     "Sherlock",
+     "Watson"
+    ]
+   }
+  },
+  {
+   "id": "emkay_wakeword",
+   "category": "emkay",
+   "question": {
+    "en-US": "What do you say to wake Emkay up?",
+    "da-DK": "Hvad siger man for at vække Emkay?",
+    "de-DE": "Was sagt man, um Emkay zu wecken?",
+    "es-ES": "¿Qué se dice para despertar a Emkay?",
+    "fr-FR": "Que dit-on pour réveiller Emkay ?",
+    "it-IT": "Cosa si dice per svegliare Emkay?",
+    "nl-NL": "Wat zeg je om Emkay wakker te maken?",
+    "pt-BR": "O que se diz para acordar o Emkay?",
+    "pt-PT": "O que se diz para acordar o Emkay?",
+    "ca-ES": "Què es diu per despertar l'Emkay?",
+    "gl-ES": "Que se di para espertar a Emkay?",
+    "eu-ES": "Zer esaten da Emkay esnatzeko?"
+   },
+   "options": {
+    "en-US": [
+     "hey Emkay",
+     "open sesame",
+     "abracadabra"
+    ],
+    "da-DK": [
+     "hey Emkay",
+     "Sesam, luk dig op",
+     "abrakadabra"
+    ],
+    "de-DE": [
+     "hey Emkay",
+     "Sesam, öffne dich",
+     "Abrakadabra"
+    ],
+    "es-ES": [
+     "hey Emkay",
+     "ábrete, sésamo",
+     "abracadabra"
+    ],
+    "fr-FR": [
+     "hey Emkay",
+     "Sésame, ouvre-toi",
+     "abracadabra"
+    ],
+    "it-IT": [
+     "hey Emkay",
+     "apriti sesamo",
+     "abracadabra"
+    ],
+    "nl-NL": [
+     "hey Emkay",
+     "Sesam, open u",
+     "abracadabra"
+    ],
+    "pt-BR": [
+     "hey Emkay",
+     "abre-te, sésamo",
+     "abracadabra"
+    ],
+    "pt-PT": [
+     "hey Emkay",
+     "abre-te, sésamo",
+     "abracadabra"
+    ],
+    "ca-ES": [
+     "hey Emkay",
+     "obre't, sèsam",
+     "abracadabra"
+    ],
+    "gl-ES": [
+     "hey Emkay",
+     "ábrete, sésamo",
+     "abracadabra"
+    ],
+    "eu-ES": [
+     "hey Emkay",
+     "ireki zaitez, sesamo",
+     "abrakadabra"
+    ]
+   }
+  }
+ ]
+}

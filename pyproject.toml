@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-skill-trivia-quiz"
+version = "0.1.0a1"
+description = "Trivia quiz - a game of general knowledge: art, books, music, geography, nature and more, with three options per question. Fully offline."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "emkay-voice"}]
+maintainers = [{name = "Andreas Lorensen"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "skill", "voice", "assistant", "emkay", "trivia", "quiz", "game", "general knowledge", "family"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: Apache Software License",
+    "Intended Audience :: End Users/Desktop",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+    "Topic :: Games/Entertainment",
+]
+dependencies = [
+    "ovos-workshop>=0.0.15,<10.0.0",
+    "numtag>=0.19.0a1",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/emkay-voice/ovos-skill-trivia-quiz"
+Issues = "https://github.com/emkay-voice/ovos-skill-trivia-quiz/issues"
+Emkay = "https://github.com/emkay-voice/emkay"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-trivia-quiz/main/icon.png"
+
+[project.entry-points."opm.skill"]
+"ovos-skill-trivia-quiz.emkay-voice" = "ovos_skill_trivia_quiz:TriviaQuiz"
+
+[tool.setuptools]
+packages = ["ovos_skill_trivia_quiz"]
+
+[tool.setuptools.package-dir]
+ovos_skill_trivia_quiz = ""
+
+[tool.setuptools.package-data]
+ovos_skill_trivia_quiz = ["locale/**/*", "data/*.json", "*.json", "*.png", "*.svg"]

@@ -1,0 +1,6 @@
+{"utterance": "hasi galdetegi bat", "lang": "eu-ES", "skill_id": "ovos-skill-trivia-quiz.emkay-voice", "intent_label": "play"}
+{"utterance": "jolas dezagun trivialean", "lang": "eu-ES", "skill_id": "ovos-skill-trivia-quiz.emkay-voice", "intent_label": "play"}
+{"utterance": "artea triviala", "lang": "eu-ES", "skill_id": "ovos-skill-trivia-quiz.emkay-voice", "intent_label": "play_category"}
+{"utterance": "geografia triviala", "lang": "eu-ES", "skill_id": "ovos-skill-trivia-quiz.emkay-voice", "intent_label": "play_category"}
+{"utterance": "musika triviala", "lang": "eu-ES", "skill_id": "ovos-skill-trivia-quiz.emkay-voice", "intent_label": "play_category"}
+{"utterance": "emkay triviala", "lang": "eu-ES", "skill_id": "ovos-skill-trivia-quiz.emkay-voice", "intent_label": "play_category"}

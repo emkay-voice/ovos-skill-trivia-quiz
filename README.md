@@ -1,100 +1,99 @@
-# <img src='icon.png' card_color='#F39C12' width='50' height='50' style='vertical-align:bottom'/> Trivia Quiz — a design document, not a working skill yet
+# <img src='icon.png' card_color='#F39C12' width='50' height='50' style='vertical-align:bottom'/> Trivia Quiz
 
-**Status: idea and architecture stage.** Deliberately NOT part of the
-`*-practice` family - a genuine category distinction, not just a
-naming choice. The `*-practice` skills (math, science, geography, ...)
-drill well-defined facts with exactly one correct answer, generated
-from clean structured data this project controls and can quality-
-check line by line. Trivia is different in kind: casual, general-
-knowledge, fun-first, drawing on someone else's pre-written question
-bank of necessarily uneven quality. Treating it as a separate "quiz/
-game" category rather than folding it into `*-practice` keeps that
-honest, same reasoning already applied when `ovos-skill-convert` and
-`ovos-skill-calculator` stayed separate despite both being "math."
+A general-knowledge game: a round of ten questions about art, books, music,
+geography, nature, everyday things and Emkay itself. Each question has
+three options, and you answer A, B or C. Fully offline, in all of Emkay's
+languages.
 
-## The idea
+Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS.
 
-A general-knowledge trivia game - multiple categories (science,
-geography, history, entertainment, etc), a round of N questions,
-score at the end. Casual game framing rather than educational drilling
-- "quiz me" for a practice skill implies "help me learn this", "quiz
-me" for this skill means "let's play a game."
+[![Build](https://github.com/emkay-voice/ovos-skill-trivia-quiz/actions/workflows/publish.yml/badge.svg)](https://github.com/emkay-voice/ovos-skill-trivia-quiz/actions/workflows/publish.yml)
+[![PyPI version](https://img.shields.io/pypi/v/ovos-skill-trivia-quiz.svg)](https://pypi.org/project/ovos-skill-trivia-quiz/)
 
-## Architecture: hybrid, following `ovos-skill-sound-like`'s own precedent
+<p align="center"><img src="docs/screens.svg" width="900" alt="Five screens: an art question with options A, B, C; the same with the right answer green; a nature question where A was picked and B was right; an Emkay question; the score, 9 of 10."></p>
 
-This project already solved exactly this shape of problem once:
-`ovos-skill-sound-like` bundles a small offline core (so the skill
-always works, no setup, no network dependency) with an OPTIONAL online
-fallback (freesound.org, only if the user configures an API key) for
-broader coverage beyond what's bundled. This skill should follow the
-identical pattern:
-
-- **Always works offline**: a bundled, curated snapshot of vetted
-  questions - not the full unfiltered upstream set (see "data
-  curation" below for why).
-- **Optionally richer if online**: live-fetch additional questions
-  from the Open Trivia Database API when a network connection is
-  available, for more variety than the bundled set alone - entirely
-  optional, same as sound-like's freesound.org key.
-
-## Where the data comes from
-
-**[Open Trivia Database](https://opentdb.com)** - free, no API key
-required, **CC BY-SA 4.0** licensed, ~4,000+ community-contributed
-questions across 23+ categories. Real, legitimate, well-documented.
-
-**Ruled out explicitly: jService / Jeopardy-format APIs.** Even though
-presented as an open API, the underlying question content originates
-from a copyrighted, currently-airing TV show - the same category of
-concern already applied to ruling out Trivial Pursuit itself for this
-idea. Not used here, for the same reason.
-
-## The real work before bundling anything: data curation
-
-CC BY-SA 4.0 permits bundling a snapshot with attribution and share-
-alike compliance (a `CREDITS.md` noting the source and license, same
-diligence `ovos-skill-sound-like` applied to its audio sources) - the
-license isn't the blocker. The blocker is quality: community-
-contributed trivia databases are known to contain occasional wrong,
-outdated, or poorly-worded questions, and haven't had this project's
-usual line-by-line review applied (the same kind of review that caught
-Danish false-friend traps in `ovos-skill-convert` and
-`ovos-skill-tuning-fork`, or that declined specific joke categories
-outright in earlier translation work on `ovos-skill-icanhazdadjokes`).
-Before bundling: review and trim to a curated subset rather than
-including the full ~4,000 questions unfiltered, same "own the data
-you ship" standard as every other bundled dataset in this project
-family.
-
-## Format note: multiple choice vs. spoken free-form answer
-
-Open Trivia DB questions come with `correct_answer` and
-`incorrect_answers` - built for a MULTIPLE CHOICE UI. For a voice
-skill, this needs a real design decision:
-- Read out 2-4 options, listen for which one was chosen (closer to
-  the source format, but awkward to speak naturally - "is it A, B,
-  C, or D" doesn't fit a voice-first experience as well as it fits a
-  screen).
-- Or grade a free-form spoken answer against `correct_answer` via
-  text similarity (matches this project's other quiz skills' UX more
-  closely, but a wrong-but-close phrasing risks being marked
-  incorrect unfairly - a real tradeoff, not a solved problem, worth a
-  second opinion before choosing).
-
-## Example exercises
+## Examples
 
 ```
 "start a trivia quiz"
-"quiz me on science trivia"
-"start et trivia spil"
+"let's play trivia"
+"quiz me on art trivia"
+"geography trivia"
+"music trivia"
+"trivia about Emkay"
+"lad os spille trivia"                  (Danish)
+"trivia om kunst"                       (Danish)
+```
+
+Answer with the letter ("B") or with the answer itself ("van Gogh", "eight").
+Say "stop" to end a round; a question nobody answers ends it too.
+
+## A game, not a lesson
+
+This is not one of the `*-practice` skills. Those drill well-defined facts
+and teach before they ask; this is a casual game, for fun, for a family at
+the table. The difference shows in the questions: three options to choose
+from, a mix of subjects, and a score at the end.
+
+## Where the questions come from
+
+All questions ship with the skill - nothing is fetched while you play.
+
+- **From [Wikidata](https://www.wikidata.org)** (CC0): who painted a famous
+  painting, who wrote a classic book, who composed a well-known piece, which
+  country a landmark is in, whose capital a city is, which currency and which
+  official language a country has. `tools/build_questions.py` takes only
+  well-known things, only those with one clear answer, and every name in every
+  language; the two wrong options are other answers of the same kind.
+  Community data isn't perfect, so the result was read through, and what
+  didn't belong in a family game was left out - holy texts ("who wrote it" is
+  faith, not trivia), contested places, national anthems with obscure
+  composers, answers that are changing. The list, with the reason for each, is
+  `BLOCK` in the script.
+- **Our own** (`data/own.json`): questions written for this skill, in every
+  language - how many hearts an octopus has, which mammal really flies, who
+  wrote The Ugly Duckling, where Emkay's name comes from.
+
+The game mixes the two, spreads a round over the kinds of questions, and
+remembers the last rounds' questions so the next ones are new.
+
+## On a screen
+
+On a device with a screen - Emkay, a Mark II, any OVOS with a GUI - the
+question and the three options are shown, the right one turns green and a
+wrong pick red, a dot per question keeps the score, and the total comes at
+the end. Without a screen it is the same game by voice: the options are read
+out.
+
+## Settings
+
+| Setting | Default | |
+|---|---|---|
+| `questions_per_round` | 10 | How many questions a round has (3 to 30) |
+| `show_pictures` | on | Show the questions on the screen |
+
+## Languages
+
+English, Danish, German, Spanish, French, Italian, Dutch, Portuguese (Brazil
+and Portugal), Catalan, Galician and Basque. Names from Wikidata are in every
+language; a question is only asked in a language where all its names are.
+Our own questions and the skill's texts are translated by hand or
+machine-assisted - corrections are welcome.
+
+## Install
+
+```
+pip install ovos-skill-trivia-quiz
 ```
 
 ## Category
 **Entertainment**
 
 ## Tags
-#trivia #quiz #game #idea #design-doc
+#trivia #quiz #game #general-knowledge #family
 
 ## License
 
 Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.
+
+Questions made from [Wikidata](https://www.wikidata.org) (CC0).

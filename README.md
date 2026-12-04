@@ -94,3 +94,7 @@ skill, this needs a real design decision:
 
 ## Tags
 #trivia #quiz #game #idea #design-doc
+
+## License
+
+Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.

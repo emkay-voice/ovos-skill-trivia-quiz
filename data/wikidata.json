@@ -11,9 +11,11 @@
    "fr-FR": "La Joconde",
    "gl-ES": "Mona Lisa",
    "it-IT": "La Gioconda",
+   "nb-NO": "Mona Lisa",
    "nl-NL": "Mona Lisa",
    "pt-BR": "Mona Lisa",
-   "pt-PT": "Mona Lisa"
+   "pt-PT": "Mona Lisa",
+   "sv-SE": "Mona Lisa"
   },
   "Q762": {
    "da-DK": "Leonardo da Vinci",
@@ -22,7 +24,8 @@
    "eu-ES": "Leonardo da Vinci",
    "fr-FR": "Léonard de Vinci",
    "it-IT": "Leonardo da Vinci",
-   "nl-NL": "Leonardo da Vinci"
+   "nl-NL": "Leonardo da Vinci",
+   "sv-SE": "Leonardo da Vinci"
   },
   "Q45585": {
    "ca-ES": "La nit estelada",
@@ -34,9 +37,11 @@
    "fr-FR": "La Nuit étoilée",
    "gl-ES": "A noite estrelada",
    "it-IT": "Notte stellata",
+   "nb-NO": "Stjernenatt",
    "nl-NL": "De sterrennacht",
    "pt-BR": "A Noite Estrelada",
-   "pt-PT": "A Noite Estrelada"
+   "pt-PT": "A Noite Estrelada",
+   "sv-SE": "De sterrennacht"
   },
   "Q5582": {
    "ca-ES": "Vincent van Gogh",
@@ -48,9 +53,11 @@
    "fr-FR": "Vincent van Gogh",
    "gl-ES": "Vincent van Gogh",
    "it-IT": "Vincent van Gogh",
+   "nb-NO": "Vincent van Gogh",
    "nl-NL": "Vincent van Gogh",
    "pt-BR": "Vincent van Gogh",
-   "pt-PT": "Vincent van Gogh"
+   "pt-PT": "Vincent van Gogh",
+   "sv-SE": "Vincent van Gogh"
   },
   "Q185372": {
    "ca-ES": "La noia de la perla",
@@ -62,9 +69,11 @@
    "fr-FR": "La Jeune Fille à la perle",
    "gl-ES": "A rapaza da perla",
    "it-IT": "Ragazza con l'orecchino di perla",
+   "nb-NO": "«Pike med perleøredobb»",
    "nl-NL": "Meisje met de parel",
    "pt-BR": "Moça com o Brinco de Pérola",
-   "pt-PT": "Rapariga com o Brinco de Pérola"
+   "pt-PT": "Rapariga com o Brinco de Pérola",
+   "sv-SE": "Flicka med pärlörhänge"
   },
   "Q41264": {
    "ca-ES": "Johannes Vermeer de Delft",
@@ -76,9 +85,11 @@
    "fr-FR": "Johannes Vermeer",
    "gl-ES": "Johannes Vermeer",
    "it-IT": "Jan Vermeer",
+   "nb-NO": "Johannes Vermeer",
    "nl-NL": "Johannes Vermeer",
    "pt-BR": "Johannes Vermeer",
-   "pt-PT": "Johannes Vermeer"
+   "pt-PT": "Johannes Vermeer",
+   "sv-SE": "Jan Vermeer"
   },
   "Q175036": {
    "ca-ES": "Guernica",
@@ -90,9 +101,11 @@
    "fr-FR": "Guernica",
    "gl-ES": "Guernica",
    "it-IT": "Guernica",
+   "nb-NO": "Guernica",
    "nl-NL": "Guernica",
    "pt-BR": "Guernica",
-   "pt-PT": "Guernica"
+   "pt-PT": "Guernica",
+   "sv-SE": "Guernica"
   },
   "Q5593": {
    "en-US": "Pablo Picasso",
@@ -109,9 +122,11 @@
    "fr-FR": "La Liberté guidant le peuple",
    "gl-ES": "A liberdade guiando o pobo",
    "it-IT": "La Libertà che guida il popolo",
+   "nb-NO": "La Liberté guidant le peuple",
    "nl-NL": "De Vrijheid leidt het volk",
    "pt-BR": "A Liberdade Guiando o Povo",
-   "pt-PT": "A Liberdade Guiando o Povo"
+   "pt-PT": "A Liberdade Guiando o Povo",
+   "sv-SE": "Friheten på barrikaderna"
   },
   "Q33477": {
    "ca-ES": "Eugène Delacroix",
@@ -123,9 +138,11 @@
    "fr-FR": "Eugène Delacroix",
    "gl-ES": "Eugène Delacroix",
    "it-IT": "Eugène Delacroix",
+   "nb-NO": "Eugène Delacroix",
    "nl-NL": "Eugène Delacroix",
    "pt-BR": "Eugène Delacroix",
-   "pt-PT": "Eugène Delacroix"
+   "pt-PT": "Eugène Delacroix",
+   "sv-SE": "Eugène Delacroix"
   },
   "Q219831": {
    "ca-ES": "La ronda de nit",
@@ -137,9 +154,11 @@
    "fr-FR": "La Ronde de nuit",
    "gl-ES": "A rolda nocturna",
    "it-IT": "Ronda di notte",
+   "nb-NO": "«Nattevakten»",
    "nl-NL": "De Nachtwacht",
    "pt-BR": "A Ronda Noturna",
-   "pt-PT": "A Ronda Nocturna"
+   "pt-PT": "A Ronda Nocturna",
+   "sv-SE": "Nattvakten"
   },
   "Q5598": {
    "ca-ES": "Rembrandt van Rijn",
@@ -151,9 +170,11 @@
    "fr-FR": "Rembrandt",
    "gl-ES": "Rembrandt",
    "it-IT": "Rembrandt",
+   "nb-NO": "Rembrandt",
    "nl-NL": "Rembrandt van Rijn",
    "pt-BR": "Rembrandt",
-   "pt-PT": "Rembrandt"
+   "pt-PT": "Rembrandt",
+   "sv-SE": "Rembrandt"
   },
   "Q208758": {
    "ca-ES": "Las Meninas",
@@ -165,9 +186,11 @@
    "fr-FR": "Les Ménines",
    "gl-ES": "As Meninas",
    "it-IT": "Las Meninas",
+   "nb-NO": "Las Meninas",
    "nl-NL": "Las Meninas",
    "pt-BR": "As Meninas",
-   "pt-PT": "As Meninas"
+   "pt-PT": "As Meninas",
+   "sv-SE": "Las Meninas"
   },
   "Q297": {
    "ca-ES": "Diego Velázquez",
@@ -179,9 +202,11 @@
    "fr-FR": "Diego Vélasquez",
    "gl-ES": "Diego Velázquez",
    "it-IT": "Diego Velázquez",
+   "nb-NO": "Diego Velázquez",
    "nl-NL": "Diego Velázquez",
    "pt-BR": "Diego Velázquez",
-   "pt-PT": "Diego Velázquez"
+   "pt-PT": "Diego Velázquez",
+   "sv-SE": "Diego Velázquez"
   },
   "Q151047": {
    "ca-ES": "El naixement de Venus",
@@ -193,9 +218,11 @@
    "fr-FR": "La Naissance de Vénus",
    "gl-ES": "O nacemento de Venus",
    "it-IT": "Nascita di Venere",
+   "nb-NO": "Venus' fødsel",
    "nl-NL": "De Geboorte van Venus",
    "pt-BR": "O Nascimento de Vênus",
-   "pt-PT": "O Nascimento de Vênus"
+   "pt-PT": "O Nascimento de Vênus",
+   "sv-SE": "Venus födelse"
   },
   "Q5669": {
    "ca-ES": "Sandro Botticelli",
@@ -207,9 +234,11 @@
    "fr-FR": "Sandro Botticelli",
    "gl-ES": "Sandro Botticelli",
    "it-IT": "Sandro Botticelli",
+   "nb-NO": "Sandro Botticelli",
    "nl-NL": "Sandro Botticelli",
    "pt-BR": "Sandro Botticelli",
-   "pt-PT": "Sandro Botticelli"
+   "pt-PT": "Sandro Botticelli",
+   "sv-SE": "Sandro Botticelli"
   },
   "Q154469": {
    "ca-ES": "Menjant patates",
@@ -221,9 +250,11 @@
    "fr-FR": "Les Mangeurs de pommes de terre",
    "gl-ES": "Os comedores de patacas",
    "it-IT": "I mangiatori di patate",
+   "nb-NO": "«Potetspiserne»",
    "nl-NL": "De aardappeleters",
    "pt-BR": "Os Comedores de Batata",
-   "pt-PT": "Os Comedores de Batata"
+   "pt-PT": "Os Comedores de Batata",
+   "sv-SE": "Potatisätarna"
   },
   "Q328523": {
    "ca-ES": "Impressió, sol naixent",
@@ -235,9 +266,11 @@
    "fr-FR": "Impression, Soleil levant",
    "gl-ES": "Impresión, sol nacente",
    "it-IT": "Impressione. Levar del sole",
+   "nb-NO": "Impresjon. Soloppgang",
    "nl-NL": "Impression, soleil levant",
    "pt-BR": "Impressão, nascer do sol",
-   "pt-PT": "Impressão, nascer do sol"
+   "pt-PT": "Impressão, nascer do sol",
+   "sv-SE": "Impression. Soluppgång"
   },
   "Q296": {
    "ca-ES": "Claude Monet",
@@ -249,9 +282,11 @@
    "fr-FR": "Claude Monet",
    "gl-ES": "Claude Monet",
    "it-IT": "Claude Monet",
+   "nb-NO": "Claude Monet",
    "nl-NL": "Claude Monet",
    "pt-BR": "Claude Monet",
-   "pt-PT": "Claude Monet"
+   "pt-PT": "Claude Monet",
+   "sv-SE": "Claude Monet"
   },
   "Q1752990": {
    "ca-ES": "La mort de Sòcrates",
@@ -265,7 +300,8 @@
    "it-IT": "Morte di Socrate",
    "nl-NL": "De dood van Socrates",
    "pt-BR": "A Morte de Sócrates",
-   "pt-PT": "A Morte de Sócrates"
+   "pt-PT": "A Morte de Sócrates",
+   "sv-SE": "Sokrates död"
   },
   "Q83155": {
    "ca-ES": "Jacques-Louis David",
@@ -277,9 +313,11 @@
    "fr-FR": "Jacques-Louis David",
    "gl-ES": "Jacques-Louis David",
    "it-IT": "Jacques-Louis David",
+   "nb-NO": "Jacques-Louis David",
    "nl-NL": "Jacques-Louis David",
    "pt-BR": "Jacques-Louis David",
-   "pt-PT": "Jacques-Louis David"
+   "pt-PT": "Jacques-Louis David",
+   "sv-SE": "Jacques-Louis David"
   },
   "Q698487": {
    "ca-ES": "El bes",
@@ -291,9 +329,11 @@
    "fr-FR": "Le Baiser",
    "gl-ES": "O bico",
    "it-IT": "Il bacio",
+   "nb-NO": "Kysset",
    "nl-NL": "De kus",
    "pt-BR": "O beijo",
-   "pt-PT": "O beijo"
+   "pt-PT": "O beijo",
+   "sv-SE": "Kyssen"
   },
   "Q34661": {
    "ca-ES": "Gustav Klimt",
@@ -305,9 +345,11 @@
    "fr-FR": "Gustav Klimt",
    "gl-ES": "Gustav Klimt",
    "it-IT": "Gustav Klimt",
+   "nb-NO": "Gustav Klimt",
    "nl-NL": "Gustav Klimt",
    "pt-BR": "Gustav Klimt",
-   "pt-PT": "Gustav Klimt"
+   "pt-PT": "Gustav Klimt",
+   "sv-SE": "Gustav Klimt"
   },
   "Q474338": {
    "ca-ES": "Dama amb un ermini",
@@ -318,9 +360,11 @@
    "fr-FR": "La Dame à l'hermine",
    "gl-ES": "A dama do armiño",
    "it-IT": "Dama con l'ermellino",
+   "nb-NO": "Damen med hermelinen",
    "nl-NL": "De dame met de hermelijn",
    "pt-BR": "Dama com Arminho",
-   "pt-PT": "Dama com Arminho"
+   "pt-PT": "Dama com Arminho",
+   "sv-SE": "Damen med hermelinen"
   },
   "Q321303": {
    "ca-ES": "El jardí de les delícies",
@@ -332,9 +376,11 @@
    "fr-FR": "Le Jardin des délices",
    "gl-ES": "O xardín das delicias",
    "it-IT": "Trittico del Giardino delle delizie",
+   "nb-NO": "Lystenes hage",
    "nl-NL": "De tuin der lusten",
    "pt-BR": "O Jardim das Delícias Terrenas",
-   "pt-PT": "O Jardim das Delícias Terrenas"
+   "pt-PT": "O Jardim das Delícias Terrenas",
+   "sv-SE": "Lustarnas trädgård"
   },
   "Q130531": {
    "ca-ES": "Hieronymus Bosch",
@@ -346,9 +392,11 @@
    "fr-FR": "Jérôme Bosch",
    "gl-ES": "Hieronymus Bosch",
    "it-IT": "Hieronymus Bosch",
+   "nb-NO": "Hieronymus Bosch",
    "nl-NL": "Jheronimus Bosch",
    "pt-BR": "Hieronymus Bosch",
-   "pt-PT": "Hieronymus Bosch"
+   "pt-PT": "Hieronymus Bosch",
+   "sv-SE": "Hieronymus Bosch"
   },
   "Q25729": {
    "ca-ES": "La persistència de la memòria",
@@ -361,7 +409,8 @@
    "it-IT": "La persistenza della memoria",
    "nl-NL": "De volharding der herinnering",
    "pt-BR": "A Persistência da Memória",
-   "pt-PT": "A Persistência da Memória"
+   "pt-PT": "A Persistência da Memória",
+   "sv-SE": "Minnets envishet"
   },
   "Q5577": {
    "ca-ES": "Salvador Dalí i Domènech",
@@ -373,9 +422,11 @@
    "fr-FR": "Salvador Dalí",
    "gl-ES": "Salvador Dalí",
    "it-IT": "Salvador Dalí",
+   "nb-NO": "Salvador Dalí",
    "nl-NL": "Salvador Dalí",
    "pt-BR": "Salvador Dalí",
-   "pt-PT": "Salvador Dalí"
+   "pt-PT": "Salvador Dalí",
+   "sv-SE": "Salvador Dalí"
   },
   "Q212616": {
    "ca-ES": "El rai de la Medusa",
@@ -387,9 +438,11 @@
    "fr-FR": "Le Radeau de la Méduse",
    "gl-ES": "A Balsa da Medusa",
    "it-IT": "La zattera della Medusa",
+   "nb-NO": "«Medusas flåte»",
    "nl-NL": "Het vlot van de Medusa",
    "pt-BR": "A Balsa da Medusa",
-   "pt-PT": "A Balsa da Medusa"
+   "pt-PT": "A Balsa da Medusa",
+   "sv-SE": "Medusas flotte"
   },
   "Q184212": {
    "ca-ES": "Théodore Géricault",
@@ -401,9 +454,11 @@
    "fr-FR": "Théodore Géricault",
    "gl-ES": "Théodore Géricault",
    "it-IT": "Théodore Géricault",
+   "nb-NO": "Théodore Géricault",
    "nl-NL": "Théodore Géricault",
    "pt-BR": "Théodore Géricault",
-   "pt-PT": "Théodore Géricault"
+   "pt-PT": "Théodore Géricault",
+   "sv-SE": "Théodore Géricault"
   },
   "Q478271": {
    "ca-ES": "Cosacs zaporoges escrivint una carta al Sultà",
@@ -424,9 +479,11 @@
    "fr-FR": "Ilia Répine",
    "gl-ES": "Ilia Repin",
    "it-IT": "Il'ja Efimovič Repin",
+   "nb-NO": "Ilja Repin",
    "nl-NL": "Ilja Repin",
    "pt-BR": "Ilya Yefimovich Repin",
-   "pt-PT": "Ilya Yefimovich Repin"
+   "pt-PT": "Ilya Yefimovich Repin",
+   "sv-SE": "Ilja Repin"
   },
   "Q464782": {
    "ca-ES": "Gòtic americà",
@@ -437,9 +494,11 @@
    "eu-ES": "American Gothic",
    "fr-FR": "American Gothic",
    "it-IT": "American Gothic",
+   "nb-NO": "American Gothic",
    "nl-NL": "American Gothic",
    "pt-BR": "American Gothic",
-   "pt-PT": "Gótico Americano"
+   "pt-PT": "Gótico Americano",
+   "sv-SE": "American Gothic"
   },
   "Q217434": {
    "ca-ES": "Grant Wood",
@@ -451,9 +510,11 @@
    "fr-FR": "Grant Wood",
    "gl-ES": "Grant Wood",
    "it-IT": "Grant Wood",
+   "nb-NO": "Grant Wood",
    "nl-NL": "Grant Wood",
    "pt-BR": "Grant Wood",
-   "pt-PT": "Grant Wood"
+   "pt-PT": "Grant Wood",
+   "sv-SE": "Grant Wood"
   },
   "Q661378": {
    "ca-ES": "Lliçó d'anatomia del Dr. Nicolaes Tulp",
@@ -467,7 +528,8 @@
    "it-IT": "Lezione di anatomia del dottor Nicolaes Tulp",
    "nl-NL": "De anatomische les van Dr. Nicolaes Tulp",
    "pt-BR": "A Lição de Anatomia do Dr. Tulp",
-   "pt-PT": "A Lição de Anatomia do Dr. Tulp"
+   "pt-PT": "A Lição de Anatomia do Dr. Tulp",
+   "sv-SE": "Doktor Nicolaes Tulps anatomilektion"
   },
   "Q1091086": {
    "ca-ES": "El tres de maig",
@@ -478,8 +540,10 @@
    "fr-FR": "Tres de mayo",
    "gl-ES": "O 3 de maio en Madrid",
    "it-IT": "3 maggio 1808",
+   "nb-NO": "Henrettelsene 3. mai 1808",
    "pt-BR": "Três de Maio de 1808 em Madrid",
-   "pt-PT": "Três de Maio de 1808 em Madrid"
+   "pt-PT": "Três de Maio de 1808 em Madrid",
+   "sv-SE": "Den tredje maj 1808"
   },
   "Q5432": {
    "ca-ES": "Francisco de Goya y Lucientes",
@@ -491,9 +555,11 @@
    "fr-FR": "Francisco de Goya",
    "gl-ES": "Francisco José de Goya y Lucientes",
    "it-IT": "Francisco Goya",
+   "nb-NO": "Francisco Goya",
    "nl-NL": "Francisco Goya",
    "pt-BR": "Francisco de Goya",
-   "pt-PT": "Francisco de Goya"
+   "pt-PT": "Francisco de Goya",
+   "sv-SE": "Francisco de Goya"
   },
   "Q167605": {
    "ca-ES": "La lletera",
@@ -504,9 +570,11 @@
    "eu-ES": "Esneduna",
    "fr-FR": "La Laitière",
    "it-IT": "Lattaia",
+   "nb-NO": "«Melkepiken»",
    "nl-NL": "Het melkmeisje",
    "pt-BR": "A Leiteira",
-   "pt-PT": "A Leiteira"
+   "pt-PT": "A Leiteira",
+   "sv-SE": "Kökspiga som häller upp mjölk"
   },
   "Q683274": {
    "ca-ES": "Ball al Moulin de la Galette",
@@ -519,7 +587,8 @@
    "it-IT": "Bal au moulin de la Galette",
    "nl-NL": "Bal du Moulin de la Galette",
    "pt-BR": "O Baile no Moulin de la Galette",
-   "pt-PT": "O Baile no Moulin de la Galette"
+   "pt-PT": "O Baile no Moulin de la Galette",
+   "sv-SE": "Bal du moulin de la Galette"
   },
   "Q39931": {
    "ca-ES": "Pierre-Auguste Renoir",
@@ -531,9 +600,11 @@
    "fr-FR": "Auguste Renoir",
    "gl-ES": "Pierre-Auguste Renoir",
    "it-IT": "Pierre-Auguste Renoir",
+   "nb-NO": "Pierre-Auguste Renoir",
    "nl-NL": "Pierre-Auguste Renoir",
    "pt-BR": "Auguste Renoir",
-   "pt-PT": "Pierre-Auguste Renoir"
+   "pt-PT": "Pierre-Auguste Renoir",
+   "sv-SE": "Auguste Renoir"
   },
   "Q220859": {
    "ca-ES": "El matrimoni Arnolfini",
@@ -545,9 +616,11 @@
    "fr-FR": "Les Époux Arnolfini",
    "gl-ES": "O matrimonio Arnolfini",
    "it-IT": "Ritratto dei coniugi Arnolfini",
+   "nb-NO": "Arnolfinis bryllup",
    "nl-NL": "Portret van Giovanni Arnolfini en zijn vrouw",
    "pt-BR": "O Casal Arnolfini",
-   "pt-PT": "O Casal Arnolfini"
+   "pt-PT": "O Casal Arnolfini",
+   "sv-SE": "Makarna Arnolfinis trolovning"
   },
   "Q102272": {
    "ca-ES": "Jan van Eyck",
@@ -559,9 +632,11 @@
    "fr-FR": "Jan van Eyck",
    "gl-ES": "Jan van Eyck",
    "it-IT": "Jan van Eyck",
+   "nb-NO": "Jan van Eyck",
    "nl-NL": "Jan van Eyck",
    "pt-BR": "Jan van Eyck",
-   "pt-PT": "Jan van Eyck"
+   "pt-PT": "Jan van Eyck",
+   "sv-SE": "Jan van Eyck"
   },
   "Q476458": {
    "ca-ES": "El jurament dels Horacis",
@@ -575,7 +650,8 @@
    "it-IT": "Il giuramento degli Orazi",
    "nl-NL": "De eed van de Horatii",
    "pt-BR": "O Juramento dos Horácios",
-   "pt-PT": "O Juramento dos Horácios"
+   "pt-PT": "O Juramento dos Horácios",
+   "sv-SE": "Horatiernas ed"
   },
   "Q549847": {
    "ca-ES": "La primavera",
@@ -588,7 +664,8 @@
    "it-IT": "Primavera",
    "nl-NL": "La Primavera",
    "pt-BR": "A Primavera",
-   "pt-PT": "A Primavera"
+   "pt-PT": "A Primavera",
+   "sv-SE": "Primavera"
   },
   "Q500985": {
    "ca-ES": "Els caçadors en la neu",
@@ -601,7 +678,8 @@
    "it-IT": "Cacciatori nella neve",
    "nl-NL": "Jagers in de sneeuw",
    "pt-BR": "Caçadores na Neve",
-   "pt-PT": "Caçadores na Neve"
+   "pt-PT": "Caçadores na Neve",
+   "sv-SE": "Jägarna i snön"
   },
   "Q43270": {
    "ca-ES": "Pieter Brueghel el Vell",
@@ -613,9 +691,11 @@
    "fr-FR": "Pieter Brueghel l'Ancien",
    "gl-ES": "Pieter Brueghel o Vello",
    "it-IT": "Pieter Bruegel il Vecchio",
+   "nb-NO": "Pieter Brueghel den eldre",
    "nl-NL": "Pieter Bruegel de Oude",
    "pt-BR": "Pieter Bruegel, o Velho",
-   "pt-PT": "Pieter Bruegel, o Velho"
+   "pt-PT": "Pieter Bruegel, o Velho",
+   "sv-SE": "Pieter Bruegel d.ä."
   },
   "Q604761": {
    "ca-ES": "El noi blau",
@@ -629,7 +709,8 @@
    "it-IT": "Il ragazzo in azzurro",
    "nl-NL": "Blue Boy",
    "pt-BR": "O menino azul",
-   "pt-PT": "O menino azul"
+   "pt-PT": "O menino azul",
+   "sv-SE": "Den blå pojken"
   },
   "Q192720": {
    "ca-ES": "Thomas Gainsborough",
@@ -641,9 +722,11 @@
    "fr-FR": "Thomas Gainsborough",
    "gl-ES": "Thomas Gainsborough",
    "it-IT": "Thomas Gainsborough",
+   "nb-NO": "Thomas Gainsborough",
    "nl-NL": "Thomas Gainsborough",
    "pt-BR": "Thomas Gainsborough",
-   "pt-PT": "Thomas Gainsborough"
+   "pt-PT": "Thomas Gainsborough",
+   "sv-SE": "Thomas Gainsborough"
   },
   "Q1245354": {
    "ca-ES": "El bar del Folies Bergère",
@@ -657,7 +740,8 @@
    "it-IT": "Il bar delle Folies-Bergère",
    "nl-NL": "Een bar in de Folies-Bergère",
    "pt-BR": "Um Bar em Folies-Bergère",
-   "pt-PT": "Um Bar em Folies-Bergère"
+   "pt-PT": "Um Bar em Folies-Bergère",
+   "sv-SE": "En bar i Folies Bergère"
   },
   "Q40599": {
    "ca-ES": "Édouard Manet",
@@ -669,9 +753,11 @@
    "fr-FR": "Édouard Manet",
    "gl-ES": "Édouard Manet",
    "it-IT": "Édouard Manet",
+   "nb-NO": "Édouard Manet",
    "nl-NL": "Édouard Manet",
    "pt-BR": "Édouard Manet",
-   "pt-PT": "Édouard Manet"
+   "pt-PT": "Édouard Manet",
+   "sv-SE": "Édouard Manet"
   },
   "Q83872": {
    "ca-ES": "Noctàmbuls",
@@ -684,7 +770,8 @@
    "it-IT": "I nottambuli",
    "nl-NL": "Nighthawks",
    "pt-BR": "Nighthawks",
-   "pt-PT": "Nighthawks"
+   "pt-PT": "Nighthawks",
+   "sv-SE": "Nattugglor"
   },
   "Q203401": {
    "ca-ES": "Edward Hopper",
@@ -696,9 +783,11 @@
    "fr-FR": "Edward Hopper",
    "gl-ES": "Edward Hopper",
    "it-IT": "Edward Hopper",
+   "nb-NO": "Edward Hopper",
    "nl-NL": "Edward Hopper",
    "pt-BR": "Edward Hopper",
-   "pt-PT": "Edward Hopper"
+   "pt-PT": "Edward Hopper",
+   "sv-SE": "Edward Hopper"
   },
   "Q328079": {
    "ca-ES": "Madonna Sixtina",
@@ -708,9 +797,11 @@
    "es-ES": "Madonna Sixtina",
    "fr-FR": "La Madone Sixtine",
    "it-IT": "Madonna Sistina",
+   "nb-NO": "Sixtinske Madonna",
    "nl-NL": "Sixtijnse Madonna",
    "pt-BR": "Madona Sistina",
-   "pt-PT": "Madona Sistina"
+   "pt-PT": "Madona Sistina",
+   "sv-SE": "Sixtinska madonnan"
   },
   "Q5597": {
    "ca-ES": "Raffaello Sanzio",
@@ -722,9 +813,11 @@
    "fr-FR": "Raphaël",
    "gl-ES": "Rafael",
    "it-IT": "Raffaello Sanzio",
+   "nb-NO": "Rafael",
    "nl-NL": "Rafaël Santi",
    "pt-BR": "Rafael Sanzio",
-   "pt-PT": "Rafael Sanzio"
+   "pt-PT": "Rafael Sanzio",
+   "sv-SE": "Rafael"
   },
   "Q533619": {
    "ca-ES": "Proverbis neerlandesos",
@@ -737,7 +830,8 @@
    "it-IT": "Proverbi fiamminghi",
    "nl-NL": "Nederlandse Spreekwoorden",
    "pt-BR": "Provérbios Neerlandeses",
-   "pt-PT": "Provérbios Neerlandeses"
+   "pt-PT": "Provérbios Neerlandeses",
+   "sv-SE": "Nederländska ordspråk"
   },
   "Q1133420": {
    "ca-ES": "La rendició de Breda",
@@ -749,9 +843,11 @@
    "fr-FR": "La Reddition de Bréda",
    "gl-ES": "A rendición de Breda",
    "it-IT": "Resa di Breda",
+   "nb-NO": "Bredas kapitulasjon",
    "nl-NL": "De overgave van Breda",
    "pt-BR": "A Rendição de Breda",
-   "pt-PT": "A Rendição de Breda"
+   "pt-PT": "A Rendição de Breda",
+   "sv-SE": "Bredas kapitulation"
   },
   "Q1070896": {
    "ca-ES": "La novena onada",
@@ -765,7 +861,8 @@
    "it-IT": "La nona onda",
    "nl-NL": "De negende golf",
    "pt-BR": "A Nona Onda",
-   "pt-PT": "A Nona Onda"
+   "pt-PT": "A Nona Onda",
+   "sv-SE": "Nionde vågen"
   },
   "Q181568": {
    "ca-ES": "Ivan Aivazovski",
@@ -777,9 +874,11 @@
    "fr-FR": "Ivan Aïvazovski",
    "gl-ES": "Iván Aivazovsky",
    "it-IT": "Ivan Konstantinovič Ajvazovskij",
+   "nb-NO": "Ivan Ajvazovskij",
    "nl-NL": "Ivan Aivazovski",
    "pt-BR": "Ivan Konstantinovich Aivazovskii",
-   "pt-PT": "Ivan Konstantinovich Aivazovskii"
+   "pt-PT": "Ivan Konstantinovich Aivazovskii",
+   "sv-SE": "Ivan Ajvazovskij"
   },
   "Q1170315": {
    "ca-ES": "Quadrat negre sobre fons blanc",
@@ -790,7 +889,9 @@
    "eu-ES": "Karratu beltza",
    "fr-FR": "Carré noir sur fond blanc",
    "it-IT": "Quadrato nero",
-   "nl-NL": "Zwart vierkant"
+   "nb-NO": "Sort kvadrat",
+   "nl-NL": "Zwart vierkant",
+   "sv-SE": "Svart kvadrat"
   },
   "Q130777": {
    "ca-ES": "Kazimir Malèvitx",
@@ -802,9 +903,11 @@
    "fr-FR": "Kasimir Malevitch",
    "gl-ES": "Kasimir Malevich",
    "it-IT": "Kazimir Severinovič Malevič",
+   "nb-NO": "Kasimir Malevitsj",
    "nl-NL": "Kazimir Malevitsj",
    "pt-BR": "Kazimir Malevich",
-   "pt-PT": "Kazimir Malevich"
+   "pt-PT": "Kazimir Malevich",
+   "sv-SE": "Kazimir Malevitj"
   },
   "Q175628": {
    "ca-ES": "Barge Haulers on the Volga",
@@ -817,7 +920,8 @@
    "it-IT": "I battellieri del Volga",
    "nl-NL": "Barge Haulers on the Volga",
    "pt-BR": "Rebocadores do Volga",
-   "pt-PT": "Rebocadores do Volga"
+   "pt-PT": "Rebocadores do Volga",
+   "sv-SE": "Pråmdragarna på Volga"
   },
   "Q8275": {
    "ca-ES": "Ilíada",
@@ -829,9 +933,11 @@
    "fr-FR": "Iliade",
    "gl-ES": "Ilíada",
    "it-IT": "Iliade",
+   "nb-NO": "Iliaden",
    "nl-NL": "Ilias",
    "pt-BR": "Ilíada",
-   "pt-PT": "Ilíada"
+   "pt-PT": "Ilíada",
+   "sv-SE": "Iliaden"
   },
   "Q6691": {
    "ca-ES": "Homer",
@@ -843,9 +949,11 @@
    "fr-FR": "Homère",
    "gl-ES": "Homero",
    "it-IT": "Omero",
+   "nb-NO": "Homer",
    "nl-NL": "Homeros",
    "pt-BR": "Homero",
-   "pt-PT": "Homero"
+   "pt-PT": "Homero",
+   "sv-SE": "Homeros"
   },
   "Q35160": {
    "ca-ES": "Odissea",
@@ -857,9 +965,11 @@
    "fr-FR": "Odyssée",
    "gl-ES": "Odisea",
    "it-IT": "Odissea",
+   "nb-NO": "Odysseen",
    "nl-NL": "Odyssee",
    "pt-BR": "Odisseia",
-   "pt-PT": "Odisseia"
+   "pt-PT": "Odisseia",
+   "sv-SE": "Odysséen"
   },
   "Q25338": {
    "ca-ES": "El Petit Príncep",
@@ -871,9 +981,11 @@
    "fr-FR": "Le Petit Prince",
    "gl-ES": "O Principiño",
    "it-IT": "Il piccolo principe",
+   "nb-NO": "Den lille prinsen",
    "nl-NL": "Le Petit Prince",
    "pt-BR": "O Pequeno Príncipe",
-   "pt-PT": "O Principezinho"
+   "pt-PT": "O Principezinho",
+   "sv-SE": "Lille prinsen"
   },
   "Q2908": {
    "ca-ES": "Antoine de Saint-Exupéry",
@@ -885,9 +997,11 @@
    "fr-FR": "Antoine de Saint-Exupéry",
    "gl-ES": "Antoine de Saint-Exupéry",
    "it-IT": "Antoine de Saint-Exupéry",
+   "nb-NO": "Antoine de Saint-Exupéry",
    "nl-NL": "Antoine de Saint-Exupery",
    "pt-BR": "Antoine de Saint-Exupéry",
-   "pt-PT": "Antoine de Saint-Exupéry"
+   "pt-PT": "Antoine de Saint-Exupéry",
+   "sv-SE": "Antoine de Saint-Exupéry"
   },
   "Q15228": {
    "ca-ES": "El Senyor dels Anells",
@@ -899,9 +1013,11 @@
    "fr-FR": "Le Seigneur des anneaux",
    "gl-ES": "O Señor dos Aneis",
    "it-IT": "Il Signore degli Anelli",
+   "nb-NO": "Ringenes herre",
    "nl-NL": "In de ban van de ring",
    "pt-BR": "O Senhor dos Anéis",
-   "pt-PT": "O Senhor dos Anéis"
+   "pt-PT": "O Senhor dos Anéis",
+   "sv-SE": "Sagan om ringen"
   },
   "Q892": {
    "ca-ES": "J. R. R. Tolkien",
@@ -913,9 +1029,11 @@
    "fr-FR": "J. R. R. Tolkien",
    "gl-ES": "J. R. R. Tolkien",
    "it-IT": "J. R. R. Tolkien",
+   "nb-NO": "J.R.R. Tolkien",
    "nl-NL": "J.R.R. Tolkien",
    "pt-BR": "J. R. R. Tolkien",
-   "pt-PT": "J. R. R. Tolkien"
+   "pt-PT": "J. R. R. Tolkien",
+   "sv-SE": "J.R.R. Tolkien"
   },
   "Q480": {
    "ca-ES": "El Quixot",
@@ -927,9 +1045,11 @@
    "fr-FR": "Don Quichotte",
    "gl-ES": "Don Quixote da Mancha",
    "it-IT": "Don Chisciotte della Mancia",
+   "nb-NO": "Don Quijote",
    "nl-NL": "Don Quichot",
    "pt-BR": "Dom Quixote",
-   "pt-PT": "Dom Quixote"
+   "pt-PT": "Dom Quixote",
+   "sv-SE": "Don Quijote"
   },
   "Q5682": {
    "ca-ES": "Miguel de Cervantes Saavedra",
@@ -941,9 +1061,11 @@
    "fr-FR": "Miguel de Cervantes",
    "gl-ES": "Miguel de Cervantes",
    "it-IT": "Miguel de Cervantes",
+   "nb-NO": "Miguel de Cervantes",
    "nl-NL": "Miguel de Cervantes",
    "pt-BR": "Miguel de Cervantes",
-   "pt-PT": "Miguel de Cervantes"
+   "pt-PT": "Miguel de Cervantes",
+   "sv-SE": "Miguel de Cervantes"
   },
   "Q208460": {
    "en-US": "Nineteen Eighty-Four"
@@ -958,9 +1080,11 @@
    "fr-FR": "George Orwell",
    "gl-ES": "George Orwell",
    "it-IT": "George Orwell",
+   "nb-NO": "George Orwell",
    "nl-NL": "George Orwell",
    "pt-BR": "George Orwell",
-   "pt-PT": "George Orwell"
+   "pt-PT": "George Orwell",
+   "sv-SE": "George Orwell"
   },
   "Q40185": {
    "ca-ES": "La Divina Comèdia",
@@ -972,9 +1096,11 @@
    "fr-FR": "La Divine Comédie",
    "gl-ES": "A divina comedia",
    "it-IT": "Divina Commedia",
+   "nb-NO": "Den guddommelige komedie",
    "nl-NL": "De goddelijke komedie",
    "pt-BR": "Divina Comédia",
-   "pt-PT": "Divina Comédia"
+   "pt-PT": "Divina Comédia",
+   "sv-SE": "Den gudomliga komedin"
   },
   "Q1067": {
    "da-DK": "Dante Alighieri",
@@ -982,7 +1108,8 @@
    "en-US": "Dante Alighieri",
    "es-ES": "Dante Alighieri",
    "fr-FR": "Dante Alighieri",
-   "nl-NL": "Dante Alighieri"
+   "nl-NL": "Dante Alighieri",
+   "sv-SE": "Dante Alighieri"
   },
   "Q92640": {
    "ca-ES": "Alícia en terra de meravelles",
@@ -993,9 +1120,11 @@
    "eu-ES": "Alizia herrialde miresgarrian",
    "fr-FR": "Les Aventures d'Alice au pays des merveilles",
    "gl-ES": "Alicia no País das marabillas",
+   "nb-NO": "Alice i Eventyrland",
    "nl-NL": "Alice's Adventures in Wonderland",
    "pt-BR": "Alice no País das Maravilhas",
-   "pt-PT": "Alice no País das Maravilhas"
+   "pt-PT": "Alice no País das Maravilhas",
+   "sv-SE": "Alice i Underlandet"
   },
   "Q38082": {
    "ca-ES": "Lewis Carroll",
@@ -1007,9 +1136,11 @@
    "fr-FR": "Lewis Carroll",
    "gl-ES": "Lewis Carroll",
    "it-IT": "Lewis Carroll",
+   "nb-NO": "Lewis Carroll",
    "nl-NL": "Lewis Carroll",
    "pt-BR": "Lewis Carroll",
-   "pt-PT": "Lewis Carroll"
+   "pt-PT": "Lewis Carroll",
+   "sv-SE": "Lewis Carroll"
   },
   "Q1396889": {
    "ca-ES": "La rebel·lió dels animals",
@@ -1021,9 +1152,11 @@
    "fr-FR": "La Ferme des animaux",
    "gl-ES": "A revolta dos animais",
    "it-IT": "La fattoria degli animali",
+   "nb-NO": "Kamerat Napoleon",
    "nl-NL": "Animal Farm",
    "pt-BR": "Revolução dos Bichos",
-   "pt-PT": "O Triunfo dos Porcos"
+   "pt-PT": "O Triunfo dos Porcos",
+   "sv-SE": "Djurfarmen"
   },
   "Q74287": {
    "ca-ES": "El hòbbit",
@@ -1035,9 +1168,11 @@
    "fr-FR": "Le Hobbit",
    "gl-ES": "O hobbit",
    "it-IT": "Lo Hobbit",
+   "nb-NO": "Hobbiten",
    "nl-NL": "De Hobbit",
    "pt-BR": "O Hobbit",
-   "pt-PT": "O Hobbit"
+   "pt-PT": "O Hobbit",
+   "sv-SE": "Bilbo – En hobbits äventyr"
   },
   "Q8265": {
    "ca-ES": "El somni del pavelló vermell",
@@ -1049,9 +1184,11 @@
    "fr-FR": "Le Rêve dans le pavillon rouge",
    "gl-ES": "O soño da cámara vermella",
    "it-IT": "Il sogno della camera rossa",
+   "nb-NO": "Drømmen om det røde kammeret",
    "nl-NL": "Droom van de rode kamer",
    "pt-BR": "O Sonho da Câmara Vermelha",
-   "pt-PT": "O Sonho da Câmara Vermelha"
+   "pt-PT": "O Sonho da Câmara Vermelha",
+   "sv-SE": "Drömmar om röda gemak"
   },
   "Q182874": {
    "ca-ES": "Cao Xueqin",
@@ -1062,9 +1199,11 @@
    "fr-FR": "Cao Xueqin",
    "gl-ES": "Cao Xueqin",
    "it-IT": "Cao Xueqin",
+   "nb-NO": "Cao Xueqin",
    "nl-NL": "Cao Xueqin",
    "pt-BR": "Cao Xueqin",
-   "pt-PT": "Cao Xueqin"
+   "pt-PT": "Cao Xueqin",
+   "sv-SE": "Cao Xueqin"
   },
   "Q60220": {
    "ca-ES": "Eneida",
@@ -1076,9 +1215,11 @@
    "fr-FR": "Énéide",
    "gl-ES": "Eneida",
    "it-IT": "Eneide",
+   "nb-NO": "Æneiden",
    "nl-NL": "Aeneis",
    "pt-BR": "Eneida",
-   "pt-PT": "Eneida"
+   "pt-PT": "Eneida",
+   "sv-SE": "Aeneiden"
   },
   "Q1398": {
    "ca-ES": "Virgili",
@@ -1090,9 +1231,11 @@
    "fr-FR": "Virgile",
    "gl-ES": "Virxilio",
    "it-IT": "Publio Virgilio Marone",
+   "nb-NO": "Vergil",
    "nl-NL": "Vergilius",
    "pt-BR": "Virgílio",
-   "pt-PT": "Virgílio"
+   "pt-PT": "Virgílio",
+   "sv-SE": "Vergilius"
   },
   "Q8269": {
    "ca-ES": "Genji Monogatari",
@@ -1104,9 +1247,11 @@
    "fr-FR": "Le Dit du Genji",
    "gl-ES": "Genji Monogatari",
    "it-IT": "Genji monogatari",
+   "nb-NO": "Fortellingen om Genji",
    "nl-NL": "Genji monogatari",
    "pt-BR": "Genji Monogatari",
-   "pt-PT": "O Romance de Genji"
+   "pt-PT": "O Romance de Genji",
+   "sv-SE": "Berättelsen om Genji"
   },
   "Q81731": {
    "ca-ES": "Murasaki Shikibu",
@@ -1118,9 +1263,11 @@
    "fr-FR": "Murasaki Shikibu",
    "gl-ES": "Murasaki Shikibu",
    "it-IT": "Murasaki Shikibu",
+   "nb-NO": "Murasaki Shikibu",
    "nl-NL": "Murasaki Shikibu",
    "pt-BR": "Murasaki Shikibu",
-   "pt-PT": "Murasaki Shikibu"
+   "pt-PT": "Murasaki Shikibu",
+   "sv-SE": "Murasaki Shikibu"
   },
   "Q165318": {
    "ca-ES": "Crim i càstig",
@@ -1132,9 +1279,11 @@
    "fr-FR": "Crime et châtiment",
    "gl-ES": "Crime e castigo",
    "it-IT": "Delitto e castigo",
+   "nb-NO": "Forbrytelse og straff",
    "nl-NL": "Misdaad en straf",
    "pt-BR": "Crime e Castigo",
-   "pt-PT": "Crime e Castigo"
+   "pt-PT": "Crime e Castigo",
+   "sv-SE": "Brott och straff"
   },
   "Q991": {
    "ca-ES": "Fiódor Dostoievski",
@@ -1146,9 +1295,11 @@
    "fr-FR": "Fiodor Dostoïevski",
    "gl-ES": "Fiódor Dostoievski",
    "it-IT": "Fëdor Dostoevskij",
+   "nb-NO": "Fjodor Dostojevskij",
    "nl-NL": "Fjodor Dostojevski",
    "pt-BR": "Fiódor Dostoiévski",
-   "pt-PT": "Fiódor Dostoiévski"
+   "pt-PT": "Fiódor Dostoiévski",
+   "sv-SE": "Fjodor Dostojevskij"
   },
   "Q147787": {
    "ca-ES": "Anna Karènina",
@@ -1160,9 +1311,11 @@
    "fr-FR": "Anna Karénine",
    "gl-ES": "Anna Karenina",
    "it-IT": "Anna Karenina",
+   "nb-NO": "Anna Karenina",
    "nl-NL": "Anna Karenina",
    "pt-BR": "Anna Karenina",
-   "pt-PT": "Anna Karenina"
+   "pt-PT": "Anna Karenina",
+   "sv-SE": "Anna Karenina"
   },
   "Q7243": {
    "ca-ES": "Lev Tolstoi",
@@ -1174,9 +1327,11 @@
    "fr-FR": "Léon Tolstoï",
    "gl-ES": "Lev Tolstoi",
    "it-IT": "Lev Tolstoj",
+   "nb-NO": "Lev Tolstoj",
    "nl-NL": "Lev Nikolajevitsj Tolstoj",
    "pt-BR": "Liev Tolstói",
-   "pt-PT": "Liev Tolstói"
+   "pt-PT": "Liev Tolstói",
+   "sv-SE": "Lev Tolstoj"
   },
   "Q11859": {
    "ca-ES": "La Sireneta",
@@ -1188,9 +1343,11 @@
    "fr-FR": "La Petite Sirène",
    "gl-ES": "A sereíña",
    "it-IT": "La sirenetta",
+   "nb-NO": "Den lille havfrue",
    "nl-NL": "De kleine zeemeermin",
    "pt-BR": "A Pequena Sereia",
-   "pt-PT": "A Pequena Sereia"
+   "pt-PT": "A Pequena Sereia",
+   "sv-SE": "Den lilla sjöjungfrun"
   },
   "Q5673": {
    "ca-ES": "Hans Christian Andersen",
@@ -1202,9 +1359,11 @@
    "fr-FR": "Hans Christian Andersen",
    "gl-ES": "Hans Christian Andersen",
    "it-IT": "Hans Christian Andersen",
+   "nb-NO": "H.C. Andersen",
    "nl-NL": "Hans Christian Andersen",
    "pt-BR": "Hans Christian Andersen",
-   "pt-PT": "Hans Christian Andersen"
+   "pt-PT": "Hans Christian Andersen",
+   "sv-SE": "H.C. Andersen"
   },
   "Q43361": {
    "ca-ES": "Harry Potter i la pedra filosofal",
@@ -1216,16 +1375,20 @@
    "fr-FR": "Harry Potter à l'école des sorciers",
    "gl-ES": "Harry Potter e a pedra filosofal",
    "it-IT": "Harry Potter e la pietra filosofale",
+   "nb-NO": "Harry Potter og de vises stein",
    "nl-NL": "Harry Potter en de Steen der Wijzen",
    "pt-BR": "Harry Potter e a Pedra Filosofal",
-   "pt-PT": "Harry Potter e a Pedra Filosofal"
+   "pt-PT": "Harry Potter e a Pedra Filosofal",
+   "sv-SE": "Harry Potter och de vises sten"
   },
   "Q34660": {
    "ca-ES": "Joanne Rowling",
    "da-DK": "J.K. Rowling",
    "de-DE": "Joanne K. Rowling",
    "en-US": "J. K. Rowling",
-   "nl-NL": "Joanne Rowling"
+   "nb-NO": "J.K. Rowling",
+   "nl-NL": "Joanne Rowling",
+   "sv-SE": "J.K. Rowling"
   },
   "Q123397": {
    "ca-ES": "La República",
@@ -1237,9 +1400,11 @@
    "fr-FR": "La République",
    "gl-ES": "A República",
    "it-IT": "La Repubblica",
+   "nb-NO": "Staten",
    "nl-NL": "Staat",
    "pt-BR": "A República",
-   "pt-PT": "A República"
+   "pt-PT": "A República",
+   "sv-SE": "Staten"
   },
   "Q859": {
    "ca-ES": "Plató",
@@ -1251,9 +1416,11 @@
    "fr-FR": "Platon",
    "gl-ES": "Platón",
    "it-IT": "Platone",
+   "nb-NO": "Platon",
    "nl-NL": "Plato",
    "pt-BR": "Platão",
-   "pt-PT": "Platão"
+   "pt-PT": "Platão",
+   "sv-SE": "Platon"
   },
   "Q178869": {
    "ca-ES": "Cent anys de solitud",
@@ -1265,13 +1432,16 @@
    "fr-FR": "Cent Ans de solitude",
    "gl-ES": "Cien años de soledad",
    "it-IT": "Cent'anni di solitudine",
+   "nb-NO": "Hundre års ensomhet",
    "nl-NL": "Honderd jaar eenzaamheid",
    "pt-BR": "Cem Anos de Solidão",
-   "pt-PT": "Cem Anos de Solidão"
+   "pt-PT": "Cem Anos de Solidão",
+   "sv-SE": "Hundra år av ensamhet"
   },
   "Q5878": {
    "de-DE": "Gabriel García Márquez",
-   "en-US": "Gabriel García Márquez"
+   "en-US": "Gabriel García Márquez",
+   "sv-SE": "Gabriel García Márquez"
   },
   "Q131719": {
    "ca-ES": "El Príncep",
@@ -1283,9 +1453,11 @@
    "fr-FR": "Le Prince",
    "gl-ES": "O príncipe",
    "it-IT": "Il principe",
+   "nb-NO": "Fyrsten",
    "nl-NL": "De vorst",
    "pt-BR": "O Príncipe",
-   "pt-PT": "O Príncipe"
+   "pt-PT": "O Príncipe",
+   "sv-SE": "Fursten"
   },
   "Q1399": {
    "ca-ES": "Nicolau Maquiavel",
@@ -1308,9 +1480,11 @@
    "fr-FR": "Orgueil et Préjugés",
    "gl-ES": "Orgullo e prexuízo",
    "it-IT": "Orgoglio e pregiudizio",
+   "nb-NO": "Stolthet og fordom",
    "nl-NL": "Pride and Prejudice",
    "pt-BR": "Orgulho e Preconceito",
-   "pt-PT": "Orgulho e Preconceito"
+   "pt-PT": "Orgulho e Preconceito",
+   "sv-SE": "Stolthet och fördom"
   },
   "Q36322": {
    "ca-ES": "Jane Austen",
@@ -1322,9 +1496,11 @@
    "fr-FR": "Jane Austen",
    "gl-ES": "Jane Austen",
    "it-IT": "Jane Austen",
+   "nb-NO": "Jane Austen",
    "nl-NL": "Jane Austen",
    "pt-BR": "Jane Austen",
-   "pt-PT": "Jane Austen"
+   "pt-PT": "Jane Austen",
+   "sv-SE": "Jane Austen"
   },
   "Q130924": {
    "ca-ES": "Kalevala",
@@ -1336,9 +1512,11 @@
    "fr-FR": "Kalevala",
    "gl-ES": "Kalevala",
    "it-IT": "Kalevala",
+   "nb-NO": "Kalevala",
    "nl-NL": "Kalevala",
    "pt-BR": "Kalevala",
-   "pt-PT": "Kalevala"
+   "pt-PT": "Kalevala",
+   "sv-SE": "Kalevala"
   },
   "Q153159": {
    "de-DE": "Elias Lönnrot",
@@ -1354,9 +1532,11 @@
    "fr-FR": "Robinson Crusoé",
    "gl-ES": "Robinson Crusoe",
    "it-IT": "Robinson Crusoe",
+   "nb-NO": "Robinson Crusoe",
    "nl-NL": "Robinson Crusoe",
    "pt-BR": "Robinson Crusoé",
-   "pt-PT": "Robinson Crusoé"
+   "pt-PT": "Robinson Crusoé",
+   "sv-SE": "Robinson Crusoe"
   },
   "Q40946": {
    "ca-ES": "Daniel Defoe",
@@ -1368,9 +1548,11 @@
    "fr-FR": "Daniel Defoe",
    "gl-ES": "Daniel Defoe",
    "it-IT": "Daniel Defoe",
+   "nb-NO": "Daniel Defoe",
    "nl-NL": "Daniel Defoe",
    "pt-BR": "Daniel Defoe",
-   "pt-PT": "Daniel Defoe"
+   "pt-PT": "Daniel Defoe",
+   "sv-SE": "Daniel Defoe"
   },
   "Q180736": {
    "ca-ES": "Els miserables",
@@ -1382,9 +1564,11 @@
    "fr-FR": "Les Misérables",
    "gl-ES": "Les Misérables",
    "it-IT": "I miserabili",
+   "nb-NO": "De elendige",
    "nl-NL": "Les Misérables",
    "pt-BR": "Os Miseráveis",
-   "pt-PT": "Os Miseráveis"
+   "pt-PT": "Os Miseráveis",
+   "sv-SE": "Samhällets olycksbarn"
   },
   "Q535": {
    "de-DE": "Victor Hugo",
@@ -1403,9 +1587,11 @@
    "fr-FR": "Harry Potter et la Chambre des Secrets",
    "gl-ES": "Harry Potter e a Cámara dos Segredos",
    "it-IT": "Harry Potter e la camera dei segreti",
+   "nb-NO": "Harry Potter og mysteriekammeret",
    "nl-NL": "Harry Potter en de Geheime Kamer",
    "pt-BR": "Harry Potter and the Chamber of Secrets",
-   "pt-PT": "Harry Potter and the Chamber of Secrets"
+   "pt-PT": "Harry Potter and the Chamber of Secrets",
+   "sv-SE": "Harry Potter och Hemligheternas kammare"
   },
   "Q161531": {
    "ca-ES": "Guerra i pau",
@@ -1417,9 +1603,11 @@
    "fr-FR": "Guerre et Paix",
    "gl-ES": "Voina i mir",
    "it-IT": "Guerra e pace",
+   "nb-NO": "Krig og fred",
    "nl-NL": "Oorlog en vrede",
    "pt-BR": "Guerra e Paz",
-   "pt-PT": "Guerra e Paz"
+   "pt-PT": "Guerra e Paz",
+   "sv-SE": "Krig och fred"
   },
   "Q11831": {
    "ca-ES": "La Blancaneu i els set nans",
@@ -1431,9 +1619,11 @@
    "fr-FR": "Blanche-Neige",
    "gl-ES": "Brancaneves",
    "it-IT": "Biancaneve",
+   "nb-NO": "Snøhvit",
    "nl-NL": "Sneeuwwitje",
    "pt-BR": "Branca de Neve",
-   "pt-PT": "Branca de Neve"
+   "pt-PT": "Branca de Neve",
+   "sv-SE": "Snövit"
   },
   "Q2793": {
    "ca-ES": "germans Grimm",
@@ -1445,9 +1635,11 @@
    "fr-FR": "frères Grimm",
    "gl-ES": "irmáns Grimm",
    "it-IT": "fratelli Grimm",
+   "nb-NO": "Brødrene Grimm",
    "nl-NL": "gebroeders Grimm",
    "pt-BR": "Irmãos Grimm",
-   "pt-PT": "Irmãos Grimm"
+   "pt-PT": "Irmãos Grimm",
+   "sv-SE": "Bröderna Grimm"
   },
   "Q179021": {
    "ca-ES": "L'Alquimista",
@@ -1459,9 +1651,11 @@
    "fr-FR": "L'Alchimiste",
    "gl-ES": "O alquimista",
    "it-IT": "L'alchimista",
+   "nb-NO": "Alkymisten",
    "nl-NL": "De Alchemist",
    "pt-BR": "O Alquimista",
-   "pt-PT": "O Alquimista"
+   "pt-PT": "O Alquimista",
+   "sv-SE": "Alkemisten"
   },
   "Q12881": {
    "ca-ES": "Paulo Coelho",
@@ -1473,9 +1667,11 @@
    "fr-FR": "Paulo Coelho",
    "gl-ES": "Paulo Coelho",
    "it-IT": "Paulo Coelho",
+   "nb-NO": "Paulo Coelho",
    "nl-NL": "Paulo Coelho",
    "pt-BR": "Paulo Coelho",
-   "pt-PT": "Paulo Coelho"
+   "pt-PT": "Paulo Coelho",
+   "sv-SE": "Paulo Coelho"
   },
   "Q183157": {
    "ca-ES": "Els germans Karamàzov",
@@ -1487,9 +1683,11 @@
    "fr-FR": "Les Frères Karamazov",
    "gl-ES": "Bratia Karamazovy",
    "it-IT": "I fratelli Karamazov",
+   "nb-NO": "Brødrene Karamasov",
    "nl-NL": "De gebroeders Karamazov",
    "pt-BR": "Os Irmãos Karamazov",
-   "pt-PT": "Os Irmãos Karamazov"
+   "pt-PT": "Os Irmãos Karamazov",
+   "sv-SE": "Bröderna Karamazov"
   },
   "Q26505": {
    "ca-ES": "El vell i la mar",
@@ -1501,9 +1699,11 @@
    "fr-FR": "Le Vieil Homme et la Mer",
    "gl-ES": "O vello e o mar",
    "it-IT": "Il vecchio e il mare",
+   "nb-NO": "Den gamle mannen og havet",
    "nl-NL": "De oude man en de zee",
    "pt-BR": "O Velho e o Mar",
-   "pt-PT": "O Velho e o Mar"
+   "pt-PT": "O Velho e o Mar",
+   "sv-SE": "Den gamle och havet"
   },
   "Q23434": {
    "ca-ES": "Ernest Miller Hemingway",
@@ -1515,9 +1715,11 @@
    "fr-FR": "Ernest Hemingway",
    "gl-ES": "Ernest Hemingway",
    "it-IT": "Ernest Hemingway",
+   "nb-NO": "Ernest Hemingway",
    "nl-NL": "Ernest Hemingway",
    "pt-BR": "Ernest Hemingway",
-   "pt-PT": "Ernest Hemingway"
+   "pt-PT": "Ernest Hemingway",
+   "sv-SE": "Ernest Hemingway"
   },
   "Q174596": {
    "ca-ES": "Moby Dick",
@@ -1529,9 +1731,11 @@
    "fr-FR": "Moby Dick",
    "gl-ES": "Moby Dick",
    "it-IT": "Moby Dick",
+   "nb-NO": "Moby Dick",
    "nl-NL": "Moby-Dick",
    "pt-BR": "Moby Dick",
-   "pt-PT": "Moby Dick"
+   "pt-PT": "Moby Dick",
+   "sv-SE": "Moby Dick"
   },
   "Q4985": {
    "ca-ES": "Herman Melville",
@@ -1543,9 +1747,11 @@
    "fr-FR": "Herman Melville",
    "gl-ES": "Herman Melville",
    "it-IT": "Herman Melville",
+   "nb-NO": "Herman Melville",
    "nl-NL": "Herman Melville",
    "pt-BR": "Herman Melville",
-   "pt-PT": "Herman Melville"
+   "pt-PT": "Herman Melville",
+   "sv-SE": "Herman Melville"
   },
   "Q58784": {
    "ca-ES": "El capital",
@@ -1557,9 +1763,11 @@
    "fr-FR": "Le Capital",
    "gl-ES": "Das Kapital",
    "it-IT": "Il Capitale",
+   "nb-NO": "Das Kapital",
    "nl-NL": "Het Kapitaal",
    "pt-BR": "O Capital",
-   "pt-PT": "O Capital"
+   "pt-PT": "O Capital",
+   "sv-SE": "Kapitalet"
   },
   "Q9061": {
    "de-DE": "Karl Marx",
@@ -1575,9 +1783,11 @@
    "fr-FR": "Les Trois Mousquetaires",
    "gl-ES": "Os tres mosqueteiros",
    "it-IT": "I tre moschettieri",
+   "nb-NO": "De tre musketerer",
    "nl-NL": "De drie musketiers",
    "pt-BR": "Os Três Mosqueteiros",
-   "pt-PT": "Os Três Mosqueteiros"
+   "pt-PT": "Os Três Mosqueteiros",
+   "sv-SE": "De tre musketörerna"
   },
   "Q38337": {
    "ca-ES": "Alexandre Dumas",
@@ -1589,9 +1799,11 @@
    "fr-FR": "Alexandre Dumas",
    "gl-ES": "Alexandre Dumas",
    "it-IT": "Alexandre Dumas padre",
+   "nb-NO": "Alexandre Dumas",
    "nl-NL": "Alexandre Dumas père",
    "pt-BR": "Alexandre Dumas, pai",
-   "pt-PT": "Alexandre Dumas"
+   "pt-PT": "Alexandre Dumas",
+   "sv-SE": "Alexandre Dumas d.ä."
   },
   "Q150827": {
    "ca-ES": "Frankenstein o el Prometeu modern",
@@ -1603,9 +1815,11 @@
    "fr-FR": "Frankenstein ou le Prométhée moderne",
    "gl-ES": "Frankenstein ou o moderno Prometeo",
    "it-IT": "Frankenstein",
+   "nb-NO": "Frankenstein",
    "nl-NL": "Frankenstein",
    "pt-BR": "Frankenstein",
-   "pt-PT": "Frankenstein"
+   "pt-PT": "Frankenstein",
+   "sv-SE": "Frankenstein"
   },
   "Q47152": {
    "ca-ES": "Mary Shelley",
@@ -1617,9 +1831,11 @@
    "fr-FR": "Mary Shelley",
    "gl-ES": "Mary Shelley",
    "it-IT": "Mary Shelley",
+   "nb-NO": "Mary Shelley",
    "nl-NL": "Mary Shelley",
    "pt-BR": "Mary Shelley",
-   "pt-PT": "Mary Shelley"
+   "pt-PT": "Mary Shelley",
+   "sv-SE": "Mary Shelley"
   },
   "Q163297": {
    "ca-ES": "L'estrany",
@@ -1631,9 +1847,11 @@
    "fr-FR": "L'Étranger",
    "gl-ES": "O estranxeiro",
    "it-IT": "L'Étranger",
+   "nb-NO": "Den fremmede",
    "nl-NL": "De vreemdeling",
    "pt-BR": "L'étranger",
-   "pt-PT": "L'étranger"
+   "pt-PT": "L'étranger",
+   "sv-SE": "Främlingen"
   },
   "Q34670": {
    "ca-ES": "Albert Camus",
@@ -1645,9 +1863,11 @@
    "fr-FR": "Albert Camus",
    "gl-ES": "Albert Camus",
    "it-IT": "Albert Camus",
+   "nb-NO": "Albert Camus",
    "nl-NL": "Albert Camus",
    "pt-BR": "Albert Camus",
-   "pt-PT": "Albert Camus"
+   "pt-PT": "Albert Camus",
+   "sv-SE": "Albert Camus"
   },
   "Q183883": {
    "ca-ES": "El vigilant en el camp de sègol",
@@ -1659,9 +1879,11 @@
    "fr-FR": "L'Attrape-cœurs",
    "gl-ES": "O vixía no centeo",
    "it-IT": "Il giovane Holden",
+   "nb-NO": "Redderen i rugen",
    "nl-NL": "The Catcher in the Rye",
    "pt-BR": "The Catcher in the Rye",
-   "pt-PT": "The Catcher in the Rye"
+   "pt-PT": "The Catcher in the Rye",
+   "sv-SE": "Räddaren i nöden"
   },
   "Q79904": {
    "ca-ES": "Jerome David Salinger",
@@ -1673,9 +1895,11 @@
    "fr-FR": "J. D. Salinger",
    "gl-ES": "J.D. Salinger",
    "it-IT": "J. D. Salinger",
+   "nb-NO": "J.D. Salinger",
    "nl-NL": "J.D. Salinger",
    "pt-BR": "J. D. Salinger",
-   "pt-PT": "J. D. Salinger"
+   "pt-PT": "J. D. Salinger",
+   "sv-SE": "J.D. Salinger"
   },
   "Q181488": {
    "ca-ES": "Els viatges de Gulliver",
@@ -1687,9 +1911,11 @@
    "fr-FR": "Les Voyages de Gulliver",
    "gl-ES": "As viaxes de Gulliver",
    "it-IT": "I viaggi di Gulliver",
+   "nb-NO": "Gullivers reiser",
    "nl-NL": "Gullivers reizen",
    "pt-BR": "As Viagens de Gulliver",
-   "pt-PT": "As Viagens de Gulliver"
+   "pt-PT": "As Viagens de Gulliver",
+   "sv-SE": "Gullivers resor"
   },
   "Q41166": {
    "ca-ES": "Jonathan Swift",
@@ -1701,9 +1927,11 @@
    "fr-FR": "Jonathan Swift",
    "gl-ES": "Jonathan Swift",
    "it-IT": "Jonathan Swift",
+   "nb-NO": "Jonathan Swift",
    "nl-NL": "Jonathan Swift",
    "pt-BR": "Jonathan Swift",
-   "pt-PT": "Jonathan Swift"
+   "pt-PT": "Jonathan Swift",
+   "sv-SE": "Jonathan Swift"
   },
   "Q81689": {
    "ca-ES": "El codi Da Vinci",
@@ -1715,9 +1943,11 @@
    "fr-FR": "Da Vinci Code",
    "gl-ES": "O código Da Vinci",
    "it-IT": "Il codice da Vinci",
+   "nb-NO": "Da Vinci-koden",
    "nl-NL": "De Da Vinci Code",
    "pt-BR": "O Código Da Vinci",
-   "pt-PT": "O Código Da Vinci"
+   "pt-PT": "O Código Da Vinci",
+   "sv-SE": "Da Vinci-koden"
   },
   "Q7345": {
    "ca-ES": "Dan Brown",
@@ -1729,9 +1959,11 @@
    "fr-FR": "Dan Brown",
    "gl-ES": "Dan Brown",
    "it-IT": "Dan Brown",
+   "nb-NO": "Dan Brown",
    "nl-NL": "Dan Brown",
    "pt-BR": "Dan Brown",
-   "pt-PT": "Dan Brown"
+   "pt-PT": "Dan Brown",
+   "sv-SE": "Dan Brown"
   },
   "Q184222": {
    "ca-ES": "La transformació",
@@ -1743,9 +1975,11 @@
    "fr-FR": "La Métamorphose",
    "gl-ES": "A metamorfose",
    "it-IT": "La metamorfosi",
+   "nb-NO": "Forvandlingen",
    "nl-NL": "De Gedaanteverwisseling",
    "pt-BR": "A Metamorfose",
-   "pt-PT": "A Metamorfose"
+   "pt-PT": "A Metamorfose",
+   "sv-SE": "Förvandlingen"
   },
   "Q905": {
    "ca-ES": "Franz Kafka",
@@ -1757,9 +1991,11 @@
    "fr-FR": "Franz Kafka",
    "gl-ES": "Franz Kafka",
    "it-IT": "Franz Kafka",
+   "nb-NO": "Franz Kafka",
    "nl-NL": "Franz Kafka",
    "pt-BR": "Franz Kafka",
-   "pt-PT": "Franz Kafka"
+   "pt-PT": "Franz Kafka",
+   "sv-SE": "Franz Kafka"
   },
   "Q185118": {
    "ca-ES": "L'illa del tresor",
@@ -1771,9 +2007,11 @@
    "fr-FR": "l'Île au trésor",
    "gl-ES": "A illa do tesouro",
    "it-IT": "L'isola del tesoro",
+   "nb-NO": "Skatten på sjørøverøya",
    "nl-NL": "Schateiland",
    "pt-BR": "A Ilha do Tesouro",
-   "pt-PT": "A Ilha do Tesouro"
+   "pt-PT": "A Ilha do Tesouro",
+   "sv-SE": "Skattkammarön"
   },
   "Q1512": {
    "ca-ES": "Robert Louis Stevenson",
@@ -1785,9 +2023,11 @@
    "fr-FR": "Robert Louis Stevenson",
    "gl-ES": "Robert Louis Stevenson",
    "it-IT": "Robert Louis Stevenson",
+   "nb-NO": "Robert Louis Stevenson",
    "nl-NL": "Robert Louis Stevenson",
    "pt-BR": "Robert Louis Stevenson",
-   "pt-PT": "Robert Louis Stevenson"
+   "pt-PT": "Robert Louis Stevenson",
+   "sv-SE": "Robert Louis Stevenson"
   },
   "Q29478": {
    "ca-ES": "Faust",
@@ -1799,9 +2039,11 @@
    "fr-FR": "Faust",
    "gl-ES": "Fausto",
    "it-IT": "Faust",
+   "nb-NO": "Faust",
    "nl-NL": "Faust",
    "pt-BR": "Fausto",
-   "pt-PT": "Fausto"
+   "pt-PT": "Fausto",
+   "sv-SE": "Faust"
   },
   "Q5879": {
    "de-DE": "Johann Wolfgang von Goethe",
@@ -1820,9 +2062,11 @@
    "fr-FR": "Ulysse",
    "gl-ES": "Ulises",
    "it-IT": "Ulisse",
+   "nb-NO": "Ulysses",
    "nl-NL": "Ulysses",
    "pt-BR": "Ulisses",
-   "pt-PT": "Ulisses"
+   "pt-PT": "Ulisses",
+   "sv-SE": "Odysseus"
   },
   "Q6882": {
    "ca-ES": "James Joyce",
@@ -1834,9 +2078,11 @@
    "fr-FR": "James Joyce",
    "gl-ES": "James Joyce",
    "it-IT": "James Joyce",
+   "nb-NO": "James Joyce",
    "nl-NL": "James Joyce",
    "pt-BR": "James Joyce",
-   "pt-PT": "James Joyce"
+   "pt-PT": "James Joyce",
+   "sv-SE": "James Joyce"
   },
   "Q214371": {
    "ca-ES": "El gran Gatsby",
@@ -1848,9 +2094,11 @@
    "fr-FR": "Gatsby le Magnifique",
    "gl-ES": "O Gran Gatsby",
    "it-IT": "Il grande Gatsby",
+   "nb-NO": "Den store Gatsby",
    "nl-NL": "De grote Gatsby",
    "pt-BR": "O Grande Gatsby",
-   "pt-PT": "O Grande Gatsby"
+   "pt-PT": "O Grande Gatsby",
+   "sv-SE": "Den store Gatsby"
   },
   "Q93354": {
    "ca-ES": "Francis Scott Fitzgerald",
@@ -1862,9 +2110,11 @@
    "fr-FR": "F. Scott Fitzgerald",
    "gl-ES": "F. Scott Fitzgerald",
    "it-IT": "Francis Scott Fitzgerald",
+   "nb-NO": "F. Scott Fitzgerald",
    "nl-NL": "F. Scott Fitzgerald",
    "pt-BR": "F. Scott Fitzgerald",
-   "pt-PT": "F. Scott Fitzgerald"
+   "pt-PT": "F. Scott Fitzgerald",
+   "sv-SE": "F. Scott Fitzgerald"
   },
   "Q8065468": {
    "ca-ES": "Les aventures de Pinotxo",
@@ -1875,9 +2125,11 @@
    "eu-ES": "Pinotxoren abenturak",
    "fr-FR": "Les Aventures de Pinocchio",
    "gl-ES": "As aventuras de Pinocchio",
+   "nb-NO": "Pinocchio",
    "nl-NL": "Pinokkio",
    "pt-BR": "As Aventuras de Pinóquio",
-   "pt-PT": "As Aventuras de Pinóquio"
+   "pt-PT": "As Aventuras de Pinóquio",
+   "sv-SE": "Pinocchios äventyr"
   },
   "Q199588": {
    "ca-ES": "Carlo Collodi",
@@ -1889,9 +2141,11 @@
    "fr-FR": "Carlo Collodi",
    "gl-ES": "Carlo Collodi",
    "it-IT": "Carlo Collodi",
+   "nb-NO": "Carlo Collodi",
    "nl-NL": "Carlo Collodi",
    "pt-BR": "Carlo Collodi",
-   "pt-PT": "Carlo Collodi"
+   "pt-PT": "Carlo Collodi",
+   "sv-SE": "Carlo Collodi"
   },
   "Q164974": {
    "ca-ES": "Oliver Twist",
@@ -1903,9 +2157,11 @@
    "fr-FR": "Oliver Twist",
    "gl-ES": "Oliver Twist",
    "it-IT": "Oliver Twist",
+   "nb-NO": "Oliver Twist",
    "nl-NL": "Oliver Twist",
    "pt-BR": "Oliver Twist",
-   "pt-PT": "Oliver Twist"
+   "pt-PT": "Oliver Twist",
+   "sv-SE": "Oliver Twist"
   },
   "Q5686": {
    "ca-ES": "Charles Dickens",
@@ -1917,9 +2173,11 @@
    "fr-FR": "Charles Dickens",
    "gl-ES": "Charles Dickens",
    "it-IT": "Charles Dickens",
+   "nb-NO": "Charles Dickens",
    "nl-NL": "Charles Dickens",
    "pt-BR": "Charles Dickens",
-   "pt-PT": "Charles Dickens"
+   "pt-PT": "Charles Dickens",
+   "sv-SE": "Charles Dickens"
   },
   "Q45735": {
    "ca-ES": "Charlotte's Web",
@@ -1931,9 +2189,11 @@
    "fr-FR": "La Toile de Charlotte",
    "gl-ES": "Charlotte's Web",
    "it-IT": "La tela di Carlotta",
+   "nb-NO": "Charlottes tryllevev",
    "nl-NL": "Charlotte's Web",
    "pt-BR": "Charlotte's Web",
-   "pt-PT": "Charlotte's Web"
+   "pt-PT": "Charlotte's Web",
+   "sv-SE": "Fantastiska Wilbur"
   },
   "Q361617": {
    "ca-ES": "E. B. White",
@@ -1945,9 +2205,11 @@
    "fr-FR": "E. B. White",
    "gl-ES": "E. B. White",
    "it-IT": "Elwyn Brooks White",
+   "nb-NO": "E. B. White",
    "nl-NL": "E.B. White",
    "pt-BR": "E. B. White",
-   "pt-PT": "Elwyn Brooks White"
+   "pt-PT": "Elwyn Brooks White",
+   "sv-SE": "E.B. White"
   },
   "Q82464": {
    "ca-ES": "El retrat de Dorian Gray",
@@ -1959,9 +2221,11 @@
    "fr-FR": "Le Portrait de Dorian Gray",
    "gl-ES": "O retrato de Dorian Gray",
    "it-IT": "Il ritratto di Dorian Gray",
+   "nb-NO": "Bildet av Dorian Gray",
    "nl-NL": "Het portret van Dorian Gray",
    "pt-BR": "O Retrato de Dorian Gray",
-   "pt-PT": "O Retrato de Dorian Gray"
+   "pt-PT": "O Retrato de Dorian Gray",
+   "sv-SE": "Dorian Grays porträtt"
   },
   "Q30875": {
    "ca-ES": "Oscar Wilde",
@@ -1973,9 +2237,11 @@
    "fr-FR": "Oscar Wilde",
    "gl-ES": "Oscar Wilde",
    "it-IT": "Oscar Wilde",
+   "nb-NO": "Oscar Wilde",
    "nl-NL": "Oscar Wilde",
    "pt-BR": "Oscar Wilde",
-   "pt-PT": "Oscar Wilde"
+   "pt-PT": "Oscar Wilde",
+   "sv-SE": "Oscar Wilde"
   },
   "Q199774": {
    "ca-ES": "Així parlà Zaratustra",
@@ -1986,7 +2252,8 @@
    "fr-FR": "Ainsi parlait Zarathoustra",
    "it-IT": "Così parlò Zarathustra",
    "pt-BR": "Assim Falou Zaratustra",
-   "pt-PT": "Assim Falou Zaratustra"
+   "pt-PT": "Assim Falou Zaratustra",
+   "sv-SE": "Så talade Zarathustra"
   },
   "Q9358": {
    "ca-ES": "Friedrich Wilhelm Nietzsche",
@@ -2004,9 +2271,11 @@
    "fr-FR": "Les Hauts de Hurlevent",
    "gl-ES": "Cumes Torboentos",
    "it-IT": "Cime tempestose",
+   "nb-NO": "Stormfulle høyder",
    "nl-NL": "Woeste hoogten",
    "pt-BR": "Wuthering Heights",
-   "pt-PT": "Wuthering Heights"
+   "pt-PT": "Wuthering Heights",
+   "sv-SE": "Svindlande höjder"
   },
   "Q80137": {
    "ca-ES": "Emily Brontë",
@@ -2018,9 +2287,11 @@
    "fr-FR": "Emily Brontë",
    "gl-ES": "Emily Brontë",
    "it-IT": "Emily Brontë",
+   "nb-NO": "Emily Brontë",
    "nl-NL": "Emily Brontë",
    "pt-BR": "Emily Brontë",
-   "pt-PT": "Emily Brontë"
+   "pt-PT": "Emily Brontë",
+   "sv-SE": "Emily Brontë"
   },
   "Q6911": {
    "ca-ES": "El diari d'Anne Frank",
@@ -2032,9 +2303,11 @@
    "fr-FR": "Le Journal d'Anne Frank",
    "gl-ES": "Diario de Ana Frank",
    "it-IT": "Diario di Anne Frank",
+   "nb-NO": "Anne Franks dagbok",
    "nl-NL": "dagboek van Anne Frank",
    "pt-BR": "Diário de Anne Frank",
-   "pt-PT": "Diário de Anne Frank"
+   "pt-PT": "Diário de Anne Frank",
+   "sv-SE": "Anne Franks dagbok"
   },
   "Q4583": {
    "ca-ES": "Anne Frank",
@@ -2046,9 +2319,11 @@
    "fr-FR": "Anne Frank",
    "gl-ES": "Anne Frank",
    "it-IT": "Anna Frank",
+   "nb-NO": "Anne Frank",
    "nl-NL": "Anne Frank",
    "pt-BR": "Anne Frank",
-   "pt-PT": "Anne Frank"
+   "pt-PT": "Anne Frank",
+   "sv-SE": "Anne Frank"
   },
   "Q70784": {
    "ca-ES": "Viatge a l'Oest",
@@ -2060,9 +2335,11 @@
    "fr-FR": "La Pérégrination vers l'Ouest",
    "gl-ES": "Xiyouji",
    "it-IT": "Il viaggio in Occidente",
+   "nb-NO": "Reisen mot Vest",
    "nl-NL": "De reis naar het westen",
    "pt-BR": "Jornada ao Oeste",
-   "pt-PT": "Jornada ao Oeste"
+   "pt-PT": "Jornada ao Oeste",
+   "sv-SE": "Färden till Västern"
   },
   "Q228889": {
    "ca-ES": "Wu Cheng'en",
@@ -2072,9 +2349,11 @@
    "fr-FR": "Wu Cheng'en",
    "gl-ES": "Wu Cheng'en",
    "it-IT": "Wú Chéng'ēn",
+   "nb-NO": "Wu Cheng'en",
    "nl-NL": "Wu Cheng'en",
    "pt-BR": "Wu Cheng'en",
-   "pt-PT": "Wu Cheng'en"
+   "pt-PT": "Wu Cheng'en",
+   "sv-SE": "Wu Cheng'en"
   },
   "Q188538": {
    "ca-ES": "El mestre i Margarida",
@@ -2085,9 +2364,11 @@
    "eu-ES": "Master i Margarita",
    "fr-FR": "Le Maître et Marguerite",
    "it-IT": "Il maestro e Margherita",
+   "nb-NO": "Mesteren og Margarita",
    "nl-NL": "De Meester en Margarita",
    "pt-BR": "O Mestre e Margarida",
-   "pt-PT": "O Mestre e Margarida"
+   "pt-PT": "O Mestre e Margarida",
+   "sv-SE": "Mästaren och Margarita"
   },
   "Q835": {
    "ca-ES": "Mikhaïl Bulgàkov",
@@ -2099,9 +2380,11 @@
    "fr-FR": "Mikhaïl Boulgakov",
    "gl-ES": "Mikhail Bulgakov",
    "it-IT": "Michail Afanas'evič Bulgakov",
+   "nb-NO": "Mikhail Bulgakov",
    "nl-NL": "Michail Boelgakov",
    "pt-BR": "Mikhail Bulgákov",
-   "pt-PT": "Mikhail Bulgákov"
+   "pt-PT": "Mikhail Bulgákov",
+   "sv-SE": "Michail Bulgakov"
   },
   "Q191838": {
    "ca-ES": "El comte de Montecristo",
@@ -2112,9 +2395,11 @@
    "eu-ES": "Monte Cristoko Kondea",
    "fr-FR": "Le Comte de Monte-Cristo",
    "it-IT": "Il conte di Montecristo",
+   "nb-NO": "Greven av Monte Cristo",
    "nl-NL": "De graaf van Monte-Cristo",
    "pt-BR": "O Conde de Monte Cristo",
-   "pt-PT": "O Conde de Monte Cristo"
+   "pt-PT": "O Conde de Monte Cristo",
+   "sv-SE": "Greven av Monte Cristo"
   },
   "Q19871": {
    "ca-ES": "Tot esperant Godot",
@@ -2126,9 +2411,11 @@
    "fr-FR": "En attendant Godot",
    "gl-ES": "Á espera de Godot",
    "it-IT": "Aspettando Godot",
+   "nb-NO": "Mens vi venter på Godot",
    "nl-NL": "Wachten op Godot",
    "pt-BR": "Esperando Godot",
-   "pt-PT": "Esperando Godot"
+   "pt-PT": "Esperando Godot",
+   "sv-SE": "I väntan på Godot"
   },
   "Q37327": {
    "ca-ES": "Samuel Beckett",
@@ -2140,9 +2427,11 @@
    "fr-FR": "Samuel Beckett",
    "gl-ES": "Samuel Beckett",
    "it-IT": "Samuel Beckett",
+   "nb-NO": "Samuel Beckett",
    "nl-NL": "Samuel Beckett",
    "pt-BR": "Samuel Beckett",
-   "pt-PT": "Samuel Beckett"
+   "pt-PT": "Samuel Beckett",
+   "sv-SE": "Samuel Beckett"
   },
   "Q1219561": {
    "ca-ES": "La volta al món en vuitanta dies",
@@ -2154,8 +2443,10 @@
    "fr-FR": "Le Tour du monde en quatre-vingts jours",
    "gl-ES": "A volta ao mundo en oitenta días",
    "it-IT": "Il giro del mondo in 80 giorni",
+   "nb-NO": "Jorden rundt på 80 dager",
    "pt-BR": "A Volta ao Mundo em Oitenta Dias",
-   "pt-PT": "A Volta ao Mundo em Oitenta Dias"
+   "pt-PT": "A Volta ao Mundo em Oitenta Dias",
+   "sv-SE": "Jorden runt på 80 dagar"
   },
   "Q33977": {
    "ca-ES": "Jules Verne",
@@ -2167,9 +2458,11 @@
    "fr-FR": "Jules Verne",
    "gl-ES": "Jules Verne",
    "it-IT": "Jules Verne",
+   "nb-NO": "Jules Verne",
    "nl-NL": "Jules Verne",
    "pt-BR": "Júlio Verne",
-   "pt-PT": "Júlio Verne"
+   "pt-PT": "Júlio Verne",
+   "sv-SE": "Jules Verne"
   },
   "Q184742": {
    "ca-ES": "Les Metamorfosis",
@@ -2181,9 +2474,11 @@
    "fr-FR": "Métamorphoses",
    "gl-ES": "Metamorfoses",
    "it-IT": "Le metamorfosi",
+   "nb-NO": "Metamorfoser",
    "nl-NL": "Metamorfosen",
    "pt-BR": "Metamorfoses",
-   "pt-PT": "Metamorfoses"
+   "pt-PT": "Metamorfoses",
+   "sv-SE": "Metamorfoser"
   },
   "Q7198": {
    "ca-ES": "Ovidi",
@@ -2195,9 +2490,11 @@
    "fr-FR": "Ovide",
    "gl-ES": "Ovidio",
    "it-IT": "Publio Ovidio Nasone",
+   "nb-NO": "Ovid",
    "nl-NL": "Ovidius",
    "pt-BR": "Ovídio",
-   "pt-PT": "Ovídio"
+   "pt-PT": "Ovídio",
+   "sv-SE": "Ovidius"
   },
   "Q183565": {
    "ca-ES": "Vint mil llegües de viatge submarí",
@@ -2209,9 +2506,11 @@
    "fr-FR": "Vingt Mille Lieues sous les mers",
    "gl-ES": "Vinte mil leguas baixo dos mares",
    "it-IT": "Ventimila leghe sotto i mari",
+   "nb-NO": "En verdensomseiling under havet",
    "nl-NL": "Twintigduizend mijlen onder zee",
    "pt-BR": "Vinte Mil Léguas Submarinas",
-   "pt-PT": "Vinte Mil Léguas Submarinas"
+   "pt-PT": "Vinte Mil Léguas Submarinas",
+   "sv-SE": "En världsomsegling under havet"
   },
   "Q190192": {
    "ca-ES": "Duna",
@@ -2223,9 +2522,11 @@
    "fr-FR": "Dune",
    "gl-ES": "Dune",
    "it-IT": "Dune",
+   "nb-NO": "Sand",
    "nl-NL": "Duin",
    "pt-BR": "Dune",
-   "pt-PT": "Dune"
+   "pt-PT": "Dune",
+   "sv-SE": "Dune"
   },
   "Q7934": {
    "de-DE": "Frank Herbert",
@@ -2241,9 +2542,11 @@
    "fr-FR": "Notre-Dame de Paris",
    "gl-ES": "O chepudo de Notre Dame",
    "it-IT": "Notre-Dame de Paris",
+   "nb-NO": "Ringeren i Notre Dame",
    "nl-NL": "De klokkenluider van de Notre Dame",
    "pt-BR": "Notre-Dame de Paris",
-   "pt-PT": "Notre-Dame de Paris"
+   "pt-PT": "Notre-Dame de Paris",
+   "sv-SE": "Ringaren i Notre Dame"
   },
   "Q326914": {
    "ca-ES": "Les aventures de Tom Sawyer",
@@ -2255,9 +2558,11 @@
    "fr-FR": "Les Aventures de Tom Sawyer",
    "gl-ES": "The Adventures of Tom Sawyer",
    "it-IT": "Le avventure di Tom Sawyer",
+   "nb-NO": "Tom Sawyer",
    "nl-NL": "De Lotgevallen van Tom Sawyer",
    "pt-BR": "The Adventures of Tom Sawyer",
-   "pt-PT": "The Adventures of Tom Sawyer"
+   "pt-PT": "The Adventures of Tom Sawyer",
+   "sv-SE": "Tom Sawyers äventyr"
   },
   "Q7245": {
    "de-DE": "Mark Twain",
@@ -2276,9 +2581,11 @@
    "fr-FR": "Dracula",
    "gl-ES": "Drácula",
    "it-IT": "Dracula",
+   "nb-NO": "Dracula",
    "nl-NL": "Dracula",
    "pt-BR": "Drácula",
-   "pt-PT": "Drácula"
+   "pt-PT": "Drácula",
+   "sv-SE": "Dracula"
   },
   "Q36184": {
    "ca-ES": "Bram Stoker",
@@ -2290,9 +2597,11 @@
    "fr-FR": "Bram Stoker",
    "gl-ES": "Bram Stoker",
    "it-IT": "Bram Stoker",
+   "nb-NO": "Bram Stoker",
    "nl-NL": "Bram Stoker",
    "pt-BR": "Bram Stoker",
-   "pt-PT": "Bram Stoker"
+   "pt-PT": "Bram Stoker",
+   "sv-SE": "Bram Stoker"
   },
   "Q16438": {
    "ca-ES": "Decameró",
@@ -2304,9 +2613,11 @@
    "fr-FR": "Décaméron",
    "gl-ES": "Decamerón",
    "it-IT": "Decameron",
+   "nb-NO": "Dekameronen",
    "nl-NL": "Decamerone",
    "pt-BR": "Decamerão",
-   "pt-PT": "Decamerão"
+   "pt-PT": "Decamerão",
+   "sv-SE": "Decamerone"
   },
   "Q1402": {
    "ca-ES": "Giovanni Boccaccio",
@@ -2318,9 +2629,11 @@
    "fr-FR": "Boccace",
    "gl-ES": "Giovanni Boccaccio",
    "it-IT": "Giovanni Boccaccio",
+   "nb-NO": "Giovanni Boccaccio",
    "nl-NL": "Giovanni Boccaccio",
    "pt-BR": "Giovanni Boccaccio",
-   "pt-PT": "Giovanni Boccaccio"
+   "pt-PT": "Giovanni Boccaccio",
+   "sv-SE": "Giovanni Boccaccio"
   },
   "Q199786": {
    "ca-ES": "El llac dels cignes",
@@ -2332,9 +2645,11 @@
    "fr-FR": "Le Lac des cygnes",
    "gl-ES": "O lago dos cisnes",
    "it-IT": "Il lago dei cigni",
+   "nb-NO": "Svanesjøen",
    "nl-NL": "Zwanenmeer",
    "pt-BR": "O Lago dos Cisnes",
-   "pt-PT": "O Lago dos Cisnes"
+   "pt-PT": "O Lago dos Cisnes",
+   "sv-SE": "Svansjön"
   },
   "Q7315": {
    "ca-ES": "Piotr Ilitx Txaikovski",
@@ -2346,9 +2661,11 @@
    "fr-FR": "Piotr Ilitch Tchaïkovski",
    "gl-ES": "Petr Iich Chaikovskii",
    "it-IT": "Pëtr Il'ič Čajkovskij",
+   "nb-NO": "Pjotr Tsjajkovskij",
    "nl-NL": "Pjotr Iljitsj Tsjaikovski",
    "pt-BR": "Piotr Ilitch Tchaikovsky",
-   "pt-PT": "Piotr Ilitch Tchaikovsky"
+   "pt-PT": "Piotr Ilitch Tchaikovsky",
+   "sv-SE": "Pjotr Tjajkovskij"
   },
   "Q187745": {
    "ca-ES": "Bohemian Rhapsody",
@@ -2360,9 +2677,11 @@
    "fr-FR": "Bohemian Rhapsody",
    "gl-ES": "Bohemian Rhapsody",
    "it-IT": "Bohemian Rhapsody",
+   "nb-NO": "Bohemian Rhapsody",
    "nl-NL": "Bohemian Rhapsody",
    "pt-BR": "Bohemian Rhapsody",
-   "pt-PT": "Bohemian Rhapsody"
+   "pt-PT": "Bohemian Rhapsody",
+   "sv-SE": "Bohemian Rhapsody"
   },
   "Q15869": {
    "ca-ES": "Freddie Mercury",
@@ -2374,9 +2693,11 @@
    "fr-FR": "Freddie Mercury",
    "gl-ES": "Freddie Mercury",
    "it-IT": "Freddie Mercury",
+   "nb-NO": "Freddie Mercury",
    "nl-NL": "Freddie Mercury",
    "pt-BR": "Freddie Mercury",
-   "pt-PT": "Freddie Mercury"
+   "pt-PT": "Freddie Mercury",
+   "sv-SE": "Freddie Mercury"
   },
   "Q12016": {
    "ca-ES": "Les quatre estacions",
@@ -2388,9 +2709,11 @@
    "fr-FR": "Les Quatre Saisons",
    "gl-ES": "As catro estacións",
    "it-IT": "Le quattro stagioni",
+   "nb-NO": "De fire årstidene",
    "nl-NL": "De vier jaargetijden",
    "pt-BR": "As Quatro Estações",
-   "pt-PT": "As Quatro Estações"
+   "pt-PT": "As Quatro Estações",
+   "sv-SE": "De fyra årstiderna"
   },
   "Q1340": {
    "ca-ES": "Antonio Vivaldi",
@@ -2402,9 +2725,11 @@
    "fr-FR": "Antonio Vivaldi",
    "gl-ES": "Antonio Vivaldi",
    "it-IT": "Antonio Vivaldi",
+   "nb-NO": "Antonio Vivaldi",
    "nl-NL": "Antonio Vivaldi",
    "pt-BR": "Antonio Vivaldi",
-   "pt-PT": "Antonio Vivaldi"
+   "pt-PT": "Antonio Vivaldi",
+   "sv-SE": "Antonio Vivaldi"
   },
   "Q11980": {
    "ca-ES": "Per a Elisa",
@@ -2415,9 +2740,11 @@
    "eu-ES": "Für Elise",
    "fr-FR": "La Lettre à Élise",
    "it-IT": "Per Elisa",
+   "nb-NO": "Til Elise",
    "nl-NL": "Für Elise",
    "pt-BR": "Für Elise",
-   "pt-PT": "Für Elise"
+   "pt-PT": "Für Elise",
+   "sv-SE": "Für Elise"
   },
   "Q255": {
    "ca-ES": "Ludwig van Beethoven",
@@ -2429,9 +2756,11 @@
    "fr-FR": "Ludwig van Beethoven",
    "gl-ES": "Ludwig van Beethoven",
    "it-IT": "Ludwig van Beethoven",
+   "nb-NO": "Ludwig van Beethoven",
    "nl-NL": "Ludwig van Beethoven",
    "pt-BR": "Ludwig van Beethoven",
-   "pt-PT": "Ludwig van Beethoven"
+   "pt-PT": "Ludwig van Beethoven",
+   "sv-SE": "Ludwig van Beethoven"
   },
   "Q193319": {
    "ca-ES": "Billie Jean",
@@ -2443,9 +2772,11 @@
    "fr-FR": "Billie Jean",
    "gl-ES": "Billie Jean",
    "it-IT": "Billie Jean",
+   "nb-NO": "Billie Jean",
    "nl-NL": "Billie Jean",
    "pt-BR": "Billie Jean",
-   "pt-PT": "Billie Jean"
+   "pt-PT": "Billie Jean",
+   "sv-SE": "Billie Jean"
   },
   "Q2831": {
    "da-DK": "Michael Jackson",
@@ -2453,7 +2784,8 @@
    "en-US": "Michael Jackson",
    "fr-FR": "Michael Jackson",
    "it-IT": "Michael Jackson",
-   "nl-NL": "Michael Jackson"
+   "nl-NL": "Michael Jackson",
+   "sv-SE": "Michael Jackson"
   },
   "Q202230": {
    "ca-ES": "Nabucco",
@@ -2465,9 +2797,11 @@
    "fr-FR": "Nabucco",
    "gl-ES": "Nabucco",
    "it-IT": "Nabucco",
+   "nb-NO": "Nabucco",
    "nl-NL": "Nabucco",
    "pt-BR": "Nabucco",
-   "pt-PT": "Nabucco"
+   "pt-PT": "Nabucco",
+   "sv-SE": "Nebukadnessar"
   },
   "Q7317": {
    "ca-ES": "Giuseppe Verdi",
@@ -2479,9 +2813,11 @@
    "fr-FR": "Giuseppe Verdi",
    "gl-ES": "Giuseppe Verdi",
    "it-IT": "Giuseppe Verdi",
+   "nb-NO": "Giuseppe Verdi",
    "nl-NL": "Giuseppe Verdi",
    "pt-BR": "Giuseppe Verdi",
-   "pt-PT": "Giuseppe Verdi"
+   "pt-PT": "Giuseppe Verdi",
+   "sv-SE": "Giuseppe Verdi"
   },
   "Q207990": {
    "ca-ES": "Turandot",
@@ -2493,9 +2829,11 @@
    "fr-FR": "Turandot",
    "gl-ES": "Turandot",
    "it-IT": "Turandot",
+   "nb-NO": "Turandot",
    "nl-NL": "Turandot",
    "pt-BR": "Turandot",
-   "pt-PT": "Turandot"
+   "pt-PT": "Turandot",
+   "sv-SE": "Turandot"
   },
   "Q7311": {
    "ca-ES": "Giacomo Puccini",
@@ -2507,9 +2845,11 @@
    "fr-FR": "Giacomo Puccini",
    "gl-ES": "Giacomo Puccini",
    "it-IT": "Giacomo Puccini",
+   "nb-NO": "Giacomo Puccini",
    "nl-NL": "Giacomo Puccini",
    "pt-BR": "Giacomo Puccini",
-   "pt-PT": "Giacomo Puccini"
+   "pt-PT": "Giacomo Puccini",
+   "sv-SE": "Giacomo Puccini"
   },
   "Q238564": {
    "ca-ES": "We Are the Champions",
@@ -2521,9 +2861,11 @@
    "fr-FR": "We Are the Champions",
    "gl-ES": "We Are the Champions",
    "it-IT": "We Are the Champions",
+   "nb-NO": "We Are the Champions",
    "nl-NL": "We Are the Champions",
    "pt-BR": "We Are the Champions",
-   "pt-PT": "We Are the Champions"
+   "pt-PT": "We Are the Champions",
+   "sv-SE": "We Are the Champions"
   },
   "Q1971": {
    "ca-ES": "Imagine",
@@ -2535,9 +2877,11 @@
    "fr-FR": "Imagine",
    "gl-ES": "Imagine",
    "it-IT": "Imagine",
+   "nb-NO": "Imagine",
    "nl-NL": "Imagine",
    "pt-BR": "Imagine",
-   "pt-PT": "Imagine"
+   "pt-PT": "Imagine",
+   "sv-SE": "Imagine"
   },
   "Q1203": {
    "ca-ES": "John Lennon",
@@ -2549,9 +2893,11 @@
    "fr-FR": "John Lennon",
    "gl-ES": "John Lennon",
    "it-IT": "John Lennon",
+   "nb-NO": "John Lennon",
    "nl-NL": "John Lennon",
    "pt-BR": "John Lennon",
-   "pt-PT": "John Lennon"
+   "pt-PT": "John Lennon",
+   "sv-SE": "John Lennon"
   },
   "Q326487": {
    "ca-ES": "We Will Rock You",
@@ -2563,9 +2909,11 @@
    "fr-FR": "We Will Rock You",
    "gl-ES": "We Will Rock You",
    "it-IT": "We Will Rock You",
+   "nb-NO": "We Will Rock You",
    "nl-NL": "We Will Rock You",
    "pt-BR": "We Will Rock You",
-   "pt-PT": "We Will Rock You"
+   "pt-PT": "We Will Rock You",
+   "sv-SE": "We Will Rock You"
   },
   "Q15873": {
    "ca-ES": "Brian May",
@@ -2577,9 +2925,11 @@
    "fr-FR": "Brian May",
    "gl-ES": "Brian May",
    "it-IT": "Brian May",
+   "nb-NO": "Brian May",
    "nl-NL": "Brian May",
    "pt-BR": "Brian May",
-   "pt-PT": "Brian May"
+   "pt-PT": "Brian May",
+   "sv-SE": "Brian May"
   },
   "Q206015": {
    "ca-ES": "La consagració de la primavera",
@@ -2591,9 +2941,11 @@
    "fr-FR": "Le Sacre du printemps",
    "gl-ES": "Le Sacre du printemps",
    "it-IT": "La sagra della primavera",
+   "nb-NO": "Vårofferet",
    "nl-NL": "Le Sacre du printemps",
    "pt-BR": "Le Sacre du Printemps",
-   "pt-PT": "Le Sacre du Printemps"
+   "pt-PT": "Le Sacre du Printemps",
+   "sv-SE": "Våroffer"
   },
   "Q7314": {
    "ca-ES": "Ígor Stravinski",
@@ -2605,9 +2957,11 @@
    "fr-FR": "Igor Stravinsky",
    "gl-ES": "Ígor Stravinski",
    "it-IT": "Igor' Fëdorovič Stravinskij",
+   "nb-NO": "Igor Stravinskij",
    "nl-NL": "Igor Stravinsky",
    "pt-BR": "Ígor Stravinski",
-   "pt-PT": "Ígor Stravinski"
+   "pt-PT": "Ígor Stravinski",
+   "sv-SE": "Igor Stravinskij"
   },
   "Q253716": {
    "ca-ES": "Carmina Burana",
@@ -2619,9 +2973,11 @@
    "fr-FR": "Carmina Burana",
    "gl-ES": "Carmina Burana",
    "it-IT": "Carmina Burana",
+   "nb-NO": "Carmina Burana",
    "nl-NL": "Carmina Burana",
    "pt-BR": "Carmina Burana",
-   "pt-PT": "Carmina Burana"
+   "pt-PT": "Carmina Burana",
+   "sv-SE": "Carmina Burana"
   },
   "Q44086": {
    "ca-ES": "Carl Orff",
@@ -2633,9 +2989,11 @@
    "fr-FR": "Carl Orff",
    "gl-ES": "Carl Orff",
    "it-IT": "Carl Orff",
+   "nb-NO": "Carl Orff",
    "nl-NL": "Carl Orff",
    "pt-BR": "Carl Orff",
-   "pt-PT": "Carl Orff"
+   "pt-PT": "Carl Orff",
+   "sv-SE": "Carl Orff"
   },
   "Q327331": {
    "ca-ES": "Bolero",
@@ -2647,9 +3005,11 @@
    "fr-FR": "Boléro",
    "gl-ES": "Bolero",
    "it-IT": "Bolero",
+   "nb-NO": "Boléro",
    "nl-NL": "Bolero",
    "pt-BR": "Bolero",
-   "pt-PT": "Bolero"
+   "pt-PT": "Bolero",
+   "sv-SE": "Boléro"
   },
   "Q1178": {
    "ca-ES": "Maurice Ravel",
@@ -2661,9 +3021,11 @@
    "fr-FR": "Maurice Ravel",
    "gl-ES": "Maurice Ravel",
    "it-IT": "Maurice Ravel",
+   "nb-NO": "Maurice Ravel",
    "nl-NL": "Maurice Ravel",
    "pt-BR": "Maurice Ravel",
-   "pt-PT": "Maurice Ravel"
+   "pt-PT": "Maurice Ravel",
+   "sv-SE": "Maurice Ravel"
   },
   "Q482621": {
    "ca-ES": "Al bell Danubi blau",
@@ -2674,9 +3036,11 @@
    "eu-ES": "Danubio Urdina",
    "fr-FR": "Le Beau Danube bleu",
    "it-IT": "Sul bel Danubio blu",
+   "nb-NO": "An der schönen blauen Donau",
    "nl-NL": "An der schönen blauen Donau",
    "pt-BR": "Danúbio Azul",
-   "pt-PT": "Danúbio Azul"
+   "pt-PT": "Danúbio Azul",
+   "sv-SE": "An der schönen blauen Donau"
   },
   "Q83309": {
    "ca-ES": "Johann Strauss II",
@@ -2688,9 +3052,11 @@
    "fr-FR": "Johann Strauss II",
    "gl-ES": "Johann Strauss",
    "it-IT": "Johann Strauss",
+   "nb-NO": "Johann Strauss d.y.",
    "nl-NL": "Johann Strauss jr.",
    "pt-BR": "Johann Strauss",
-   "pt-PT": "Johann Strauss"
+   "pt-PT": "Johann Strauss",
+   "sv-SE": "Johann Strauss d.y."
   },
   "Q207732": {
    "ca-ES": "El Messies",
@@ -2701,9 +3067,11 @@
    "eu-ES": "Mesias",
    "fr-FR": "Messiah",
    "it-IT": "Messiah",
+   "nb-NO": "Messias",
    "nl-NL": "Messiah",
    "pt-BR": "O Messias",
-   "pt-PT": "O Messias"
+   "pt-PT": "O Messias",
+   "sv-SE": "Messias"
   },
   "Q7302": {
    "ca-ES": "Georg Friedrich Händel",
@@ -2715,9 +3083,11 @@
    "fr-FR": "Georg Friedrich Haendel",
    "gl-ES": "Georg Friedrich Händel",
    "it-IT": "Georg Friedrich Händel",
+   "nb-NO": "Georg Friedrich Händel",
    "nl-NL": "George Frideric Handel",
    "pt-BR": "Georg Friedrich Händel",
-   "pt-PT": "Georg Friedrich Händel"
+   "pt-PT": "Georg Friedrich Händel",
+   "sv-SE": "Georg Friedrich Händel"
   },
   "Q211971": {
    "ca-ES": "El clavecí ben temprat",
@@ -2728,9 +3098,11 @@
    "fr-FR": "Le Clavier bien tempéré",
    "gl-ES": "Das wohltemperierte Klavier",
    "it-IT": "Il clavicembalo ben temperato",
+   "nb-NO": "Das Wohltemperierte Klavier",
    "nl-NL": "Das wohltemperierte Klavier",
    "pt-BR": "O Cravo Bem Temperado",
-   "pt-PT": "O Cravo Bem Temperado"
+   "pt-PT": "O Cravo Bem Temperado",
+   "sv-SE": "Das wohltemperierte Klavier"
   },
   "Q1339": {
    "ca-ES": "Johann Sebastian Bach",
@@ -2742,9 +3114,11 @@
    "fr-FR": "Jean-Sébastien Bach",
    "gl-ES": "Johann Sebastian Bach",
    "it-IT": "Johann Sebastian Bach",
+   "nb-NO": "Johann Sebastian Bach",
    "nl-NL": "Johann Sebastian Bach",
    "pt-BR": "Johann Sebastian Bach",
-   "pt-PT": "Johann Sebastian Bach"
+   "pt-PT": "Johann Sebastian Bach",
+   "sv-SE": "Johann Sebastian Bach"
   },
   "Q212776": {
    "ca-ES": "Obertura 1812",
@@ -2755,6 +3129,7 @@
    "eu-ES": "1812 Obertura",
    "fr-FR": "Ouverture solennelle 1812",
    "it-IT": "Ouverture 1812",
+   "nb-NO": "1812-ouverturen",
    "nl-NL": "Ouverture 1812",
    "pt-BR": "Abertura 1812",
    "pt-PT": "Abertura 1812"
@@ -2769,9 +3144,11 @@
    "fr-FR": "Bésame Mucho",
    "gl-ES": "Bésame Mucho",
    "it-IT": "Bésame mucho",
+   "nb-NO": "Besame Mucho",
    "nl-NL": "Bésame Mucho",
    "pt-BR": "Bésame mucho",
-   "pt-PT": "Bésame mucho"
+   "pt-PT": "Bésame mucho",
+   "sv-SE": "Bésame Mucho"
   },
   "Q232750": {
    "ca-ES": "Consuelo Velázquez",
@@ -2783,9 +3160,11 @@
    "fr-FR": "Consuelo Velázquez",
    "gl-ES": "Consuelo Velázquez",
    "it-IT": "Consuelo Velázquez",
+   "nb-NO": "Consuelo Velázquez",
    "nl-NL": "Consuelo Velázquez",
    "pt-BR": "Consuelo Velásquez",
-   "pt-PT": "Consuelo Velásquez"
+   "pt-PT": "Consuelo Velásquez",
+   "sv-SE": "Consuelo Velázquez"
   },
   "Q214430": {
    "ca-ES": "Like a Rolling Stone",
@@ -2797,9 +3176,11 @@
    "fr-FR": "Like a Rolling Stone",
    "gl-ES": "Like a Rolling Stone",
    "it-IT": "Like a Rolling Stone",
+   "nb-NO": "Like a Rolling Stone",
    "nl-NL": "Like a Rolling Stone",
    "pt-BR": "Like a Rolling Stone",
-   "pt-PT": "Like a Rolling Stone"
+   "pt-PT": "Like a Rolling Stone",
+   "sv-SE": "Like a Rolling Stone"
   },
   "Q392": {
    "en-US": "Bob Dylan",
@@ -2813,9 +3194,11 @@
    "es-ES": "My Heart Will Go On",
    "fr-FR": "My Heart Will Go On",
    "it-IT": "My Heart Will Go On",
+   "nb-NO": "My Heart Will Go On",
    "nl-NL": "My Heart Will Go On",
    "pt-BR": "My Heart Will Go On",
-   "pt-PT": "My Heart Will Go On"
+   "pt-PT": "My Heart Will Go On",
+   "sv-SE": "My Heart Will Go On"
   },
   "Q106221": {
    "ca-ES": "James Horner",
@@ -2827,9 +3210,11 @@
    "fr-FR": "James Horner",
    "gl-ES": "James Horner",
    "it-IT": "James Horner",
+   "nb-NO": "James Horner",
    "nl-NL": "James Horner",
    "pt-BR": "James Horner",
-   "pt-PT": "James Horner"
+   "pt-PT": "James Horner",
+   "sv-SE": "James Horner"
   },
   "Q605031": {
    "ca-ES": "Radio Ga Ga",
@@ -2840,9 +3225,11 @@
    "eu-ES": "Radio Ga Ga",
    "fr-FR": "Radio Ga Ga",
    "it-IT": "Radio Ga Ga",
+   "nb-NO": "Radio Ga Ga",
    "nl-NL": "Radio Ga Ga",
    "pt-BR": "Radio Ga Ga",
-   "pt-PT": "Radio Ga Ga"
+   "pt-PT": "Radio Ga Ga",
+   "sv-SE": "Radio Ga Ga"
   },
   "Q15880": {
    "ca-ES": "Roger Taylor",
@@ -2854,9 +3241,11 @@
    "fr-FR": "Roger Taylor",
    "gl-ES": "Roger Taylor",
    "it-IT": "Roger Taylor",
+   "nb-NO": "Roger Taylor",
    "nl-NL": "Roger Taylor",
    "pt-BR": "Roger Meddows-Taylor",
-   "pt-PT": "Roger Meddows-Taylor"
+   "pt-PT": "Roger Meddows-Taylor",
+   "sv-SE": "Roger Taylor"
   },
   "Q1318118": {
    "ca-ES": "Last Christmas",
@@ -2868,9 +3257,11 @@
    "fr-FR": "Last Christmas",
    "gl-ES": "Last Christmas",
    "it-IT": "Last Christmas",
+   "nb-NO": "Last Christmas",
    "nl-NL": "Last Christmas",
    "pt-BR": "Last Christmas",
-   "pt-PT": "Last Christmas"
+   "pt-PT": "Last Christmas",
+   "sv-SE": "Last Christmas"
   },
   "Q130311": {
    "ca-ES": "George Michael",
@@ -2882,9 +3273,11 @@
    "fr-FR": "George Michael",
    "gl-ES": "George Michael",
    "it-IT": "George Michael",
+   "nb-NO": "George Michael",
    "nl-NL": "George Michael",
    "pt-BR": "George Michael",
-   "pt-PT": "George Michael"
+   "pt-PT": "George Michael",
+   "sv-SE": "George Michael"
   },
   "Q161402": {
    "ca-ES": "Over the Rainbow",
@@ -2895,9 +3288,11 @@
    "eu-ES": "Over the Rainbow",
    "fr-FR": "Over the Rainbow",
    "it-IT": "Over the Rainbow",
+   "nb-NO": "Over the Rainbow",
    "nl-NL": "Over the Rainbow",
    "pt-BR": "Over the Rainbow",
-   "pt-PT": "Over the Rainbow"
+   "pt-PT": "Over the Rainbow",
+   "sv-SE": "Over the Rainbow"
   },
   "Q448644": {
    "ca-ES": "Harold Arlen",
@@ -2909,9 +3304,11 @@
    "fr-FR": "Harold Arlen",
    "gl-ES": "Harold Arlen",
    "it-IT": "Harold Arlen",
+   "nb-NO": "Harold Arlen",
    "nl-NL": "Harold Arlen",
    "pt-BR": "Harold Arlen",
-   "pt-PT": "Harold Arlen"
+   "pt-PT": "Harold Arlen",
+   "sv-SE": "Harold Arlen"
   },
   "Q748583": {
    "ca-ES": "Hard Rock Hallelujah",
@@ -2922,9 +3319,11 @@
    "eu-ES": "Hard Rock Hallelujah",
    "fr-FR": "Hard Rock Hallelujah",
    "it-IT": "Hard Rock Hallelujah",
+   "nb-NO": "Hard Rock Hallelujah",
    "nl-NL": "Hard Rock Hallelujah",
    "pt-BR": "Hard Rock Hallelujah",
-   "pt-PT": "Hard Rock Hallelujah"
+   "pt-PT": "Hard Rock Hallelujah",
+   "sv-SE": "Hard Rock Hallelujah"
   },
   "Q724517": {
    "ca-ES": "Mr. Lordi",
@@ -2934,9 +3333,11 @@
    "es-ES": "Tomi Putaansuu",
    "fr-FR": "Mr. Lordi",
    "it-IT": "Mr. Lordi",
+   "nb-NO": "Tomi Putaansuu",
    "nl-NL": "Tomi Putaansuu",
    "pt-BR": "Tomi Petteri Putaansuu",
-   "pt-PT": "Tomi Petteri Putaansuu"
+   "pt-PT": "Tomi Petteri Putaansuu",
+   "sv-SE": "Tomi Putaansuu"
   },
   "Q12025": {
    "ca-ES": "Eine kleine Nachtmusik",
@@ -2949,7 +3350,8 @@
    "it-IT": "Eine kleine Nachtmusik",
    "nl-NL": "Eine kleine Nachtmusik",
    "pt-BR": "Eine kleine Nachtmusik",
-   "pt-PT": "Eine kleine Nachtmusik"
+   "pt-PT": "Eine kleine Nachtmusik",
+   "sv-SE": "Eine kleine Nachtmusik"
   },
   "Q254": {
    "ca-ES": "Wolfgang Amadeus Mozart",
@@ -2967,9 +3369,11 @@
    "es-ES": "Variaciones Goldberg",
    "fr-FR": "Variations Goldberg",
    "it-IT": "Variazioni Goldberg",
+   "nb-NO": "Goldbergvariasjonene",
    "nl-NL": "Goldbergvariaties",
    "pt-BR": "Variações Goldberg",
-   "pt-PT": "Variações Goldberg"
+   "pt-PT": "Variações Goldberg",
+   "sv-SE": "Goldbergvariationerna"
   },
   "Q380825": {
    "ca-ES": "Thriller",
@@ -2981,9 +3385,11 @@
    "fr-FR": "Thriller",
    "gl-ES": "Thriller",
    "it-IT": "Thriller",
+   "nb-NO": "Thriller",
    "nl-NL": "Thriller",
    "pt-BR": "Thriller",
-   "pt-PT": "Thriller"
+   "pt-PT": "Thriller",
+   "sv-SE": "Thriller"
   },
   "Q931723": {
    "ca-ES": "Rod Temperton",
@@ -2994,9 +3400,11 @@
    "fr-FR": "Rod Temperton",
    "gl-ES": "Rod Temperton",
    "it-IT": "Rod Temperton",
+   "nb-NO": "Rod Temperton",
    "nl-NL": "Rod Temperton",
    "pt-BR": "Rod Temperton",
-   "pt-PT": "Rod Temperton"
+   "pt-PT": "Rod Temperton",
+   "sv-SE": "Rod Temperton"
   },
   "Q462313": {
    "ca-ES": "Simfonia fantàstica",
@@ -3008,6 +3416,7 @@
    "fr-FR": "Symphonie fantastique",
    "gl-ES": "Sinfonía fantástica",
    "it-IT": "Sinfonia fantastica",
+   "nb-NO": "Symphonie fantastique",
    "nl-NL": "Symphonie fantastique",
    "pt-BR": "Sinfonia Fantástica",
    "pt-PT": "Sinfonia Fantástica"
@@ -3022,9 +3431,11 @@
    "fr-FR": "Hector Berlioz",
    "gl-ES": "Hector Berlioz",
    "it-IT": "Hector Berlioz",
+   "nb-NO": "Hector Berlioz",
    "nl-NL": "Hector Berlioz",
    "pt-BR": "Hector Berlioz",
-   "pt-PT": "Hector Berlioz"
+   "pt-PT": "Hector Berlioz",
+   "sv-SE": "Hector Berlioz"
   },
   "Q752873": {
    "ca-ES": "Waltzing Matilda",
@@ -3034,9 +3445,11 @@
    "eu-ES": "Waltzing Matilda",
    "fr-FR": "Waltzing Matilda",
    "it-IT": "Waltzing Matilda",
+   "nb-NO": "Waltzing Matilda",
    "nl-NL": "Waltzing Matilda",
    "pt-BR": "Waltzing Matilda",
-   "pt-PT": "Waltzing Matilda"
+   "pt-PT": "Waltzing Matilda",
+   "sv-SE": "Waltzing Matilda"
   },
   "Q5110822": {
    "ca-ES": "Christina Macpherson",
@@ -3046,9 +3459,11 @@
    "es-ES": "Christina Macpherson",
    "fr-FR": "Christina Macpherson",
    "it-IT": "Christina Macpherson",
+   "nb-NO": "Christina Macpherson",
    "nl-NL": "Christina Macpherson",
    "pt-BR": "Christina Macpherson",
-   "pt-PT": "Christina Macpherson"
+   "pt-PT": "Christina Macpherson",
+   "sv-SE": "Christina Macpherson"
   },
   "Q215787": {
    "ca-ES": "Fairytale",
@@ -3059,9 +3474,11 @@
    "eu-ES": "Fairytale",
    "fr-FR": "Fairytale",
    "it-IT": "Fairytale",
+   "nb-NO": "Fairytale",
    "nl-NL": "Fairytale",
    "pt-BR": "Fairytale",
-   "pt-PT": "Fairytale"
+   "pt-PT": "Fairytale",
+   "sv-SE": "Fairytale"
   },
   "Q131259": {
    "ca-ES": "Alexander Rybak",
@@ -3072,9 +3489,11 @@
    "eu-ES": "Alexander Rybak",
    "fr-FR": "Alexander Rybak",
    "it-IT": "Alexander Rybak",
+   "nb-NO": "Alexander Rybak",
    "nl-NL": "Alexander Rybak",
    "pt-BR": "Alexander Rybak",
-   "pt-PT": "Alexander Rybak"
+   "pt-PT": "Alexander Rybak",
+   "sv-SE": "Alexander Rybak"
   },
   "Q157355": {
    "da-DK": "Wind of Change",
@@ -3084,9 +3503,11 @@
    "eu-ES": "Wind of Change",
    "fr-FR": "Wind of Change",
    "it-IT": "Wind of Change",
+   "nb-NO": "Wind of Change",
    "nl-NL": "Wind of Change",
    "pt-BR": "Wind of Change",
-   "pt-PT": "Wind of Change"
+   "pt-PT": "Wind of Change",
+   "sv-SE": "Wind of Change"
   },
   "Q154978": {
    "ca-ES": "Klaus Meine",
@@ -3096,9 +3517,11 @@
    "es-ES": "Klaus Meine",
    "fr-FR": "Klaus Meine",
    "it-IT": "Klaus Meine",
+   "nb-NO": "Klaus Meine",
    "nl-NL": "Klaus Meine",
    "pt-BR": "Klaus Meine",
-   "pt-PT": "Klaus Meine"
+   "pt-PT": "Klaus Meine",
+   "sv-SE": "Klaus Meine"
   },
   "Q326287": {
    "ca-ES": "Smooth Criminal",
@@ -3110,9 +3533,11 @@
    "fr-FR": "Smooth Criminal",
    "gl-ES": "Smooth Criminal",
    "it-IT": "Smooth Criminal",
+   "nb-NO": "Smooth Criminal",
    "nl-NL": "Smooth Criminal",
    "pt-BR": "Smooth Criminal",
-   "pt-PT": "Smooth Criminal"
+   "pt-PT": "Smooth Criminal",
+   "sv-SE": "Smooth Criminal"
   },
   "Q728692": {
    "ca-ES": "You'll Never Walk Alone",
@@ -3123,9 +3548,11 @@
    "eu-ES": "You'll Never Walk Alone",
    "fr-FR": "You'll Never Walk Alone",
    "it-IT": "You'll Never Walk Alone",
+   "nb-NO": "You’ll Never Walk Alone",
    "nl-NL": "You'll Never Walk Alone",
    "pt-BR": "You'll Never Walk Alone",
-   "pt-PT": "You'll Never Walk Alone"
+   "pt-PT": "You'll Never Walk Alone",
+   "sv-SE": "You'll Never Walk Alone"
   },
   "Q269094": {
    "ca-ES": "Richard Rodgers",
@@ -3137,9 +3564,11 @@
    "fr-FR": "Richard Rodgers",
    "gl-ES": "Richard Rodgers",
    "it-IT": "Richard Rodgers",
+   "nb-NO": "Richard Rodgers",
    "nl-NL": "Richard Rodgers",
    "pt-BR": "Richard Rodgers",
-   "pt-PT": "Richard Rodgers"
+   "pt-PT": "Richard Rodgers",
+   "sv-SE": "Richard Rodgers"
   },
   "Q12001": {
    "ca-ES": "Marxa Radetzky",
@@ -3151,9 +3580,11 @@
    "fr-FR": "Marche de Radetzky",
    "gl-ES": "Marcha Radetzky",
    "it-IT": "marcia di Radetzky",
+   "nb-NO": "Radetzkymarsj",
    "nl-NL": "Radetzkymars",
    "pt-BR": "Marcha Radetzky",
-   "pt-PT": "Marcha Radetzky"
+   "pt-PT": "Marcha Radetzky",
+   "sv-SE": "Radetzkymarsch"
   },
   "Q184178": {
    "ca-ES": "Johann Strauss",
@@ -3165,9 +3596,11 @@
    "fr-FR": "Johann Strauss",
    "gl-ES": "Johann Strauss",
    "it-IT": "Johann Strauss",
+   "nb-NO": "Johann Strauss d.e.",
    "nl-NL": "Johann Strauss sr.",
    "pt-BR": "Johann Strauss",
-   "pt-PT": "Johann Strauss"
+   "pt-PT": "Johann Strauss",
+   "sv-SE": "Johann Strauss d.ä."
   },
   "Q1131761": {
    "ca-ES": "White Christmas",
@@ -3178,9 +3611,11 @@
    "fr-FR": "White Christmas",
    "gl-ES": "White Christmas",
    "it-IT": "White Christmas",
+   "nb-NO": "White Christmas",
    "nl-NL": "White Christmas",
    "pt-BR": "White Christmas",
-   "pt-PT": "White Christmas"
+   "pt-PT": "White Christmas",
+   "sv-SE": "White Christmas"
   },
   "Q128746": {
    "ca-ES": "Irving Berlin",
@@ -3192,9 +3627,11 @@
    "fr-FR": "Irving Berlin",
    "gl-ES": "Irving Berlin",
    "it-IT": "Irving Berlin",
+   "nb-NO": "Irving Berlin",
    "nl-NL": "Irving Berlin",
    "pt-BR": "Irving Berlin",
-   "pt-PT": "Irving Berlin"
+   "pt-PT": "Irving Berlin",
+   "sv-SE": "Irving Berlin"
   },
   "Q815342": {
    "ca-ES": "Nessun dorma",
@@ -3204,9 +3641,11 @@
    "es-ES": "Nessun dorma",
    "fr-FR": "Nessun dorma",
    "it-IT": "Nessun dorma",
+   "nb-NO": "Nessun dorma",
    "nl-NL": "Nessun dorma",
    "pt-BR": "Nessun dorma",
-   "pt-PT": "Nessun dorma"
+   "pt-PT": "Nessun dorma",
+   "sv-SE": "Nessun dorma"
   },
   "Q219209": {
    "ca-ES": "I Want to Break Free",
@@ -3217,9 +3656,11 @@
    "eu-ES": "I Want to Break Free",
    "fr-FR": "I Want to Break Free",
    "it-IT": "I Want to Break Free",
+   "nb-NO": "I Want to Break Free",
    "nl-NL": "I Want to Break Free",
    "pt-BR": "I Want to Break Free",
-   "pt-PT": "I Want to Break Free"
+   "pt-PT": "I Want to Break Free",
+   "sv-SE": "I Want to Break Free"
   },
   "Q192103": {
    "ca-ES": "John Deacon",
@@ -3231,9 +3672,11 @@
    "fr-FR": "John Deacon",
    "gl-ES": "John Deacon",
    "it-IT": "John Deacon",
+   "nb-NO": "John Deacon",
    "nl-NL": "John Deacon",
    "pt-BR": "John Deacon",
-   "pt-PT": "John Deacon"
+   "pt-PT": "John Deacon",
+   "sv-SE": "John Deacon"
   },
   "Q567940": {
    "ca-ES": "Another Brick in the Wall",
@@ -3244,9 +3687,11 @@
    "eu-ES": "Another Brick in the Wall",
    "fr-FR": "Another Brick in the Wall",
    "it-IT": "Another Brick in the Wall",
+   "nb-NO": "Another Brick in the Wall",
    "nl-NL": "Another Brick in the Wall",
    "pt-BR": "Another Brick in the Wall",
-   "pt-PT": "Another Brick in the Wall"
+   "pt-PT": "Another Brick in the Wall",
+   "sv-SE": "Another Brick in the Wall"
   },
   "Q180861": {
    "ca-ES": "Roger Waters",
@@ -3258,9 +3703,11 @@
    "fr-FR": "Roger Waters",
    "gl-ES": "Roger Waters",
    "it-IT": "Roger Waters",
+   "nb-NO": "Roger Waters",
    "nl-NL": "Roger Waters",
    "pt-BR": "Roger Waters",
-   "pt-PT": "Roger Waters"
+   "pt-PT": "Roger Waters",
+   "sv-SE": "Roger Waters"
   },
   "Q689519": {
    "ca-ES": "Cànon de Pachelbel",
@@ -3272,9 +3719,11 @@
    "fr-FR": "Canon et gigue. Ré majeur",
    "gl-ES": "Canon en re maior de Pachelbel",
    "it-IT": "Canone di Pachelbel",
+   "nb-NO": "Pachelbels kanon",
    "nl-NL": "Canon in D",
    "pt-BR": "Cânone em Ré Maior",
-   "pt-PT": "Cânone em Ré Maior"
+   "pt-PT": "Cânone em Ré Maior",
+   "sv-SE": "Kanon i D"
   },
   "Q76485": {
    "ca-ES": "Johann Pachelbel",
@@ -3286,9 +3735,11 @@
    "fr-FR": "Johann Pachelbel",
    "gl-ES": "Johann Pachelbel",
    "it-IT": "Johann Pachelbel",
+   "nb-NO": "Johann Pachelbel",
    "nl-NL": "Johann Pachelbel",
    "pt-BR": "Johann Pachelbel",
-   "pt-PT": "Johann Pachelbel"
+   "pt-PT": "Johann Pachelbel",
+   "sv-SE": "Johann Pachelbel"
   },
   "Q11986": {
    "ca-ES": "La vie en rose",
@@ -3326,9 +3777,11 @@
    "fr-FR": "tour Eiffel",
    "gl-ES": "Torre Eiffel",
    "it-IT": "torre Eiffel",
+   "nb-NO": "Eiffeltårnet",
    "nl-NL": "Eiffeltoren",
    "pt-BR": "Torre Eiffel",
-   "pt-PT": "Torre Eiffel"
+   "pt-PT": "Torre Eiffel",
+   "sv-SE": "Eiffeltornet"
   },
   "Q142": {
    "ca-ES": "França",
@@ -3340,9 +3793,11 @@
    "fr-FR": "France",
    "gl-ES": "Francia",
    "it-IT": "Francia",
+   "nb-NO": "Frankrike",
    "nl-NL": "Frankrijk",
    "pt-BR": "França",
-   "pt-PT": "França"
+   "pt-PT": "França",
+   "sv-SE": "Frankrike"
   },
   "Q9141": {
    "ca-ES": "Taj Mahal",
@@ -3354,9 +3809,11 @@
    "fr-FR": "Taj Mahal",
    "gl-ES": "Taj Mahal",
    "it-IT": "Taj Mahal",
+   "nb-NO": "Taj Mahal",
    "nl-NL": "Taj Mahal",
    "pt-BR": "Taj Mahal",
-   "pt-PT": "Taj Mahal"
+   "pt-PT": "Taj Mahal",
+   "sv-SE": "Taj Mahal"
   },
   "Q668": {
    "ca-ES": "Índia",
@@ -3368,9 +3825,11 @@
    "fr-FR": "Inde",
    "gl-ES": "India",
    "it-IT": "India",
+   "nb-NO": "India",
    "nl-NL": "India",
    "pt-BR": "Índia",
-   "pt-PT": "Índia"
+   "pt-PT": "Índia",
+   "sv-SE": "Indien"
   },
   "Q9202": {
    "ca-ES": "estàtua de la Llibertat",
@@ -3382,9 +3841,11 @@
    "fr-FR": "statue de la Liberté",
    "gl-ES": "Estatua da Liberdade",
    "it-IT": "Statua della Libertà",
+   "nb-NO": "Frihetsgudinnen",
    "nl-NL": "Vrijheidsbeeld",
    "pt-BR": "Estátua da Liberdade",
-   "pt-PT": "Estátua da Liberdade"
+   "pt-PT": "Estátua da Liberdade",
+   "sv-SE": "Frihetsgudinnan"
   },
   "Q30": {
    "ca-ES": "Estats Units",
@@ -3396,9 +3857,11 @@
    "fr-FR": "États-Unis",
    "gl-ES": "Estados Unidos",
    "it-IT": "Stati Uniti d'America",
+   "nb-NO": "USA",
    "nl-NL": "Verenigde Staten",
    "pt-BR": "Estados Unidos",
-   "pt-PT": "Estados Unidos"
+   "pt-PT": "Estados Unidos",
+   "sv-SE": "USA"
   },
   "Q12506": {
    "ca-ES": "Santa Sofia",
@@ -3410,9 +3873,11 @@
    "fr-FR": "Sainte-Sophie",
    "gl-ES": "Santa Sofía de Istambul",
    "it-IT": "basilica di Santa Sofia",
+   "nb-NO": "Hagia Sofia",
    "nl-NL": "Hagia Sophia",
    "pt-BR": "Santa Sofia",
-   "pt-PT": "Basílica de Santa Sofia"
+   "pt-PT": "Basílica de Santa Sofia",
+   "sv-SE": "Hagia Sofia"
   },
   "Q43": {
    "ca-ES": "Turquia",
@@ -3424,9 +3889,11 @@
    "fr-FR": "Turquie",
    "gl-ES": "Turquía",
    "it-IT": "Turchia",
+   "nb-NO": "Tyrkia",
    "nl-NL": "Turkije",
    "pt-BR": "Turquia",
-   "pt-PT": "Turquia"
+   "pt-PT": "Turquia",
+   "sv-SE": "Turkiet"
   },
   "Q676203": {
    "ca-ES": "Machu Picchu",
@@ -3438,9 +3905,11 @@
    "fr-FR": "Machu Picchu",
    "gl-ES": "Machu Picchu",
    "it-IT": "Machu Picchu",
+   "nb-NO": "Machu Picchu",
    "nl-NL": "Machu Picchu",
    "pt-BR": "Machu Picchu",
-   "pt-PT": "Machu Picchu"
+   "pt-PT": "Machu Picchu",
+   "sv-SE": "Machu Picchu"
   },
   "Q419": {
    "ca-ES": "Perú",
@@ -3452,9 +3921,11 @@
    "fr-FR": "Pérou",
    "gl-ES": "Perú",
    "it-IT": "Perù",
+   "nb-NO": "Peru",
    "nl-NL": "Peru",
    "pt-BR": "Peru",
-   "pt-PT": "Peru"
+   "pt-PT": "Peru",
+   "sv-SE": "Peru"
   },
   "Q10285": {
    "ca-ES": "Colosseu",
@@ -3466,9 +3937,11 @@
    "fr-FR": "Colisée",
    "gl-ES": "Coliseo de Roma",
    "it-IT": "Colosseo",
+   "nb-NO": "Colosseum",
    "nl-NL": "Colosseum",
    "pt-BR": "Coliseu de Roma",
-   "pt-PT": "Coliseu de Roma"
+   "pt-PT": "Coliseu de Roma",
+   "sv-SE": "Colosseum"
   },
   "Q38": {
    "ca-ES": "Itàlia",
@@ -3480,9 +3953,11 @@
    "fr-FR": "Italie",
    "gl-ES": "Italia",
    "it-IT": "Italia",
+   "nb-NO": "Italia",
    "nl-NL": "Italië",
    "pt-BR": "Itália",
-   "pt-PT": "Itália"
+   "pt-PT": "Itália",
+   "sv-SE": "Italien"
   },
   "Q12495": {
    "ca-ES": "Burj Khalifa",
@@ -3494,9 +3969,11 @@
    "fr-FR": "Burj Khalifa",
    "gl-ES": "Burj Khalifa",
    "it-IT": "Burj Khalifa",
+   "nb-NO": "Burj Khalifa",
    "nl-NL": "Burj Khalifa",
    "pt-BR": "Burj Khalifa",
-   "pt-PT": "Burj Khalifa"
+   "pt-PT": "Burj Khalifa",
+   "sv-SE": "Burj Khalifa"
   },
   "Q878": {
    "ca-ES": "Emirats Àrabs Units",
@@ -3508,9 +3985,11 @@
    "fr-FR": "Émirats arabes unis",
    "gl-ES": "Emiratos Árabes Unidos",
    "it-IT": "Emirati Arabi Uniti",
+   "nb-NO": "De forente arabiske emirater",
    "nl-NL": "Verenigde Arabische Emiraten",
    "pt-BR": "Emirados Árabes Unidos",
-   "pt-PT": "Emirados Árabes Unidos"
+   "pt-PT": "Emirados Árabes Unidos",
+   "sv-SE": "Förenade arabemiraten"
   },
   "Q43473": {
    "ca-ES": "Angkor Vat",
@@ -3522,9 +4001,11 @@
    "fr-FR": "Angkor Vat",
    "gl-ES": "Angkor Wat",
    "it-IT": "Angkor Wat",
+   "nb-NO": "Angkor Vat",
    "nl-NL": "Angkor Wat",
    "pt-BR": "Angkor Wat",
-   "pt-PT": "Angkor Wat"
+   "pt-PT": "Angkor Wat",
+   "sv-SE": "Angkor Wat"
   },
   "Q424": {
    "ca-ES": "Cambodja",
@@ -3536,9 +4017,11 @@
    "fr-FR": "Cambodge",
    "gl-ES": "Camboxa",
    "it-IT": "Cambogia",
+   "nb-NO": "Kambodsja",
    "nl-NL": "Cambodja",
    "pt-BR": "Camboja",
-   "pt-PT": "Camboja"
+   "pt-PT": "Camboja",
+   "sv-SE": "Kambodja"
   },
   "Q39671": {
    "ca-ES": "Stonehenge",
@@ -3550,9 +4033,11 @@
    "fr-FR": "Stonehenge",
    "gl-ES": "Stonehenge",
    "it-IT": "Stonehenge",
+   "nb-NO": "Stonehenge",
    "nl-NL": "Stonehenge",
    "pt-BR": "Stonehenge",
-   "pt-PT": "Stonehenge"
+   "pt-PT": "Stonehenge",
+   "sv-SE": "Stonehenge"
   },
   "Q145": {
    "ca-ES": "Regne Unit",
@@ -3564,9 +4049,11 @@
    "fr-FR": "Royaume-Uni",
    "gl-ES": "Reino Unido",
    "it-IT": "Regno Unito",
+   "nb-NO": "Storbritannia",
    "nl-NL": "Verenigd Koninkrijk",
    "pt-BR": "Reino Unido",
-   "pt-PT": "Reino Unido"
+   "pt-PT": "Reino Unido",
+   "sv-SE": "Storbritannien"
   },
   "Q37200": {
    "ca-ES": "piràmide de Quèops",
@@ -3578,9 +4065,11 @@
    "fr-FR": "pyramide de Khéops",
    "gl-ES": "Gran Pirámide de Gizeh",
    "it-IT": "piramide di Cheope",
+   "nb-NO": "Kheopspyramiden",
    "nl-NL": "Piramide van Cheops",
    "pt-BR": "Pirâmide de Quéops",
-   "pt-PT": "Pirâmide de Quéops"
+   "pt-PT": "Pirâmide de Quéops",
+   "sv-SE": "Cheopspyramiden"
   },
   "Q79": {
    "ca-ES": "Egipte",
@@ -3592,9 +4081,11 @@
    "fr-FR": "Égypte",
    "gl-ES": "Exipto",
    "it-IT": "Egitto",
+   "nb-NO": "Egypt",
    "nl-NL": "Egypte",
    "pt-BR": "Egito",
-   "pt-PT": "Egito"
+   "pt-PT": "Egito",
+   "sv-SE": "Egypten"
   },
   "Q9188": {
    "ca-ES": "Empire State Building",
@@ -3606,9 +4097,11 @@
    "fr-FR": "Empire State Building",
    "gl-ES": "Empire State Building",
    "it-IT": "Empire State Building",
+   "nb-NO": "Empire State Building",
    "nl-NL": "Empire State Building",
    "pt-BR": "Empire State Building",
-   "pt-PT": "Empire State Building"
+   "pt-PT": "Empire State Building",
+   "sv-SE": "Empire State Building"
   },
   "Q43332": {
    "ca-ES": "Pompeia",
@@ -3620,9 +4113,11 @@
    "fr-FR": "Pompéi",
    "gl-ES": "Pompeia",
    "it-IT": "Pompei",
+   "nb-NO": "Pompeii",
    "nl-NL": "Pompeï",
    "pt-BR": "Pompeia",
-   "pt-PT": "Pompeia"
+   "pt-PT": "Pompeia",
+   "sv-SE": "Pompeji"
   },
   "Q5788": {
    "ca-ES": "Petra d'Aràbia",
@@ -3634,9 +4129,11 @@
    "fr-FR": "Pétra",
    "gl-ES": "Petra",
    "it-IT": "Petra",
+   "nb-NO": "Petra",
    "nl-NL": "Petra",
    "pt-BR": "Petra",
-   "pt-PT": "Petra"
+   "pt-PT": "Petra",
+   "sv-SE": "Petra"
   },
   "Q810": {
    "ca-ES": "Jordània",
@@ -3648,9 +4145,11 @@
    "fr-FR": "Jordanie",
    "gl-ES": "Xordania",
    "it-IT": "Giordania",
+   "nb-NO": "Jordan",
    "nl-NL": "Jordanië",
    "pt-BR": "Jordânia",
-   "pt-PT": "Jordânia"
+   "pt-PT": "Jordânia",
+   "sv-SE": "Jordanien"
   },
   "Q5859": {
    "ca-ES": "Chichén Itzá",
@@ -3662,9 +4161,11 @@
    "fr-FR": "Chichén Itzá",
    "gl-ES": "Chichen Itzá",
    "it-IT": "Chichén Itzá",
+   "nb-NO": "Chichen Itza",
    "nl-NL": "Chichén Itzá",
    "pt-BR": "Chichén Itzá",
-   "pt-PT": "Chichén Itzá"
+   "pt-PT": "Chichén Itzá",
+   "sv-SE": "Chichén Itzá"
   },
   "Q96": {
    "ca-ES": "Mèxic",
@@ -3676,9 +4177,11 @@
    "fr-FR": "Mexique",
    "gl-ES": "México",
    "it-IT": "Messico",
+   "nb-NO": "Mexico",
    "nl-NL": "Mexico",
    "pt-BR": "México",
-   "pt-PT": "México"
+   "pt-PT": "México",
+   "sv-SE": "Mexiko"
   },
   "Q6373": {
    "ca-ES": "Museu Britànic",
@@ -3690,9 +4193,11 @@
    "fr-FR": "British Museum",
    "gl-ES": "Museo Británico",
    "it-IT": "British Museum",
+   "nb-NO": "British Museum",
    "nl-NL": "British Museum",
    "pt-BR": "Museu Britânico",
-   "pt-PT": "Museu Britânico"
+   "pt-PT": "Museu Britânico",
+   "sv-SE": "British Museum"
   },
   "Q2946": {
    "ca-ES": "palau de Versalles",
@@ -3704,9 +4209,11 @@
    "fr-FR": "château de Versailles",
    "gl-ES": "Palacio de Versalles",
    "it-IT": "Reggia di Versailles",
+   "nb-NO": "Slottet i Versailles",
    "nl-NL": "Kasteel van Versailles",
    "pt-BR": "Palácio de Versalhes",
-   "pt-PT": "Palácio de Versalhes"
+   "pt-PT": "Palácio de Versalhes",
+   "sv-SE": "Slottet i Versailles"
   },
   "Q428858": {
    "ca-ES": "Al-Màsjid al-Haram",
@@ -3718,9 +4225,11 @@
    "fr-FR": "mosquée al-Haram",
    "gl-ES": "Mesquita Sagrada",
    "it-IT": "Masjid al-Haram",
+   "nb-NO": "al-Haram",
    "nl-NL": "Al-Masjid al-Haram",
    "pt-BR": "Masjid al-Haram",
-   "pt-PT": "Masjid al-Haram"
+   "pt-PT": "Masjid al-Haram",
+   "sv-SE": "Masjid al-Haram"
   },
   "Q851": {
    "ca-ES": "Aràbia Saudita",
@@ -3732,9 +4241,11 @@
    "fr-FR": "Arabie saoudite",
    "gl-ES": "Arabia Saudita",
    "it-IT": "Arabia Saudita",
+   "nb-NO": "Saudi-Arabia",
    "nl-NL": "Saoedi-Arabië",
    "pt-BR": "Arábia Saudita",
-   "pt-PT": "Arábia Saudita"
+   "pt-PT": "Arábia Saudita",
+   "sv-SE": "Saudiarabien"
   },
   "Q80290": {
    "ca-ES": "Ciutat Prohibida",
@@ -3746,9 +4257,11 @@
    "fr-FR": "Cité interdite",
    "gl-ES": "Cidade Prohibida",
    "it-IT": "Città Proibita",
+   "nb-NO": "Den forbudte by",
    "nl-NL": "Verboden Stad",
    "pt-BR": "Cidade Proibida",
-   "pt-PT": "Cidade Proibida"
+   "pt-PT": "Cidade Proibida",
+   "sv-SE": "Förbjudna staden"
   },
   "Q148": {
    "ca-ES": "República Popular de la Xina",
@@ -3760,9 +4273,11 @@
    "fr-FR": "République populaire de Chine",
    "gl-ES": "República Popular da China",
    "it-IT": "Cina",
+   "nb-NO": "Kina",
    "nl-NL": "Volksrepubliek China",
    "pt-BR": "República Popular da China",
-   "pt-PT": "China"
+   "pt-PT": "China",
+   "sv-SE": "Kina"
   },
   "Q5747": {
    "ca-ES": "Palmira",
@@ -3774,9 +4289,11 @@
    "fr-FR": "Palmyre",
    "gl-ES": "Palmira",
    "it-IT": "Palmira",
+   "nb-NO": "Palmyra",
    "nl-NL": "Palmyra",
    "pt-BR": "Palmira",
-   "pt-PT": "Palmira"
+   "pt-PT": "Palmira",
+   "sv-SE": "Palmyra"
   },
   "Q858": {
    "ca-ES": "Síria",
@@ -3788,9 +4305,11 @@
    "fr-FR": "Syrie",
    "gl-ES": "Siria",
    "it-IT": "Siria",
+   "nb-NO": "Syria",
    "nl-NL": "Syrië",
    "pt-BR": "Síria",
-   "pt-PT": "Síria"
+   "pt-PT": "Síria",
+   "sv-SE": "Syrien"
   },
   "Q129072": {
    "ca-ES": "Persèpolis",
@@ -3802,9 +4321,11 @@
    "fr-FR": "Persépolis",
    "gl-ES": "Persépole",
    "it-IT": "Persepoli",
+   "nb-NO": "Persepolis",
    "nl-NL": "Persepolis",
    "pt-BR": "Persépolis",
-   "pt-PT": "Persépolis"
+   "pt-PT": "Persépolis",
+   "sv-SE": "Persepolis"
   },
   "Q794": {
    "ca-ES": "Iran",
@@ -3816,9 +4337,11 @@
    "fr-FR": "Iran",
    "gl-ES": "Irán",
    "it-IT": "Iran",
+   "nb-NO": "Iran",
    "nl-NL": "Iran",
    "pt-BR": "Irã",
-   "pt-PT": "Irão"
+   "pt-PT": "Irão",
+   "sv-SE": "Iran"
   },
   "Q42798": {
    "ca-ES": "Borobudur",
@@ -3830,9 +4353,11 @@
    "fr-FR": "Borobudur",
    "gl-ES": "Borobudur",
    "it-IT": "Borobudur",
+   "nb-NO": "Borobudur",
    "nl-NL": "Borobudur",
    "pt-BR": "Borobudur",
-   "pt-PT": "Borobudur"
+   "pt-PT": "Borobudur",
+   "sv-SE": "Borobudur"
   },
   "Q252": {
    "ca-ES": "Indonèsia",
@@ -3844,9 +4369,11 @@
    "fr-FR": "Indonésie",
    "gl-ES": "Indonesia",
    "it-IT": "Indonesia",
+   "nb-NO": "Indonesia",
    "nl-NL": "Indonesië",
    "pt-BR": "Indonésia",
-   "pt-PT": "Indonésia"
+   "pt-PT": "Indonésia",
+   "sv-SE": "Indonesien"
   },
   "Q47476": {
    "ca-ES": "Alhambra",
@@ -3858,9 +4385,11 @@
    "fr-FR": "Alhambra",
    "gl-ES": "Alhambra",
    "it-IT": "Alhambra",
+   "nb-NO": "Alhambra",
    "nl-NL": "Alhambra",
    "pt-BR": "Alhambra",
-   "pt-PT": "Alhambra"
+   "pt-PT": "Alhambra",
+   "sv-SE": "Alhambra"
   },
   "Q29": {
    "ca-ES": "Espanya",
@@ -3872,9 +4401,11 @@
    "fr-FR": "Espagne",
    "gl-ES": "España",
    "it-IT": "Spagna",
+   "nb-NO": "Spania",
    "nl-NL": "Spanje",
    "pt-BR": "Espanha",
-   "pt-PT": "Espanha"
+   "pt-PT": "Espanha",
+   "sv-SE": "Spanien"
   },
   "Q79961": {
    "ca-ES": "Crist Redemptor de Rio de Janeiro",
@@ -3886,9 +4417,11 @@
    "fr-FR": "statue du Christ Rédempteur",
    "gl-ES": "Estatua do Cristo Redentor",
    "it-IT": "Cristo Redentore",
+   "nb-NO": "Kristusstatuen",
    "nl-NL": "Christus de Verlosser",
    "pt-BR": "Cristo Redentor",
-   "pt-PT": "Cristo Redentor"
+   "pt-PT": "Cristo Redentor",
+   "sv-SE": "Cristo Redentor"
   },
   "Q155": {
    "ca-ES": "Brasil",
@@ -3900,9 +4433,11 @@
    "fr-FR": "Brésil",
    "gl-ES": "Brasil",
    "it-IT": "Brasile",
+   "nb-NO": "Brasil",
    "nl-NL": "Brazilië",
    "pt-BR": "Brasil",
-   "pt-PT": "Brasil"
+   "pt-PT": "Brasil",
+   "sv-SE": "Brasilien"
   },
   "Q134140": {
    "ca-ES": "Abu Simbel",
@@ -3914,9 +4449,11 @@
    "fr-FR": "temples d'Abou Simbel",
    "gl-ES": "Abu Simbel",
    "it-IT": "Abu Simbel",
+   "nb-NO": "Abu Simbel",
    "nl-NL": "Aboe Simbel tempel",
    "pt-BR": "Abu Simbel",
-   "pt-PT": "Abu Simbel"
+   "pt-PT": "Abu Simbel",
+   "sv-SE": "Templen i Abu Simbel"
   },
   "Q4152": {
    "ca-ES": "castell de Neuschwanstein",
@@ -3928,9 +4465,11 @@
    "fr-FR": "château de Neuschwanstein",
    "gl-ES": "Neuschwanstein",
    "it-IT": "castello di Neuschwanstein",
+   "nb-NO": "Neuschwanstein",
    "nl-NL": "Slot Neuschwanstein",
    "pt-BR": "Castelo de Neuschwanstein",
-   "pt-PT": "Castelo de Neuschwanstein"
+   "pt-PT": "Castelo de Neuschwanstein",
+   "sv-SE": "Neuschwanstein"
   },
   "Q183": {
    "ca-ES": "Alemanya",
@@ -3942,9 +4481,11 @@
    "fr-FR": "Allemagne",
    "gl-ES": "Alemaña",
    "it-IT": "Germania",
+   "nb-NO": "Tyskland",
    "nl-NL": "Duitsland",
    "pt-BR": "Alemanha",
-   "pt-PT": "Alemanha"
+   "pt-PT": "Alemanha",
+   "sv-SE": "Tyskland"
   },
   "Q47672": {
    "ca-ES": "exèrcit de guerrers de terracota",
@@ -3956,9 +4497,11 @@
    "fr-FR": "Armée de terre cuite",
    "gl-ES": "Guerreiros de Terracota",
    "it-IT": "Esercito di terracotta",
+   "nb-NO": "Terrakottahæren",
    "nl-NL": "Terracottaleger",
    "pt-BR": "Exército de terracota",
-   "pt-PT": "Exército de terracota"
+   "pt-PT": "Exército de terracota",
+   "sv-SE": "Terrakottaarmén"
   },
   "Q45368": {
    "ca-ES": "Mausoleu d'Halicarnàs",
@@ -3970,9 +4513,11 @@
    "fr-FR": "mausolée d'Halicarnasse",
    "gl-ES": "Mausoleo de Halicarnaso",
    "it-IT": "Mausoleo di Alicarnasso",
+   "nb-NO": "Mausoleet i Halikarnassos",
    "nl-NL": "Mausoleum van Halicarnassus",
    "pt-BR": "Mausoléu de Halicarnasso",
-   "pt-PT": "Mausoléu de Halicarnasso"
+   "pt-PT": "Mausoléu de Halicarnasso",
+   "sv-SE": "Mausoleet i Halikarnassos"
   },
   "Q83063": {
    "ca-ES": "Torres Petronas",
@@ -3984,9 +4529,11 @@
    "fr-FR": "tours Petronas",
    "gl-ES": "Torres Petronas",
    "it-IT": "Petronas Twin Towers",
+   "nb-NO": "Petronas Towers",
    "nl-NL": "Petronas Twin Towers",
    "pt-BR": "Petronas Twin Towers",
-   "pt-PT": "Petronas Twin Towers"
+   "pt-PT": "Petronas Twin Towers",
+   "sv-SE": "Petronas Twin Towers"
   },
   "Q833": {
    "ca-ES": "Malàisia",
@@ -3998,9 +4545,11 @@
    "fr-FR": "Malaisie",
    "gl-ES": "Malaisia",
    "it-IT": "Malaysia",
+   "nb-NO": "Malaysia",
    "nl-NL": "Maleisië",
    "pt-BR": "Malásia",
-   "pt-PT": "Malásia"
+   "pt-PT": "Malásia",
+   "sv-SE": "Malaysia"
   },
   "Q178835": {
    "ca-ES": "Baalbek",
@@ -4012,9 +4561,11 @@
    "fr-FR": "Baalbek",
    "gl-ES": "Baalbek",
    "it-IT": "Baalbek",
+   "nb-NO": "Baalbek",
    "nl-NL": "Baalbek",
    "pt-BR": "Baalbek",
-   "pt-PT": "Baalbek"
+   "pt-PT": "Baalbek",
+   "sv-SE": "Baalbek"
   },
   "Q822": {
    "ca-ES": "Líban",
@@ -4026,9 +4577,11 @@
    "fr-FR": "Liban",
    "gl-ES": "Líbano",
    "it-IT": "Libano",
+   "nb-NO": "Libanon",
    "nl-NL": "Libanon",
    "pt-BR": "Líbano",
-   "pt-PT": "Líbano"
+   "pt-PT": "Líbano",
+   "sv-SE": "Libanon"
   },
   "Q132783": {
    "ca-ES": "Hermitage",
@@ -4040,9 +4593,11 @@
    "fr-FR": "musée de l'Ermitage",
    "gl-ES": "Museo do Hermitage",
    "it-IT": "Ermitage",
+   "nb-NO": "Eremitasjen",
    "nl-NL": "Hermitage",
    "pt-BR": "Museu Hermitage",
-   "pt-PT": "Museu Hermitage"
+   "pt-PT": "Museu Hermitage",
+   "sv-SE": "Eremitaget"
   },
   "Q159": {
    "ca-ES": "Rússia",
@@ -4054,9 +4609,11 @@
    "fr-FR": "Russie",
    "gl-ES": "Rusia",
    "it-IT": "Russia",
+   "nb-NO": "Russland",
    "nl-NL": "Rusland",
    "pt-BR": "Rússia",
-   "pt-PT": "Rússia"
+   "pt-PT": "Rússia",
+   "sv-SE": "Ryssland"
   },
   "Q184427": {
    "ca-ES": "Coves d'Ajanta",
@@ -4067,9 +4624,11 @@
    "eu-ES": "Ajantā",
    "fr-FR": "Ajantâ",
    "it-IT": "grotte di Ajanta",
+   "nb-NO": "Ajantahulene",
    "nl-NL": "Ajanta",
    "pt-BR": "Grutas de Ajanta",
-   "pt-PT": "Grutas de Ajanta"
+   "pt-PT": "Grutas de Ajanta",
+   "sv-SE": "Ajantagrottorna"
   },
   "Q29317": {
    "ca-ES": "Bagan",
@@ -4080,9 +4639,11 @@
    "fr-FR": "Bagan",
    "gl-ES": "Bagan",
    "it-IT": "Bagan",
+   "nb-NO": "Bagan",
    "nl-NL": "Pagan",
    "pt-BR": "Pagã",
-   "pt-PT": "Pagã"
+   "pt-PT": "Pagã",
+   "sv-SE": "Pagan"
   },
   "Q836": {
    "ca-ES": "Myanmar",
@@ -4094,9 +4655,11 @@
    "fr-FR": "Birmanie",
    "gl-ES": "Myanmar",
    "it-IT": "Myanmar",
+   "nb-NO": "Myanmar",
    "nl-NL": "Myanmar",
    "pt-BR": "Birmânia",
-   "pt-PT": "Myanmar"
+   "pt-PT": "Myanmar",
+   "sv-SE": "Myanmar"
   },
   "Q134883": {
    "ca-ES": "Torre CN",
@@ -4108,9 +4671,11 @@
    "fr-FR": "tour CN",
    "gl-ES": "Torre CN",
    "it-IT": "CN Tower",
+   "nb-NO": "CN Tower",
    "nl-NL": "CN Tower",
    "pt-BR": "Torre CN",
-   "pt-PT": "Torre CN"
+   "pt-PT": "Torre CN",
+   "sv-SE": "CN Tower"
   },
   "Q16": {
    "ca-ES": "Canadà",
@@ -4122,9 +4687,11 @@
    "fr-FR": "Canada",
    "gl-ES": "Canadá",
    "it-IT": "Canada",
+   "nb-NO": "Canada",
    "nl-NL": "Canada",
    "pt-BR": "Canadá",
-   "pt-PT": "Canadá"
+   "pt-PT": "Canadá",
+   "sv-SE": "Kanada"
   },
   "Q20350": {
    "ca-ES": "Moai",
@@ -4136,9 +4703,11 @@
    "fr-FR": "moaï",
    "gl-ES": "moai",
    "it-IT": "Moai",
+   "nb-NO": "moai",
    "nl-NL": "moai",
    "pt-BR": "moai",
-   "pt-PT": "moai"
+   "pt-PT": "moai",
+   "sv-SE": "Moai"
   },
   "Q298": {
    "ca-ES": "Xile",
@@ -4150,9 +4719,11 @@
    "fr-FR": "Chili",
    "gl-ES": "Chile",
    "it-IT": "Cile",
+   "nb-NO": "Chile",
    "nl-NL": "Chili",
    "pt-BR": "Chile",
-   "pt-PT": "Chile"
+   "pt-PT": "Chile",
+   "sv-SE": "Chile"
   },
   "Q172613": {
    "ca-ES": "Teotihuacan",
@@ -4164,9 +4735,11 @@
    "fr-FR": "Teotihuacan",
    "gl-ES": "Teotihuacan",
    "it-IT": "Teotihuacan",
+   "nb-NO": "Teotihuacán",
    "nl-NL": "Teotihuacán",
    "pt-BR": "Teotihuacan",
-   "pt-PT": "Teotihuacan"
+   "pt-PT": "Teotihuacan",
+   "sv-SE": "Teotihuacán"
   },
   "Q183562": {
    "ca-ES": "Mesquita dels Omeies",
@@ -4177,9 +4750,11 @@
    "eu-ES": "Omeiatarren meskita",
    "fr-FR": "Grande Mosquée des Omeyyades",
    "it-IT": "Moschea degli Omayyadi",
+   "nb-NO": "Umayyademoskeen",
    "nl-NL": "Grote moskee van Damascus",
    "pt-BR": "Mesquita dos Omíadas",
-   "pt-PT": "Mesquita dos Omíadas"
+   "pt-PT": "Mesquita dos Omíadas",
+   "sv-SE": "Umayyadmoskén"
   },
   "Q133575": {
    "ca-ES": "cova d'Altamira",
@@ -4191,9 +4766,11 @@
    "fr-FR": "grotte d'Altamira",
    "gl-ES": "Cova de Altamira",
    "it-IT": "grotte di Altamira",
+   "nb-NO": "Altamira",
    "nl-NL": "Altamira",
    "pt-BR": "Caverna de Altamira",
-   "pt-PT": "Caverna de Altamira"
+   "pt-PT": "Caverna de Altamira",
+   "sv-SE": "Altamira"
   },
   "Q182147": {
    "ca-ES": "Palau d'Hivern",
@@ -4205,9 +4782,11 @@
    "fr-FR": "palais d'Hiver",
    "gl-ES": "Palacio de Inverno",
    "it-IT": "Palazzo d'Inverno",
+   "nb-NO": "Vinterpalasset",
    "nl-NL": "Winterpaleis",
    "pt-BR": "Palácio de Inverno",
-   "pt-PT": "Palácio de Inverno"
+   "pt-PT": "Palácio de Inverno",
+   "sv-SE": "Vinterpalatset"
   },
   "Q209217": {
    "ca-ES": "Gran Zimbabwe",
@@ -4219,9 +4798,11 @@
    "fr-FR": "Monument national du Grand Zimbabwe",
    "gl-ES": "Gran Zimbabwe",
    "it-IT": "Grande Zimbabwe",
+   "nb-NO": "Store Zimbabwe",
    "nl-NL": "Groot-Zimbabwe",
    "pt-BR": "Grande Zimbabwe",
-   "pt-PT": "Grande Zimbabwe"
+   "pt-PT": "Grande Zimbabwe",
+   "sv-SE": "Stora Zimbabwe"
   },
   "Q954": {
    "ca-ES": "Zimbàbue",
@@ -4233,9 +4814,11 @@
    "fr-FR": "Zimbabwe",
    "gl-ES": "Zimbabwe",
    "it-IT": "Zimbabwe",
+   "nb-NO": "Zimbabwe",
    "nl-NL": "Zimbabwe",
    "pt-BR": "Zimbábue",
-   "pt-PT": "Zimbábue"
+   "pt-PT": "Zimbábue",
+   "sv-SE": "Zimbabwe"
   },
   "Q181172": {
    "ca-ES": "Tikal",
@@ -4247,9 +4830,11 @@
    "fr-FR": "Tikal",
    "gl-ES": "Tikal",
    "it-IT": "Tikal",
+   "nb-NO": "Tikal",
    "nl-NL": "Tikal",
    "pt-BR": "Tikal",
-   "pt-PT": "Tikal"
+   "pt-PT": "Tikal",
+   "sv-SE": "Tikal"
   },
   "Q774": {
    "ca-ES": "Guatemala",
@@ -4261,9 +4846,11 @@
    "fr-FR": "Guatemala",
    "gl-ES": "Guatemala",
    "it-IT": "Guatemala",
+   "nb-NO": "Guatemala",
    "nl-NL": "Guatemala",
    "pt-BR": "Guatemala",
-   "pt-PT": "Guatemala"
+   "pt-PT": "Guatemala",
+   "sv-SE": "Guatemala"
   },
   "Q57965": {
    "ca-ES": "Tokyo Skytree",
@@ -4274,9 +4861,11 @@
    "eu-ES": "Tokyo Sky Tree",
    "fr-FR": "Tokyo Skytree",
    "it-IT": "Tokyo Skytree",
+   "nb-NO": "Tokyo Skytree",
    "nl-NL": "Tokyo Sky Tree",
    "pt-BR": "Tokyo Sky Tree",
-   "pt-PT": "Tokyo Sky Tree"
+   "pt-PT": "Tokyo Sky Tree",
+   "sv-SE": "Tokyo Sky Tree"
   },
   "Q17": {
    "ca-ES": "Japó",
@@ -4288,9 +4877,11 @@
    "fr-FR": "Japon",
    "gl-ES": "Xapón",
    "it-IT": "Giappone",
+   "nb-NO": "Japan",
    "nl-NL": "Japan",
    "pt-BR": "Japão",
-   "pt-PT": "Japão"
+   "pt-PT": "Japão",
+   "sv-SE": "Japan"
   },
   "Q3640": {
    "ca-ES": "Ankara",
@@ -4302,9 +4893,11 @@
    "fr-FR": "Ankara",
    "gl-ES": "Ankara",
    "it-IT": "Ankara",
+   "nb-NO": "Ankara",
    "nl-NL": "Ankara",
    "pt-BR": "Ancara",
-   "pt-PT": "Ancara"
+   "pt-PT": "Ancara",
+   "sv-SE": "Ankara"
   },
   "Q90": {
    "ca-ES": "París",
@@ -4316,9 +4909,11 @@
    "fr-FR": "Paris",
    "gl-ES": "París",
    "it-IT": "Parigi",
+   "nb-NO": "Paris",
    "nl-NL": "Parijs",
    "pt-BR": "Paris",
-   "pt-PT": "Paris"
+   "pt-PT": "Paris",
+   "sv-SE": "Paris"
   },
   "Q61": {
    "ca-ES": "Washington DC",
@@ -4330,9 +4925,11 @@
    "fr-FR": "Washington",
    "gl-ES": "Washington, D.C.",
    "it-IT": "Washington D.C.",
+   "nb-NO": "Washington D.C.",
    "nl-NL": "Washington D.C.",
    "pt-BR": "Washington, D.C.",
-   "pt-PT": "Washington, D.C."
+   "pt-PT": "Washington, D.C.",
+   "sv-SE": "Washington, D.C."
   },
   "Q649": {
    "ca-ES": "Moscou",
@@ -4344,9 +4941,11 @@
    "fr-FR": "Moscou",
    "gl-ES": "Moscova",
    "it-IT": "Mosca",
+   "nb-NO": "Moskva",
    "nl-NL": "Moskou",
    "pt-BR": "Moscou",
-   "pt-PT": "Moscovo"
+   "pt-PT": "Moscovo",
+   "sv-SE": "Moskva"
   },
   "Q1490": {
    "ca-ES": "Tòquio",
@@ -4358,9 +4957,11 @@
    "fr-FR": "Tokyo",
    "gl-ES": "Tokyo",
    "it-IT": "Tokyo",
+   "nb-NO": "Tokyo",
    "nl-NL": "Tokio",
    "pt-BR": "Tóquio",
-   "pt-PT": "Tóquio"
+   "pt-PT": "Tóquio",
+   "sv-SE": "Tokyo"
   },
   "Q220": {
    "ca-ES": "Roma",
@@ -4372,9 +4973,11 @@
    "fr-FR": "Rome",
    "gl-ES": "Roma",
    "it-IT": "Roma",
+   "nb-NO": "Roma",
    "nl-NL": "Rome",
    "pt-BR": "Roma",
-   "pt-PT": "Roma"
+   "pt-PT": "Roma",
+   "sv-SE": "Rom"
   },
   "Q64": {
    "ca-ES": "Berlín",
@@ -4386,9 +4989,11 @@
    "fr-FR": "Berlin",
    "gl-ES": "Berlín",
    "it-IT": "Berlino",
+   "nb-NO": "Berlin",
    "nl-NL": "Berlijn",
    "pt-BR": "Berlim",
-   "pt-PT": "Berlim"
+   "pt-PT": "Berlim",
+   "sv-SE": "Berlin"
   },
   "Q987": {
    "ca-ES": "Nova Delhi",
@@ -4400,9 +5005,11 @@
    "fr-FR": "New Delhi",
    "gl-ES": "Nova Deli",
    "it-IT": "Nuova Delhi",
+   "nb-NO": "New Delhi",
    "nl-NL": "New Delhi",
    "pt-BR": "Nova Deli",
-   "pt-PT": "Nova Deli"
+   "pt-PT": "Nova Deli",
+   "sv-SE": "New Delhi"
   },
   "Q1757": {
    "ca-ES": "Hèlsinki",
@@ -4414,9 +5021,11 @@
    "fr-FR": "Helsinki",
    "gl-ES": "Helsinqui",
    "it-IT": "Helsinki",
+   "nb-NO": "Helsingfors",
    "nl-NL": "Helsinki",
    "pt-BR": "Helsinque",
-   "pt-PT": "Helsínquia"
+   "pt-PT": "Helsínquia",
+   "sv-SE": "Helsingfors"
   },
   "Q33": {
    "ca-ES": "Finlàndia",
@@ -4428,9 +5037,11 @@
    "fr-FR": "Finlande",
    "gl-ES": "Finlandia",
    "it-IT": "Finlandia",
+   "nb-NO": "Finland",
    "nl-NL": "Finland",
    "pt-BR": "Finlândia",
-   "pt-PT": "Finlândia"
+   "pt-PT": "Finlândia",
+   "sv-SE": "Finland"
   },
   "Q1489": {
    "ca-ES": "Ciutat de Mèxic",
@@ -4442,9 +5053,11 @@
    "fr-FR": "Mexico",
    "gl-ES": "Cidade de México",
    "it-IT": "Città del Messico",
+   "nb-NO": "Mexico by",
    "nl-NL": "Mexico-Stad",
    "pt-BR": "Cidade do México",
-   "pt-PT": "Cidade do México"
+   "pt-PT": "Cidade do México",
+   "sv-SE": "Mexico City"
   },
   "Q956": {
    "ca-ES": "Pequín",
@@ -4456,9 +5069,11 @@
    "fr-FR": "Pékin",
    "gl-ES": "Pequín",
    "it-IT": "Pechino",
+   "nb-NO": "Beijing",
    "nl-NL": "Peking",
    "pt-BR": "Pequim",
-   "pt-PT": "Pequim"
+   "pt-PT": "Pequim",
+   "sv-SE": "Peking"
   },
   "Q3114": {
    "ca-ES": "Canberra",
@@ -4470,9 +5085,11 @@
    "fr-FR": "Canberra",
    "gl-ES": "Camberra",
    "it-IT": "Canberra",
+   "nb-NO": "Canberra",
    "nl-NL": "Canberra",
    "pt-BR": "Camberra",
-   "pt-PT": "Camberra"
+   "pt-PT": "Camberra",
+   "sv-SE": "Canberra"
   },
   "Q408": {
    "ca-ES": "Austràlia",
@@ -4484,9 +5101,11 @@
    "fr-FR": "Australie",
    "gl-ES": "Australia",
    "it-IT": "Australia",
+   "nb-NO": "Australia",
    "nl-NL": "Australië",
    "pt-BR": "Austrália",
-   "pt-PT": "Austrália"
+   "pt-PT": "Austrália",
+   "sv-SE": "Australien"
   },
   "Q1930": {
    "ca-ES": "Ottawa",
@@ -4498,9 +5117,11 @@
    "fr-FR": "Ottawa",
    "gl-ES": "Ottawa",
    "it-IT": "Ottawa",
+   "nb-NO": "Ottawa",
    "nl-NL": "Ottawa",
    "pt-BR": "Ottawa",
-   "pt-PT": "Ottawa"
+   "pt-PT": "Ottawa",
+   "sv-SE": "Ottawa"
   },
   "Q2807": {
    "ca-ES": "Madrid",
@@ -4512,9 +5133,11 @@
    "fr-FR": "Madrid",
    "gl-ES": "Madrid",
    "it-IT": "Madrid",
+   "nb-NO": "Madrid",
    "nl-NL": "Madrid",
    "pt-BR": "Madri",
-   "pt-PT": "Madrid"
+   "pt-PT": "Madrid",
+   "sv-SE": "Madrid"
   },
   "Q84": {
    "ca-ES": "Londres",
@@ -4526,9 +5149,11 @@
    "fr-FR": "Londres",
    "gl-ES": "Londres",
    "it-IT": "Londra",
+   "nb-NO": "London",
    "nl-NL": "Londen",
    "pt-BR": "Londres",
-   "pt-PT": "Londres"
+   "pt-PT": "Londres",
+   "sv-SE": "London"
   },
   "Q85": {
    "ca-ES": "el Caire",
@@ -4540,9 +5165,11 @@
    "fr-FR": "Le Caire",
    "gl-ES": "O Cairo",
    "it-IT": "Il Cairo",
+   "nb-NO": "Kairo",
    "nl-NL": "Caïro",
    "pt-BR": "Cairo",
-   "pt-PT": "Cairo"
+   "pt-PT": "Cairo",
+   "sv-SE": "Kairo"
   },
   "Q270": {
    "ca-ES": "Varsòvia",
@@ -4554,9 +5181,11 @@
    "fr-FR": "Varsovie",
    "gl-ES": "Varsovia",
    "it-IT": "Varsavia",
+   "nb-NO": "Warszawa",
    "nl-NL": "Warschau",
    "pt-BR": "Varsóvia",
-   "pt-PT": "Varsóvia"
+   "pt-PT": "Varsóvia",
+   "sv-SE": "Warszawa"
   },
   "Q36": {
    "ca-ES": "Polònia",
@@ -4568,9 +5197,11 @@
    "fr-FR": "Pologne",
    "gl-ES": "Polonia",
    "it-IT": "Polonia",
+   "nb-NO": "Polen",
    "nl-NL": "Polen",
    "pt-BR": "Polônia",
-   "pt-PT": "Polónia"
+   "pt-PT": "Polónia",
+   "sv-SE": "Polen"
   },
   "Q1899": {
    "ca-ES": "Kíiv",
@@ -4582,9 +5213,11 @@
    "fr-FR": "Kiev",
    "gl-ES": "Kíiv",
    "it-IT": "Kiev",
+   "nb-NO": "Kyiv",
    "nl-NL": "Kiev",
    "pt-BR": "Kiev",
-   "pt-PT": "Kiev"
+   "pt-PT": "Kiev",
+   "sv-SE": "Kiev"
   },
   "Q212": {
    "ca-ES": "Ucraïna",
@@ -4596,9 +5229,11 @@
    "fr-FR": "Ukraine",
    "gl-ES": "Ucraína",
    "it-IT": "Ucraina",
+   "nb-NO": "Ukraina",
    "nl-NL": "Oekraïne",
    "pt-BR": "Ucrânia",
-   "pt-PT": "Ucrânia"
+   "pt-PT": "Ucrânia",
+   "sv-SE": "Ukraina"
   },
   "Q70": {
    "ca-ES": "Berna",
@@ -4610,9 +5245,11 @@
    "fr-FR": "Berne",
    "gl-ES": "Berna",
    "it-IT": "Berna",
+   "nb-NO": "Bern",
    "nl-NL": "Bern",
    "pt-BR": "Berna",
-   "pt-PT": "Berna"
+   "pt-PT": "Berna",
+   "sv-SE": "Bern"
   },
   "Q39": {
    "ca-ES": "Suïssa",
@@ -4624,9 +5261,11 @@
    "fr-FR": "Suisse",
    "gl-ES": "Suíza",
    "it-IT": "Svizzera",
+   "nb-NO": "Sveits",
    "nl-NL": "Zwitserland",
    "pt-BR": "Suíça",
-   "pt-PT": "Suíça"
+   "pt-PT": "Suíça",
+   "sv-SE": "Schweiz"
   },
   "Q2844": {
    "ca-ES": "Brasília",
@@ -4638,9 +5277,11 @@
    "fr-FR": "Brasilia",
    "gl-ES": "Brasilia",
    "it-IT": "Brasilia",
+   "nb-NO": "Brasília",
    "nl-NL": "Brasilia",
    "pt-BR": "Brasília",
-   "pt-PT": "Brasília"
+   "pt-PT": "Brasília",
+   "sv-SE": "Brasília"
   },
   "Q19689": {
    "ca-ES": "Tirana",
@@ -4652,9 +5293,11 @@
    "fr-FR": "Tirana",
    "gl-ES": "Tirana",
    "it-IT": "Tirana",
+   "nb-NO": "Tirana",
    "nl-NL": "Tirana",
    "pt-BR": "Tirana",
-   "pt-PT": "Tirana"
+   "pt-PT": "Tirana",
+   "sv-SE": "Tirana"
   },
   "Q222": {
    "ca-ES": "Albània",
@@ -4666,9 +5309,11 @@
    "fr-FR": "Albanie",
    "gl-ES": "Albania",
    "it-IT": "Albania",
+   "nb-NO": "Albania",
    "nl-NL": "Albanië",
    "pt-BR": "Albânia",
-   "pt-PT": "Albânia"
+   "pt-PT": "Albânia",
+   "sv-SE": "Albanien"
   },
   "Q239": {
    "ca-ES": "Brussel·les",
@@ -4680,9 +5325,11 @@
    "fr-FR": "Bruxelles",
    "gl-ES": "Bruxelas",
    "it-IT": "Bruxelles",
+   "nb-NO": "Brussel",
    "nl-NL": "Brussel",
    "pt-BR": "Cidade de Bruxelas",
-   "pt-PT": "Bruxelas"
+   "pt-PT": "Bruxelas",
+   "sv-SE": "Bryssel"
   },
   "Q31": {
    "ca-ES": "Bèlgica",
@@ -4694,9 +5341,11 @@
    "fr-FR": "Belgique",
    "gl-ES": "Bélxica",
    "it-IT": "Belgio",
+   "nb-NO": "Belgia",
    "nl-NL": "België",
    "pt-BR": "Bélgica",
-   "pt-PT": "Bélgica"
+   "pt-PT": "Bélgica",
+   "sv-SE": "Belgien"
   },
   "Q2887": {
    "ca-ES": "Santiago de Xile",
@@ -4708,9 +5357,11 @@
    "fr-FR": "Santiago",
    "gl-ES": "Santiago de Chile",
    "it-IT": "Santiago del Cile",
+   "nb-NO": "Santiago de Chile",
    "nl-NL": "Santiago",
    "pt-BR": "Santiago",
-   "pt-PT": "Santiago"
+   "pt-PT": "Santiago",
+   "sv-SE": "Santiago de Chile"
   },
   "Q3616": {
    "ca-ES": "Teheran",
@@ -4722,9 +5373,11 @@
    "fr-FR": "Téhéran",
    "gl-ES": "Teherán",
    "it-IT": "Teheran",
+   "nb-NO": "Teheran",
    "nl-NL": "Teheran",
    "pt-BR": "Teerã",
-   "pt-PT": "Teerão"
+   "pt-PT": "Teerão",
+   "sv-SE": "Teheran"
   },
   "Q1524": {
    "ca-ES": "Atenes",
@@ -4736,9 +5389,11 @@
    "fr-FR": "Athènes",
    "gl-ES": "Atenas",
    "it-IT": "Atene",
+   "nb-NO": "Athen",
    "nl-NL": "Athene",
    "pt-BR": "Atenas",
-   "pt-PT": "Atenas"
+   "pt-PT": "Atenas",
+   "sv-SE": "Aten"
   },
   "Q41": {
    "ca-ES": "Grècia",
@@ -4750,9 +5405,11 @@
    "fr-FR": "Grèce",
    "gl-ES": "Grecia",
    "it-IT": "Grecia",
+   "nb-NO": "Hellas",
    "nl-NL": "Griekenland",
    "pt-BR": "Grécia",
-   "pt-PT": "Grécia"
+   "pt-PT": "Grécia",
+   "sv-SE": "Grekland"
   },
   "Q3561": {
    "ca-ES": "Alger",
@@ -4764,9 +5421,11 @@
    "fr-FR": "Alger",
    "gl-ES": "Alxer",
    "it-IT": "Algeri",
+   "nb-NO": "Alger",
    "nl-NL": "Algiers",
    "pt-BR": "Argel",
-   "pt-PT": "Argel"
+   "pt-PT": "Argel",
+   "sv-SE": "Alger"
   },
   "Q262": {
    "ca-ES": "Algèria",
@@ -4778,9 +5437,11 @@
    "fr-FR": "Algérie",
    "gl-ES": "Alxeria",
    "it-IT": "Algeria",
+   "nb-NO": "Algerie",
    "nl-NL": "Algerije",
    "pt-BR": "Argélia",
-   "pt-PT": "Argélia"
+   "pt-PT": "Argélia",
+   "sv-SE": "Algeriet"
   },
   "Q597": {
    "ca-ES": "Lisboa",
@@ -4792,9 +5453,11 @@
    "fr-FR": "Lisbonne",
    "gl-ES": "Lisboa",
    "it-IT": "Lisbona",
+   "nb-NO": "Lisboa",
    "nl-NL": "Lissabon",
    "pt-BR": "Lisboa",
-   "pt-PT": "Lisboa"
+   "pt-PT": "Lisboa",
+   "sv-SE": "Lissabon"
   },
   "Q45": {
    "ca-ES": "Portugal",
@@ -4806,9 +5469,11 @@
    "fr-FR": "Portugal",
    "gl-ES": "Portugal",
    "it-IT": "Portogallo",
+   "nb-NO": "Portugal",
    "nl-NL": "Portugal",
    "pt-BR": "Portugal",
-   "pt-PT": "Portugal"
+   "pt-PT": "Portugal",
+   "sv-SE": "Portugal"
   },
   "Q1741": {
    "ca-ES": "Viena",
@@ -4820,9 +5485,11 @@
    "fr-FR": "Vienne",
    "gl-ES": "Viena",
    "it-IT": "Vienna",
+   "nb-NO": "Wien",
    "nl-NL": "Wenen",
    "pt-BR": "Viena",
-   "pt-PT": "Viena"
+   "pt-PT": "Viena",
+   "sv-SE": "Wien"
   },
   "Q40": {
    "ca-ES": "Àustria",
@@ -4834,9 +5501,11 @@
    "fr-FR": "Autriche",
    "gl-ES": "Austria",
    "it-IT": "Austria",
+   "nb-NO": "Østerrike",
    "nl-NL": "Oostenrijk",
    "pt-BR": "Áustria",
-   "pt-PT": "Áustria"
+   "pt-PT": "Áustria",
+   "sv-SE": "Österrike"
   },
   "Q1486": {
    "ca-ES": "Buenos Aires",
@@ -4848,9 +5517,11 @@
    "fr-FR": "Buenos Aires",
    "gl-ES": "Buenos Aires",
    "it-IT": "Buenos Aires",
+   "nb-NO": "Buenos Aires",
    "nl-NL": "Buenos Aires",
    "pt-BR": "Buenos Aires",
-   "pt-PT": "Buenos Aires"
+   "pt-PT": "Buenos Aires",
+   "sv-SE": "Buenos Aires"
   },
   "Q414": {
    "ca-ES": "Argentina",
@@ -4862,9 +5533,11 @@
    "fr-FR": "Argentine",
    "gl-ES": "Arxentina",
    "it-IT": "Argentina",
+   "nb-NO": "Argentina",
    "nl-NL": "Argentinië",
    "pt-BR": "Argentina",
-   "pt-PT": "Argentina"
+   "pt-PT": "Argentina",
+   "sv-SE": "Argentina"
   },
   "Q1858": {
    "ca-ES": "Hanoi",
@@ -4876,9 +5549,11 @@
    "fr-FR": "Hanoï",
    "gl-ES": "Hanoi",
    "it-IT": "Hanoi",
+   "nb-NO": "Hanoi",
    "nl-NL": "Hanoi",
    "pt-BR": "Hanói",
-   "pt-PT": "Hanói"
+   "pt-PT": "Hanói",
+   "sv-SE": "Hanoi"
   },
   "Q881": {
    "ca-ES": "Vietnam",
@@ -4890,9 +5565,11 @@
    "fr-FR": "Vietnam",
    "gl-ES": "Vietnam",
    "it-IT": "Vietnam",
+   "nb-NO": "Vietnam",
    "nl-NL": "Vietnam",
    "pt-BR": "Vietnã",
-   "pt-PT": "Vietname"
+   "pt-PT": "Vietname",
+   "sv-SE": "Vietnam"
   },
   "Q1754": {
    "ca-ES": "Estocolm",
@@ -4904,9 +5581,11 @@
    "fr-FR": "Stockholm",
    "gl-ES": "Estocolmo",
    "it-IT": "Stoccolma",
+   "nb-NO": "Stockholm",
    "nl-NL": "Stockholm",
    "pt-BR": "Estocolmo",
-   "pt-PT": "Estocolmo"
+   "pt-PT": "Estocolmo",
+   "sv-SE": "Stockholm"
   },
   "Q34": {
    "ca-ES": "Suècia",
@@ -4918,9 +5597,11 @@
    "fr-FR": "Suède",
    "gl-ES": "Suecia",
    "it-IT": "Svezia",
+   "nb-NO": "Sverige",
    "nl-NL": "Zweden",
    "pt-BR": "Suécia",
-   "pt-PT": "Suécia"
+   "pt-PT": "Suécia",
+   "sv-SE": "Sverige"
   },
   "Q3926": {
    "ca-ES": "Pretòria",
@@ -4932,9 +5613,11 @@
    "fr-FR": "Pretoria",
    "gl-ES": "Pretoria",
    "it-IT": "Pretoria",
+   "nb-NO": "Pretoria",
    "nl-NL": "Pretoria",
    "pt-BR": "Pretória",
-   "pt-PT": "Pretória"
+   "pt-PT": "Pretória",
+   "sv-SE": "Pretoria"
   },
   "Q258": {
    "ca-ES": "Sud-àfrica",
@@ -4946,9 +5629,11 @@
    "fr-FR": "Afrique du Sud",
    "gl-ES": "Suráfrica",
    "it-IT": "Sudafrica",
+   "nb-NO": "Sør-Afrika",
    "nl-NL": "Zuid-Afrika",
    "pt-BR": "África do Sul",
-   "pt-PT": "África do Sul"
+   "pt-PT": "África do Sul",
+   "sv-SE": "Sydafrika"
   },
   "Q2841": {
    "ca-ES": "Bogotà",
@@ -4960,9 +5645,11 @@
    "fr-FR": "Bogota",
    "gl-ES": "Bogotá",
    "it-IT": "Bogotà",
+   "nb-NO": "Bogotá",
    "nl-NL": "Bogota",
    "pt-BR": "Bogotá",
-   "pt-PT": "Bogotá"
+   "pt-PT": "Bogotá",
+   "sv-SE": "Bogotá"
   },
   "Q739": {
    "ca-ES": "Colòmbia",
@@ -4974,9 +5661,11 @@
    "fr-FR": "Colombie",
    "gl-ES": "Colombia",
    "it-IT": "Colombia",
+   "nb-NO": "Colombia",
    "nl-NL": "Colombia",
    "pt-BR": "Colômbia",
-   "pt-PT": "Colômbia"
+   "pt-PT": "Colômbia",
+   "sv-SE": "Colombia"
   },
   "Q3630": {
    "ca-ES": "Jakarta",
@@ -4988,9 +5677,11 @@
    "fr-FR": "Jakarta",
    "gl-ES": "Iacarta",
    "it-IT": "Giacarta",
+   "nb-NO": "Jakarta",
    "nl-NL": "Jakarta",
    "pt-BR": "Jacarta",
-   "pt-PT": "Jacarta"
+   "pt-PT": "Jacarta",
+   "sv-SE": "Jakarta"
   },
   "Q5838": {
    "ca-ES": "Kabul",
@@ -5002,9 +5693,11 @@
    "fr-FR": "Kaboul",
    "gl-ES": "Cabul",
    "it-IT": "Kabul",
+   "nb-NO": "Kabul",
    "nl-NL": "Kaboel",
    "pt-BR": "Cabul",
-   "pt-PT": "Cabul"
+   "pt-PT": "Cabul",
+   "sv-SE": "Kabul"
   },
   "Q889": {
    "ca-ES": "Afganistan",
@@ -5016,9 +5709,11 @@
    "fr-FR": "Afghanistan",
    "gl-ES": "Afganistán",
    "it-IT": "Afghanistan",
+   "nb-NO": "Afghanistan",
    "nl-NL": "Afghanistan",
    "pt-BR": "Afeganistão",
-   "pt-PT": "Afeganistão"
+   "pt-PT": "Afeganistão",
+   "sv-SE": "Afghanistan"
   },
   "Q9248": {
    "ca-ES": "Bakú",
@@ -5030,9 +5725,11 @@
    "fr-FR": "Bakou",
    "gl-ES": "Bakú",
    "it-IT": "Baku",
+   "nb-NO": "Baku",
    "nl-NL": "Bakoe",
    "pt-BR": "Baku",
-   "pt-PT": "Baku"
+   "pt-PT": "Baku",
+   "sv-SE": "Baku"
   },
   "Q227": {
    "ca-ES": "Azerbaidjan",
@@ -5044,9 +5741,11 @@
    "fr-FR": "Azerbaïdjan",
    "gl-ES": "Azerbaidján",
    "it-IT": "Azerbaigian",
+   "nb-NO": "Aserbajdsjan",
    "nl-NL": "Azerbeidzjan",
    "pt-BR": "Azerbaijão",
-   "pt-PT": "Azerbaijão"
+   "pt-PT": "Azerbaijão",
+   "sv-SE": "Azerbajdzjan"
   },
   "Q472": {
    "ca-ES": "Sofia",
@@ -5058,9 +5757,11 @@
    "fr-FR": "Sofia",
    "gl-ES": "Sofía",
    "it-IT": "Sofia",
+   "nb-NO": "Sofia",
    "nl-NL": "Sofia",
    "pt-BR": "Sófia",
-   "pt-PT": "Sófia"
+   "pt-PT": "Sófia",
+   "sv-SE": "Sofia"
   },
   "Q219": {
    "ca-ES": "Bulgària",
@@ -5072,9 +5773,11 @@
    "fr-FR": "Bulgarie",
    "gl-ES": "Bulgaria",
    "it-IT": "Bulgaria",
+   "nb-NO": "Bulgaria",
    "nl-NL": "Bulgarije",
    "pt-BR": "Bulgária",
-   "pt-PT": "Bulgária"
+   "pt-PT": "Bulgária",
+   "sv-SE": "Bulgarien"
   },
   "Q2280": {
    "ca-ES": "Minsk",
@@ -5086,9 +5789,11 @@
    "fr-FR": "Minsk",
    "gl-ES": "Minsk",
    "it-IT": "Minsk",
+   "nb-NO": "Minsk",
    "nl-NL": "Minsk",
    "pt-BR": "Minsk",
-   "pt-PT": "Minsk"
+   "pt-PT": "Minsk",
+   "sv-SE": "Minsk"
   },
   "Q184": {
    "ca-ES": "Belarús",
@@ -5100,9 +5805,11 @@
    "fr-FR": "Biélorussie",
    "gl-ES": "Belarús",
    "it-IT": "Bielorussia",
+   "nb-NO": "Belarus",
    "nl-NL": "Wit-Rusland",
    "pt-BR": "Belarus",
-   "pt-PT": "Bielorrússia"
+   "pt-PT": "Bielorrússia",
+   "sv-SE": "Belarus"
   },
   "Q1781": {
    "ca-ES": "Budapest",
@@ -5114,9 +5821,11 @@
    "fr-FR": "Budapest",
    "gl-ES": "Budapest",
    "it-IT": "Budapest",
+   "nb-NO": "Budapest",
    "nl-NL": "Boedapest",
    "pt-BR": "Budapeste",
-   "pt-PT": "Budapeste"
+   "pt-PT": "Budapeste",
+   "sv-SE": "Budapest"
   },
   "Q28": {
    "ca-ES": "Hongria",
@@ -5128,9 +5837,11 @@
    "fr-FR": "Hongrie",
    "gl-ES": "Hungría",
    "it-IT": "Ungheria",
+   "nb-NO": "Ungarn",
    "nl-NL": "Hongarije",
    "pt-BR": "Hungria",
-   "pt-PT": "Hungria"
+   "pt-PT": "Hungria",
+   "sv-SE": "Ungern"
   },
   "Q1362": {
    "ca-ES": "Islamabad",
@@ -5142,9 +5853,11 @@
    "fr-FR": "Islamabad",
    "gl-ES": "Islamabad",
    "it-IT": "Islamabad",
+   "nb-NO": "Islamabad",
    "nl-NL": "Islamabad",
    "pt-BR": "Islamabad",
-   "pt-PT": "Islamabad"
+   "pt-PT": "Islamabad",
+   "sv-SE": "Islamabad"
   },
   "Q843": {
    "ca-ES": "Pakistan",
@@ -5156,9 +5869,11 @@
    "fr-FR": "Pakistan",
    "gl-ES": "Paquistán",
    "it-IT": "Pakistan",
+   "nb-NO": "Pakistan",
    "nl-NL": "Pakistan",
    "pt-BR": "Paquistão",
-   "pt-PT": "Paquistão"
+   "pt-PT": "Paquistão",
+   "sv-SE": "Pakistan"
   },
   "Q1435": {
    "ca-ES": "Zagreb",
@@ -5170,9 +5885,11 @@
    "fr-FR": "Zagreb",
    "gl-ES": "Zagreb",
    "it-IT": "Zagabria",
+   "nb-NO": "Zagreb",
    "nl-NL": "Zagreb",
    "pt-BR": "Zagreb",
-   "pt-PT": "Zagreb"
+   "pt-PT": "Zagreb",
+   "sv-SE": "Zagreb"
   },
   "Q224": {
    "ca-ES": "Croàcia",
@@ -5184,9 +5901,11 @@
    "fr-FR": "Croatie",
    "gl-ES": "Croacia",
    "it-IT": "Croazia",
+   "nb-NO": "Kroatia",
    "nl-NL": "Kroatië",
    "pt-BR": "Croácia",
-   "pt-PT": "Croácia"
+   "pt-PT": "Croácia",
+   "sv-SE": "Kroatien"
   },
   "Q1953": {
    "ca-ES": "Yerevan",
@@ -5198,9 +5917,11 @@
    "fr-FR": "Erevan",
    "gl-ES": "Iereván",
    "it-IT": "Erevan",
+   "nb-NO": "Jerevan",
    "nl-NL": "Jerevan",
    "pt-BR": "Erevan",
-   "pt-PT": "Erevã"
+   "pt-PT": "Erevã",
+   "sv-SE": "Jerevan"
   },
   "Q399": {
    "ca-ES": "Armènia",
@@ -5212,9 +5933,11 @@
    "fr-FR": "Arménie",
    "gl-ES": "Armenia",
    "it-IT": "Armenia",
+   "nb-NO": "Armenia",
    "nl-NL": "Armenië",
    "pt-BR": "Armênia",
-   "pt-PT": "Arménia"
+   "pt-PT": "Arménia",
+   "sv-SE": "Armenien"
   },
   "Q1861": {
    "ca-ES": "Bangkok",
@@ -5226,9 +5949,11 @@
    "fr-FR": "Bangkok",
    "gl-ES": "Bangkok",
    "it-IT": "Bangkok",
+   "nb-NO": "Bangkok",
    "nl-NL": "Bangkok",
    "pt-BR": "Bancoque",
-   "pt-PT": "Banguecoque"
+   "pt-PT": "Banguecoque",
+   "sv-SE": "Bangkok"
   },
   "Q869": {
    "ca-ES": "Tailàndia",
@@ -5240,9 +5965,11 @@
    "fr-FR": "Thaïlande",
    "gl-ES": "Tailandia",
    "it-IT": "Tailandia",
+   "nb-NO": "Thailand",
    "nl-NL": "Thailand",
    "pt-BR": "Tailândia",
-   "pt-PT": "Tailândia"
+   "pt-PT": "Tailândia",
+   "sv-SE": "Thailand"
   },
   "Q8684": {
    "ca-ES": "Seül",
@@ -5254,9 +5981,11 @@
    "fr-FR": "Séoul",
    "gl-ES": "Seúl",
    "it-IT": "Seul",
+   "nb-NO": "Seoul",
    "nl-NL": "Seoel",
    "pt-BR": "Seul",
-   "pt-PT": "Seul"
+   "pt-PT": "Seul",
+   "sv-SE": "Seoul"
   },
   "Q884": {
    "ca-ES": "Corea del Sud",
@@ -5268,9 +5997,11 @@
    "fr-FR": "Corée du Sud",
    "gl-ES": "Corea do Sur",
    "it-IT": "Corea del Sud",
+   "nb-NO": "Sør-Korea",
    "nl-NL": "Zuid-Korea",
    "pt-BR": "Coreia do Sul",
-   "pt-PT": "Coreia do Sul"
+   "pt-PT": "Coreia do Sul",
+   "sv-SE": "Sydkorea"
   },
   "Q1764": {
    "ca-ES": "Reykjavík",
@@ -5282,9 +6013,11 @@
    "fr-FR": "Reykjavik",
    "gl-ES": "Reiquiavik",
    "it-IT": "Reykjavík",
+   "nb-NO": "Reykjavík",
    "nl-NL": "Reykjavik",
    "pt-BR": "Reykjavík",
-   "pt-PT": "Reykjavík"
+   "pt-PT": "Reykjavík",
+   "sv-SE": "Reykjavík"
   },
   "Q189": {
    "ca-ES": "Islàndia",
@@ -5296,9 +6029,11 @@
    "fr-FR": "Islande",
    "gl-ES": "Islandia",
    "it-IT": "Islanda",
+   "nb-NO": "Island",
    "nl-NL": "IJsland",
    "pt-BR": "Islândia",
-   "pt-PT": "Islândia"
+   "pt-PT": "Islândia",
+   "sv-SE": "Island"
   },
   "Q1085": {
    "ca-ES": "Praga",
@@ -5310,9 +6045,11 @@
    "fr-FR": "Prague",
    "gl-ES": "Praga",
    "it-IT": "Praga",
+   "nb-NO": "Praha",
    "nl-NL": "Praag",
    "pt-BR": "Praga",
-   "pt-PT": "Praga"
+   "pt-PT": "Praga",
+   "sv-SE": "Prag"
   },
   "Q213": {
    "ca-ES": "Txèquia",
@@ -5324,9 +6061,11 @@
    "fr-FR": "Tchéquie",
    "gl-ES": "República Checa",
    "it-IT": "Repubblica Ceca",
+   "nb-NO": "Tsjekkia",
    "nl-NL": "Tsjechië",
    "pt-BR": "Tchéquia",
-   "pt-PT": "Chéquia"
+   "pt-PT": "Chéquia",
+   "sv-SE": "Tjeckien"
   },
   "Q1770": {
    "ca-ES": "Tallinn",
@@ -5338,9 +6077,11 @@
    "fr-FR": "Tallinn",
    "gl-ES": "Talín",
    "it-IT": "Tallinn",
+   "nb-NO": "Tallinn",
    "nl-NL": "Tallinn",
    "pt-BR": "Tallinn",
-   "pt-PT": "Tallinn"
+   "pt-PT": "Tallinn",
+   "sv-SE": "Tallinn"
   },
   "Q191": {
    "ca-ES": "Estònia",
@@ -5352,9 +6093,11 @@
    "fr-FR": "Estonie",
    "gl-ES": "Estonia",
    "it-IT": "Estonia",
+   "nb-NO": "Estland",
    "nl-NL": "Estland",
    "pt-BR": "Estônia",
-   "pt-PT": "Estónia"
+   "pt-PT": "Estónia",
+   "sv-SE": "Estland"
   },
   "Q23661": {
    "ca-ES": "Wellington",
@@ -5366,9 +6109,11 @@
    "fr-FR": "Wellington",
    "gl-ES": "Wellington",
    "it-IT": "Wellington",
+   "nb-NO": "Wellington",
    "nl-NL": "Wellington",
    "pt-BR": "Wellington",
-   "pt-PT": "Wellington"
+   "pt-PT": "Wellington",
+   "sv-SE": "Wellington"
   },
   "Q664": {
    "ca-ES": "Nova Zelanda",
@@ -5380,9 +6125,11 @@
    "fr-FR": "Nouvelle-Zélande",
    "gl-ES": "Nova Zelandia",
    "it-IT": "Nuova Zelanda",
+   "nb-NO": "New Zealand",
    "nl-NL": "Nieuw-Zeeland",
    "pt-BR": "Nova Zelândia",
-   "pt-PT": "Nova Zelândia"
+   "pt-PT": "Nova Zelândia",
+   "sv-SE": "Nya Zeeland"
   },
   "Q216": {
    "ca-ES": "Vílnius",
@@ -5394,9 +6141,11 @@
    "fr-FR": "Vilnius",
    "gl-ES": "Vilnius",
    "it-IT": "Vilnius",
+   "nb-NO": "Vilnius",
    "nl-NL": "Vilnius",
    "pt-BR": "Vilnius",
-   "pt-PT": "Vilnius"
+   "pt-PT": "Vilnius",
+   "sv-SE": "Vilnius"
   },
   "Q37": {
    "ca-ES": "Lituània",
@@ -5408,9 +6157,11 @@
    "fr-FR": "Lituanie",
    "gl-ES": "Lituania",
    "it-IT": "Lituania",
+   "nb-NO": "Litauen",
    "nl-NL": "Litouwen",
    "pt-BR": "Lituânia",
-   "pt-PT": "Lituânia"
+   "pt-PT": "Lituânia",
+   "sv-SE": "Litauen"
   },
   "Q3711": {
    "ca-ES": "Belgrad",
@@ -5422,9 +6173,11 @@
    "fr-FR": "Belgrade",
    "gl-ES": "Belgrado",
    "it-IT": "Belgrado",
+   "nb-NO": "Beograd",
    "nl-NL": "Belgrado",
    "pt-BR": "Belgrado",
-   "pt-PT": "Belgrado"
+   "pt-PT": "Belgrado",
+   "sv-SE": "Belgrad"
   },
   "Q403": {
    "ca-ES": "Sèrbia",
@@ -5436,9 +6189,11 @@
    "fr-FR": "Serbie",
    "gl-ES": "Serbia",
    "it-IT": "Serbia",
+   "nb-NO": "Serbia",
    "nl-NL": "Servië",
    "pt-BR": "Sérvia",
-   "pt-PT": "Sérvia"
+   "pt-PT": "Sérvia",
+   "sv-SE": "Serbien"
   },
   "Q3692": {
    "ca-ES": "Riad",
@@ -5450,9 +6205,11 @@
    "fr-FR": "Riyad",
    "gl-ES": "Riad",
    "it-IT": "Riad",
+   "nb-NO": "Riyadh",
    "nl-NL": "Riyad",
    "pt-BR": "Riade",
-   "pt-PT": "Riade"
+   "pt-PT": "Riade",
+   "sv-SE": "Riyadh"
   },
   "Q994": {
    "ca-ES": "Tbilisi",
@@ -5464,9 +6221,11 @@
    "fr-FR": "Tbilissi",
    "gl-ES": "Tbilisi",
    "it-IT": "Tbilisi",
+   "nb-NO": "Tbilisi",
    "nl-NL": "Tbilisi",
    "pt-BR": "Tiblíssi",
-   "pt-PT": "Tiblíssi"
+   "pt-PT": "Tiblíssi",
+   "sv-SE": "Tbilisi"
   },
   "Q230": {
    "ca-ES": "Geòrgia",
@@ -5478,9 +6237,11 @@
    "fr-FR": "Géorgie",
    "gl-ES": "Xeorxia",
    "it-IT": "Georgia",
+   "nb-NO": "Georgia",
    "nl-NL": "Georgië",
    "pt-BR": "Geórgia",
-   "pt-PT": "Geórgia"
+   "pt-PT": "Geórgia",
+   "sv-SE": "Georgien"
   },
   "Q1530": {
    "ca-ES": "Bagdad",
@@ -5492,9 +6253,11 @@
    "fr-FR": "Bagdad",
    "gl-ES": "Bagdad",
    "it-IT": "Baghdad",
+   "nb-NO": "Bagdad",
    "nl-NL": "Bagdad",
    "pt-BR": "Bagdá",
-   "pt-PT": "Bagdá"
+   "pt-PT": "Bagdá",
+   "sv-SE": "Bagdad"
   },
   "Q796": {
    "ca-ES": "Iraq",
@@ -5506,9 +6269,11 @@
    "fr-FR": "Irak",
    "gl-ES": "Iraq",
    "it-IT": "Iraq",
+   "nb-NO": "Irak",
    "nl-NL": "Irak",
    "pt-BR": "Iraque",
-   "pt-PT": "Iraque"
+   "pt-PT": "Iraque",
+   "sv-SE": "Irak"
   },
   "Q3787": {
    "en-US": "Abuja",
@@ -5525,9 +6290,11 @@
    "fr-FR": "Nigeria",
    "gl-ES": "Nixeria",
    "it-IT": "Nigeria",
+   "nb-NO": "Nigeria",
    "nl-NL": "Nigeria",
    "pt-BR": "Nigéria",
-   "pt-PT": "Nigéria"
+   "pt-PT": "Nigéria",
+   "sv-SE": "Nigeria"
   },
   "Q1520": {
    "ca-ES": "Astana",
@@ -5539,9 +6306,11 @@
    "fr-FR": "Astana",
    "gl-ES": "Astana",
    "it-IT": "Astana",
+   "nb-NO": "Astana",
    "nl-NL": "Astana",
    "pt-BR": "Astana",
-   "pt-PT": "Astana"
+   "pt-PT": "Astana",
+   "sv-SE": "Astana"
   },
   "Q232": {
    "ca-ES": "Kazakhstan",
@@ -5553,9 +6322,11 @@
    "fr-FR": "Kazakhstan",
    "gl-ES": "Kazakhstán",
    "it-IT": "Kazakistan",
+   "nb-NO": "Kasakhstan",
    "nl-NL": "Kazachstan",
    "pt-BR": "Cazaquistão",
-   "pt-PT": "Cazaquistão"
+   "pt-PT": "Cazaquistão",
+   "sv-SE": "Kazakstan"
   },
   "Q1354": {
    "ca-ES": "Dacca",
@@ -5567,9 +6338,11 @@
    "fr-FR": "Dacca",
    "gl-ES": "Dacca",
    "it-IT": "Dacca",
+   "nb-NO": "Dhaka",
    "nl-NL": "Dhaka",
    "pt-BR": "Daca",
-   "pt-PT": "Daca"
+   "pt-PT": "Daca",
+   "sv-SE": "Dhaka"
   },
   "Q902": {
    "ca-ES": "Bangladesh",
@@ -5581,9 +6354,11 @@
    "fr-FR": "Bangladesh",
    "gl-ES": "Bangladesh",
    "it-IT": "Bangladesh",
+   "nb-NO": "Bangladesh",
    "nl-NL": "Bangladesh",
    "pt-BR": "Bangladesh",
-   "pt-PT": "Bangladesh"
+   "pt-PT": "Bangladesh",
+   "sv-SE": "Bangladesh"
   },
   "Q19660": {
    "ca-ES": "Bucarest",
@@ -5595,9 +6370,11 @@
    "fr-FR": "Bucarest",
    "gl-ES": "Bucarest",
    "it-IT": "Bucarest",
+   "nb-NO": "București",
    "nl-NL": "Boekarest",
    "pt-BR": "Bucareste",
-   "pt-PT": "Bucareste"
+   "pt-PT": "Bucareste",
+   "sv-SE": "Bukarest"
   },
   "Q218": {
    "ca-ES": "Romania",
@@ -5609,9 +6386,11 @@
    "fr-FR": "Roumanie",
    "gl-ES": "Romanía",
    "it-IT": "Romania",
+   "nb-NO": "Romania",
    "nl-NL": "Roemenië",
    "pt-BR": "Romênia",
-   "pt-PT": "Roménia"
+   "pt-PT": "Roménia",
+   "sv-SE": "Rumänien"
   },
   "Q3624": {
    "ca-ES": "Addis Abeba",
@@ -5623,9 +6402,11 @@
    "fr-FR": "Addis-Abeba",
    "gl-ES": "Adís Abeba",
    "it-IT": "Addis Abeba",
+   "nb-NO": "Addis Abeba",
    "nl-NL": "Addis Abeba",
    "pt-BR": "Adis Abeba",
-   "pt-PT": "Adis Abeba"
+   "pt-PT": "Adis Abeba",
+   "sv-SE": "Addis Abeba"
   },
   "Q115": {
    "ca-ES": "Etiòpia",
@@ -5637,9 +6418,11 @@
    "fr-FR": "Éthiopie",
    "gl-ES": "Etiopía",
    "it-IT": "Etiopia",
+   "nb-NO": "Etiopia",
    "nl-NL": "Ethiopië",
    "pt-BR": "Etiópia",
-   "pt-PT": "Etiópia"
+   "pt-PT": "Etiópia",
+   "sv-SE": "Etiopien"
   },
   "Q1533": {
    "ca-ES": "Caracas",
@@ -5651,9 +6434,11 @@
    "fr-FR": "Caracas",
    "gl-ES": "Caracas",
    "it-IT": "Caracas",
+   "nb-NO": "Caracas",
    "nl-NL": "Caracas",
    "pt-BR": "Caracas",
-   "pt-PT": "Caracas"
+   "pt-PT": "Caracas",
+   "sv-SE": "Caracas"
   },
   "Q717": {
    "ca-ES": "Veneçuela",
@@ -5665,9 +6450,11 @@
    "fr-FR": "Venezuela",
    "gl-ES": "Venezuela",
    "it-IT": "Venezuela",
+   "nb-NO": "Venezuela",
    "nl-NL": "Venezuela",
    "pt-BR": "Venezuela",
-   "pt-PT": "Venezuela"
+   "pt-PT": "Venezuela",
+   "sv-SE": "Venezuela"
   },
   "Q1761": {
    "ca-ES": "Dublín",
@@ -5679,9 +6466,11 @@
    "fr-FR": "Dublin",
    "gl-ES": "Dublín",
    "it-IT": "Dublino",
+   "nb-NO": "Dublin",
    "nl-NL": "Dublin",
    "pt-BR": "Dublin",
-   "pt-PT": "Dublin"
+   "pt-PT": "Dublin",
+   "sv-SE": "Dublin"
   },
   "Q27": {
    "ca-ES": "Irlanda",
@@ -5693,9 +6482,11 @@
    "fr-FR": "Irlande",
    "gl-ES": "Irlanda",
    "it-IT": "Irlanda",
+   "nb-NO": "Irland",
    "nl-NL": "Ierland",
    "pt-BR": "República da Irlanda",
-   "pt-PT": "Irlanda"
+   "pt-PT": "Irlanda",
+   "sv-SE": "Irland"
   },
   "Q1865": {
    "ca-ES": "Kuala Lumpur",
@@ -5707,9 +6498,11 @@
    "fr-FR": "Kuala Lumpur",
    "gl-ES": "Kuala Lumpur",
    "it-IT": "Kuala Lumpur",
+   "nb-NO": "Kuala Lumpur",
    "nl-NL": "Kuala Lumpur",
    "pt-BR": "Kuala Lumpur",
-   "pt-PT": "Kuala Lumpur"
+   "pt-PT": "Kuala Lumpur",
+   "sv-SE": "Kuala Lumpur"
   },
   "Q11194": {
    "ca-ES": "Sarajevo",
@@ -5721,9 +6514,11 @@
    "fr-FR": "Sarajevo",
    "gl-ES": "Saraxevo",
    "it-IT": "Sarajevo",
+   "nb-NO": "Sarajevo",
    "nl-NL": "Sarajevo",
    "pt-BR": "Sarajevo",
-   "pt-PT": "Sarajevo"
+   "pt-PT": "Sarajevo",
+   "sv-SE": "Sarajevo"
   },
   "Q225": {
    "ca-ES": "Bòsnia i Hercegovina",
@@ -5735,9 +6530,11 @@
    "fr-FR": "Bosnie-Herzégovine",
    "gl-ES": "Bosnia e Hercegovina",
    "it-IT": "Bosnia ed Erzegovina",
+   "nb-NO": "Bosnia-Hercegovina",
    "nl-NL": "Bosnië en Herzegovina",
    "pt-BR": "Bósnia e Herzegovina",
-   "pt-PT": "Bósnia e Herzegovina"
+   "pt-PT": "Bósnia e Herzegovina",
+   "sv-SE": "Bosnien och Hercegovina"
   },
   "Q1780": {
    "ca-ES": "Bratislava",
@@ -5749,9 +6546,11 @@
    "fr-FR": "Bratislava",
    "gl-ES": "Bratislava",
    "it-IT": "Bratislava",
+   "nb-NO": "Bratislava",
    "nl-NL": "Bratislava",
    "pt-BR": "Bratislava",
-   "pt-PT": "Bratislava"
+   "pt-PT": "Bratislava",
+   "sv-SE": "Bratislava"
   },
   "Q214": {
    "ca-ES": "Eslovàquia",
@@ -5763,9 +6562,11 @@
    "fr-FR": "Slovaquie",
    "gl-ES": "Eslovaquia",
    "it-IT": "Slovacchia",
+   "nb-NO": "Slovakia",
    "nl-NL": "Slowakije",
    "pt-BR": "Eslováquia",
-   "pt-PT": "Eslováquia"
+   "pt-PT": "Eslováquia",
+   "sv-SE": "Slovakien"
   },
   "Q3766": {
    "ca-ES": "Damasc",
@@ -5777,9 +6578,11 @@
    "fr-FR": "Damas",
    "gl-ES": "Damasco",
    "it-IT": "Damasco",
+   "nb-NO": "Damaskus",
    "nl-NL": "Damascus",
    "pt-BR": "Damasco",
-   "pt-PT": "Damasco"
+   "pt-PT": "Damasco",
+   "sv-SE": "Damaskus"
   },
   "Q3870": {
    "ca-ES": "Nairobi",
@@ -5791,9 +6594,11 @@
    "fr-FR": "Nairobi",
    "gl-ES": "Nairobi",
    "it-IT": "Nairobi",
+   "nb-NO": "Nairobi",
    "nl-NL": "Nairobi",
    "pt-BR": "Nairóbi",
-   "pt-PT": "Nairóbi"
+   "pt-PT": "Nairóbi",
+   "sv-SE": "Nairobi"
   },
   "Q114": {
    "ca-ES": "Kenya",
@@ -5805,9 +6610,11 @@
    "fr-FR": "Kenya",
    "gl-ES": "Kenya",
    "it-IT": "Kenya",
+   "nb-NO": "Kenya",
    "nl-NL": "Kenia",
    "pt-BR": "Quênia",
-   "pt-PT": "Quénia"
+   "pt-PT": "Quénia",
+   "sv-SE": "Kenya"
   },
   "Q1773": {
    "ca-ES": "Riga",
@@ -5819,9 +6626,11 @@
    "fr-FR": "Riga",
    "gl-ES": "Riga",
    "it-IT": "Riga",
+   "nb-NO": "Riga",
    "nl-NL": "Riga",
    "pt-BR": "Riga",
-   "pt-PT": "Riga"
+   "pt-PT": "Riga",
+   "sv-SE": "Riga"
   },
   "Q211": {
    "ca-ES": "Letònia",
@@ -5833,9 +6642,11 @@
    "fr-FR": "Lettonie",
    "gl-ES": "Letonia",
    "it-IT": "Lettonia",
+   "nb-NO": "Latvia",
    "nl-NL": "Letland",
    "pt-BR": "Letônia",
-   "pt-PT": "Letónia"
+   "pt-PT": "Letónia",
+   "sv-SE": "Lettland"
   },
   "Q1461": {
    "ca-ES": "Manila",
@@ -5847,9 +6658,11 @@
    "fr-FR": "Manille",
    "gl-ES": "Manila",
    "it-IT": "Manila",
+   "nb-NO": "Manila",
    "nl-NL": "Manilla",
    "pt-BR": "Manila",
-   "pt-PT": "Manila"
+   "pt-PT": "Manila",
+   "sv-SE": "Manila"
   },
   "Q928": {
    "ca-ES": "Filipines",
@@ -5861,9 +6674,11 @@
    "fr-FR": "Philippines",
    "gl-ES": "Filipinas",
    "it-IT": "Filippine",
+   "nb-NO": "Filippinene",
    "nl-NL": "Filipijnen",
    "pt-BR": "Filipinas",
-   "pt-PT": "Filipinas"
+   "pt-PT": "Filipinas",
+   "sv-SE": "Filippinerna"
   },
   "Q3838": {
    "ca-ES": "Kinshasa",
@@ -5875,9 +6690,11 @@
    "fr-FR": "Kinshasa",
    "gl-ES": "Kinshasa",
    "it-IT": "Kinshasa",
+   "nb-NO": "Kinshasa",
    "nl-NL": "Kinshasa",
    "pt-BR": "Quinxassa",
-   "pt-PT": "Quinxassa"
+   "pt-PT": "Quinxassa",
+   "sv-SE": "Kinshasa"
   },
   "Q974": {
    "ca-ES": "República Democràtica del Congo",
@@ -5889,9 +6706,11 @@
    "fr-FR": "République démocratique du Congo",
    "gl-ES": "República Democrática do Congo",
    "it-IT": "Repubblica Democratica del Congo",
+   "nb-NO": "Kongo",
    "nl-NL": "Congo-Kinshasa",
    "pt-BR": "República Democrática do Congo",
-   "pt-PT": "República Democrática do Congo"
+   "pt-PT": "República Democrática do Congo",
+   "sv-SE": "Kongo-Kinshasa"
   },
   "Q3551": {
    "ca-ES": "Rabat",
@@ -5903,9 +6722,11 @@
    "fr-FR": "Rabat",
    "gl-ES": "Rabat",
    "it-IT": "Rabat",
+   "nb-NO": "Rabat",
    "nl-NL": "Rabat",
    "pt-BR": "Rabat",
-   "pt-PT": "Rabat"
+   "pt-PT": "Rabat",
+   "sv-SE": "Rabat"
   },
   "Q1028": {
    "ca-ES": "Marroc",
@@ -5917,9 +6738,11 @@
    "fr-FR": "Maroc",
    "gl-ES": "Marrocos",
    "it-IT": "Marocco",
+   "nb-NO": "Marokko",
    "nl-NL": "Marokko",
    "pt-BR": "Marrocos",
-   "pt-PT": "Marrocos"
+   "pt-PT": "Marrocos",
+   "sv-SE": "Marocko"
   },
   "Q1963": {
    "ca-ES": "Khartum",
@@ -5931,9 +6754,11 @@
    "fr-FR": "Khartoum",
    "gl-ES": "Khartún",
    "it-IT": "Khartum",
+   "nb-NO": "Khartoum",
    "nl-NL": "Khartoem",
    "pt-BR": "Cartum",
-   "pt-PT": "Cartum"
+   "pt-PT": "Cartum",
+   "sv-SE": "Khartoum"
   },
   "Q1049": {
    "ca-ES": "Sudan",
@@ -5945,9 +6770,11 @@
    "fr-FR": "Soudan",
    "gl-ES": "Sudán",
    "it-IT": "Sudan",
+   "nb-NO": "Sudan",
    "nl-NL": "Soedan",
    "pt-BR": "Sudão",
-   "pt-PT": "Sudão"
+   "pt-PT": "Sudão",
+   "sv-SE": "Sudan"
   },
   "Q3579": {
    "ca-ES": "Trípoli",
@@ -5959,9 +6786,11 @@
    "fr-FR": "Tripoli",
    "gl-ES": "Trípoli",
    "it-IT": "Tripoli",
+   "nb-NO": "Tripoli",
    "nl-NL": "Tripoli",
    "pt-BR": "Trípoli",
-   "pt-PT": "Trípoli"
+   "pt-PT": "Trípoli",
+   "sv-SE": "Tripoli"
   },
   "Q1016": {
    "ca-ES": "Líbia",
@@ -5973,9 +6802,11 @@
    "fr-FR": "Libye",
    "gl-ES": "Libia",
    "it-IT": "Libia",
+   "nb-NO": "Libya",
    "nl-NL": "Libië",
    "pt-BR": "Líbia",
-   "pt-PT": "Líbia"
+   "pt-PT": "Líbia",
+   "sv-SE": "Libyen"
   },
   "Q1863": {
    "ca-ES": "Andorra la Vella",
@@ -5987,9 +6818,11 @@
    "fr-FR": "Andorre-la-Vieille",
    "gl-ES": "Andorra la Vella",
    "it-IT": "Andorra la Vella",
+   "nb-NO": "Andorra la Vella",
    "nl-NL": "Andorra la Vella",
    "pt-BR": "Andorra-a-Velha",
-   "pt-PT": "Andorra-a-Velha"
+   "pt-PT": "Andorra-a-Velha",
+   "sv-SE": "Andorra la Vella"
   },
   "Q228": {
    "ca-ES": "Andorra",
@@ -6001,9 +6834,11 @@
    "fr-FR": "Andorre",
    "gl-ES": "Andorra",
    "it-IT": "Andorra",
+   "nb-NO": "Andorra",
    "nl-NL": "Andorra",
    "pt-BR": "Andorra",
-   "pt-PT": "Andorra"
+   "pt-PT": "Andorra",
+   "sv-SE": "Andorra"
   },
   "Q2868": {
    "ca-ES": "Lima",
@@ -6015,9 +6850,11 @@
    "fr-FR": "Lima",
    "gl-ES": "Lima",
    "it-IT": "Lima",
+   "nb-NO": "Lima",
    "nl-NL": "Lima",
    "pt-BR": "Lima",
-   "pt-PT": "Lima"
+   "pt-PT": "Lima",
+   "sv-SE": "Lima"
   },
   "Q1850": {
    "ca-ES": "Phnom Penh",
@@ -6029,9 +6866,11 @@
    "fr-FR": "Phnom Penh",
    "gl-ES": "Phnom Penh",
    "it-IT": "Phnom Penh",
+   "nb-NO": "Phnom Penh",
    "nl-NL": "Phnom-Penh",
    "pt-BR": "Phnom Penh",
-   "pt-PT": "Phnom Penh"
+   "pt-PT": "Phnom Penh",
+   "sv-SE": "Phnom Penh"
   },
   "Q437": {
    "ca-ES": "Ljubljana",
@@ -6043,9 +6882,11 @@
    "fr-FR": "Ljubljana",
    "gl-ES": "Liubliana",
    "it-IT": "Lubiana",
+   "nb-NO": "Ljubljana",
    "nl-NL": "Ljubljana",
    "pt-BR": "Liubliana",
-   "pt-PT": "Liubliana"
+   "pt-PT": "Liubliana",
+   "sv-SE": "Ljubljana"
   },
   "Q215": {
    "ca-ES": "Eslovènia",
@@ -6057,9 +6898,11 @@
    "fr-FR": "Slovénie",
    "gl-ES": "Eslovenia",
    "it-IT": "Slovenia",
+   "nb-NO": "Slovenia",
    "nl-NL": "Slovenië",
    "pt-BR": "Eslovênia",
-   "pt-PT": "Eslovénia"
+   "pt-PT": "Eslovénia",
+   "sv-SE": "Slovenien"
   },
   "Q21197": {
    "ca-ES": "Chisinau",
@@ -6071,9 +6914,11 @@
    "fr-FR": "Chișinău",
    "gl-ES": "Chișinău",
    "it-IT": "Chișinău",
+   "nb-NO": "Chișinău",
    "nl-NL": "Chisinau",
    "pt-BR": "Chişinău",
-   "pt-PT": "Chișinău"
+   "pt-PT": "Chișinău",
+   "sv-SE": "Chișinău"
   },
   "Q217": {
    "ca-ES": "Moldàvia",
@@ -6085,9 +6930,11 @@
    "fr-FR": "Moldavie",
    "gl-ES": "Moldova",
    "it-IT": "Moldavia",
+   "nb-NO": "Moldova",
    "nl-NL": "Moldavië",
    "pt-BR": "Moldávia",
-   "pt-PT": "Moldávia"
+   "pt-PT": "Moldávia",
+   "sv-SE": "Moldavien"
   },
   "Q172872": {
    "ca-ES": "lira turca",
@@ -6099,9 +6946,11 @@
    "fr-FR": "livre turque",
    "gl-ES": "Lira turca",
    "it-IT": "lira turca",
+   "nb-NO": "tyrkisk lira",
    "nl-NL": "Turkse lira",
    "pt-BR": "lira turca",
-   "pt-PT": "lira turca"
+   "pt-PT": "lira turca",
+   "sv-SE": "Turkisk lira"
   },
   "Q4917": {
    "ca-ES": "dòlar estatunidenc",
@@ -6113,9 +6962,11 @@
    "fr-FR": "dollar des États-Unis",
    "gl-ES": "dólar estadounidense",
    "it-IT": "dollaro degli Stati Uniti",
+   "nb-NO": "amerikansk dollar",
    "nl-NL": "Amerikaanse dollar",
    "pt-BR": "dólar americano",
-   "pt-PT": "dólar americano"
+   "pt-PT": "dólar americano",
+   "sv-SE": "amerikanska dollar"
   },
   "Q41044": {
    "ca-ES": "ruble rus",
@@ -6127,9 +6978,11 @@
    "fr-FR": "rouble russe",
    "gl-ES": "Rublo ruso",
    "it-IT": "rublo russo",
+   "nb-NO": "russisk rubel",
    "nl-NL": "Russische roebel",
    "pt-BR": "rublo russo",
-   "pt-PT": "rublo russo"
+   "pt-PT": "rublo russo",
+   "sv-SE": "rysk rubel"
   },
   "Q8146": {
    "ca-ES": "ien",
@@ -6141,9 +6994,11 @@
    "fr-FR": "yen",
    "gl-ES": "ien",
    "it-IT": "yen",
+   "nb-NO": "japansk yen",
    "nl-NL": "Japanse yen",
    "pt-BR": "iene",
-   "pt-PT": "iene"
+   "pt-PT": "iene",
+   "sv-SE": "yen"
   },
   "Q4916": {
    "ca-ES": "euro",
@@ -6162,9 +7017,11 @@
    "fr-FR": "roupie indienne",
    "gl-ES": "rupia india",
    "it-IT": "rupia indiana",
+   "nb-NO": "indisk rupi",
    "nl-NL": "Indiase roepie",
    "pt-BR": "rupia indiana",
-   "pt-PT": "rupia indiana"
+   "pt-PT": "rupia indiana",
+   "sv-SE": "Indisk rupee"
   },
   "Q4730": {
    "ca-ES": "peso mexicà",
@@ -6175,9 +7032,11 @@
    "fr-FR": "peso mexicain",
    "gl-ES": "peso mexicano",
    "it-IT": "peso messicano",
+   "nb-NO": "meksikansk peso",
    "nl-NL": "Mexicaanse peso",
    "pt-BR": "peso mexicano",
-   "pt-PT": "peso mexicano"
+   "pt-PT": "peso mexicano",
+   "sv-SE": "Mexikansk peso"
   },
   "Q39099": {
    "ca-ES": "renminbi",
@@ -6189,9 +7048,11 @@
    "fr-FR": "renminbi",
    "gl-ES": "renminbi",
    "it-IT": "renminbi",
+   "nb-NO": "Kinesisk renminbi",
    "nl-NL": "renminbi",
    "pt-BR": "Renminbi",
-   "pt-PT": "yuan"
+   "pt-PT": "yuan",
+   "sv-SE": "Renminbi"
   },
   "Q259502": {
    "ca-ES": "dòlar australià",
@@ -6203,9 +7064,11 @@
    "fr-FR": "dollar australien",
    "gl-ES": "Dólar australiano",
    "it-IT": "dollaro australiano",
+   "nb-NO": "australsk dollar",
    "nl-NL": "Australische dollar",
    "pt-BR": "Dólar australiano",
-   "pt-PT": "Dólar australiano"
+   "pt-PT": "Dólar australiano",
+   "sv-SE": "australisk dollar"
   },
   "Q1104069": {
    "ca-ES": "dòlar canadenc",
@@ -6217,9 +7080,11 @@
    "fr-FR": "dollar canadien",
    "gl-ES": "Dólar canadense",
    "it-IT": "dollaro canadese",
+   "nb-NO": "canadisk dollar",
    "nl-NL": "Canadese dollar",
    "pt-BR": "dólar canadense",
-   "pt-PT": "dólar canadense"
+   "pt-PT": "dólar canadense",
+   "sv-SE": "kanadensisk dollar"
   },
   "Q25224": {
    "ca-ES": "lliura esterlina",
@@ -6231,9 +7096,11 @@
    "fr-FR": "livre sterling",
    "gl-ES": "libra esterlina",
    "it-IT": "sterlina britannica",
+   "nb-NO": "britisk pund",
    "nl-NL": "Britse pond",
    "pt-BR": "libra esterlina",
-   "pt-PT": "libra esterlina"
+   "pt-PT": "libra esterlina",
+   "sv-SE": "brittiskt pund"
   },
   "Q20": {
    "ca-ES": "Noruega",
@@ -6245,9 +7112,11 @@
    "fr-FR": "Norvège",
    "gl-ES": "Noruega",
    "it-IT": "Norvegia",
+   "nb-NO": "Norge",
    "nl-NL": "Noorwegen",
    "pt-BR": "Noruega",
-   "pt-PT": "Noruega"
+   "pt-PT": "Noruega",
+   "sv-SE": "Norge"
   },
   "Q132643": {
    "ca-ES": "corona noruega",
@@ -6259,9 +7128,11 @@
    "fr-FR": "couronne norvégienne",
    "gl-ES": "Coroa norueguesa",
    "it-IT": "corona norvegese",
+   "nb-NO": "norsk krone",
    "nl-NL": "Noorse kroon",
    "pt-BR": "coroa norueguesa",
-   "pt-PT": "coroa norueguesa"
+   "pt-PT": "coroa norueguesa",
+   "sv-SE": "norsk krona"
   },
   "Q199462": {
    "ca-ES": "lliura egípcia",
@@ -6273,9 +7144,11 @@
    "fr-FR": "livre égyptienne",
    "gl-ES": "Libra exipcia",
    "it-IT": "sterlina egiziana",
+   "nb-NO": "egyptisk pund",
    "nl-NL": "Egyptisch pond",
    "pt-BR": "libra egípcia",
-   "pt-PT": "libra egípcia"
+   "pt-PT": "libra egípcia",
+   "sv-SE": "Egyptiskt pund"
   },
   "Q123213": {
    "ca-ES": "złoty",
@@ -6287,9 +7160,11 @@
    "fr-FR": "złoty",
    "gl-ES": "Złoty",
    "it-IT": "złoty polacco",
+   "nb-NO": "polsk złoty",
    "nl-NL": "Poolse złoty",
    "pt-BR": "złoty",
-   "pt-PT": "złoty"
+   "pt-PT": "złoty",
+   "sv-SE": "Złoty"
   },
   "Q81893": {
    "ca-ES": "hrívnia",
@@ -6301,9 +7176,11 @@
    "fr-FR": "hryvnia",
    "gl-ES": "hrivna",
    "it-IT": "grivnia ucraina",
+   "nb-NO": "Ukrainsk hryvnja",
    "nl-NL": "Oekraïense hryvnja",
    "pt-BR": "hryvnia",
-   "pt-PT": "hryvnia"
+   "pt-PT": "hryvnia",
+   "sv-SE": "hryvnja"
   },
   "Q25344": {
    "ca-ES": "franc suís",
@@ -6315,9 +7192,11 @@
    "fr-FR": "franc suisse",
    "gl-ES": "Franco suízo",
    "it-IT": "franco svizzero",
+   "nb-NO": "sveitserfranc",
    "nl-NL": "Zwitserse frank",
    "pt-BR": "franco suíço",
-   "pt-PT": "Franco suíço"
+   "pt-PT": "Franco suíço",
+   "sv-SE": "schweizisk franc"
   },
   "Q173117": {
    "ca-ES": "real brasiler",
@@ -6329,9 +7208,11 @@
    "fr-FR": "réal brésilien",
    "gl-ES": "Real brasileiro",
    "it-IT": "real brasiliano",
+   "nb-NO": "brasiliansk real",
    "nl-NL": "Braziliaanse real",
    "pt-BR": "real brasileiro",
-   "pt-PT": "real brasileiro"
+   "pt-PT": "real brasileiro",
+   "sv-SE": "Real"
   },
   "Q125999": {
    "ca-ES": "Lek",
@@ -6342,9 +7223,11 @@
    "fr-FR": "lek",
    "gl-ES": "Lek albanés",
    "it-IT": "lek albanese",
+   "nb-NO": "albansk lek",
    "nl-NL": "Albanese lek",
    "pt-BR": "lek",
-   "pt-PT": "lek"
+   "pt-PT": "lek",
+   "sv-SE": "Lek"
   },
   "Q200050": {
    "ca-ES": "peso xilè",
@@ -6355,9 +7238,11 @@
    "fr-FR": "peso chilien",
    "gl-ES": "peso chileno",
    "it-IT": "peso cileno",
+   "nb-NO": "chilensk peso",
    "nl-NL": "Chileense peso",
    "pt-BR": "peso chileno",
-   "pt-PT": "peso chileno"
+   "pt-PT": "peso chileno",
+   "sv-SE": "Chilensk peso"
   },
   "Q801": {
    "ca-ES": "Israel",
@@ -6369,9 +7254,11 @@
    "fr-FR": "Israël",
    "gl-ES": "Israel",
    "it-IT": "Israele",
+   "nb-NO": "Israel",
    "nl-NL": "Israël",
    "pt-BR": "Israel",
-   "pt-PT": "Israel"
+   "pt-PT": "Israel",
+   "sv-SE": "Israel"
   },
   "Q131309": {
    "ca-ES": "nou xéquel",
@@ -6383,9 +7270,11 @@
    "fr-FR": "shekel",
    "gl-ES": "Novo sheqel",
    "it-IT": "nuovo siclo israeliano",
+   "nb-NO": "ny israelsk shekel",
    "nl-NL": "Israëlische sjekel",
    "pt-BR": "Novo shekel israelense",
-   "pt-PT": "novo shekel israelense"
+   "pt-PT": "novo shekel israelense",
+   "sv-SE": "Shekel"
   },
   "Q188608": {
    "ca-ES": "rial iranià",
@@ -6396,9 +7285,11 @@
    "eu-ES": "Irandar rial",
    "fr-FR": "rial iranien",
    "it-IT": "riyal iraniano",
+   "nb-NO": "iransk rial",
    "nl-NL": "Iraanse rial",
    "pt-BR": "rial iraniano",
-   "pt-PT": "rial iraniano"
+   "pt-PT": "rial iraniano",
+   "sv-SE": "Iransk rial"
   },
   "Q199674": {
    "ca-ES": "dinar algerià",
@@ -6409,9 +7300,11 @@
    "fr-FR": "dinar algérien",
    "gl-ES": "dinar alxeriano",
    "it-IT": "dinaro algerino",
+   "nb-NO": "algerisk dinar",
    "nl-NL": "Algerijnse dinar",
    "pt-BR": "dinar argelino",
-   "pt-PT": "dinar argelino"
+   "pt-PT": "dinar argelino",
+   "sv-SE": "Algerisk dinar"
   },
   "Q122922": {
    "ca-ES": "corona sueca",
@@ -6423,9 +7316,11 @@
    "fr-FR": "couronne suédoise",
    "gl-ES": "Coroa sueca",
    "it-IT": "corona svedese",
+   "nb-NO": "svensk krone",
    "nl-NL": "Zweedse kroon",
    "pt-BR": "coroa sueca",
-   "pt-PT": "coroa sueca"
+   "pt-PT": "coroa sueca",
+   "sv-SE": "svensk krona"
   },
   "Q192090": {
    "ca-ES": "dong",
@@ -6437,9 +7332,11 @@
    "fr-FR": "dong",
    "gl-ES": "Dong vietnamita",
    "it-IT": "Đồng vietnamita",
+   "nb-NO": "vietnamesisk dong",
    "nl-NL": "Vietnamese dong",
    "pt-BR": "dong",
-   "pt-PT": "dong"
+   "pt-PT": "dong",
+   "sv-SE": "Vietnamesisk dong"
   },
   "Q181907": {
    "ca-ES": "rand",
@@ -6451,9 +7348,11 @@
    "fr-FR": "rand",
    "gl-ES": "Rand surafricano",
    "it-IT": "rand sudafricano",
+   "nb-NO": "sørafrikansk rand",
    "nl-NL": "Zuid-Afrikaanse rand",
    "pt-BR": "rand",
-   "pt-PT": "rand"
+   "pt-PT": "rand",
+   "sv-SE": "Rand"
   },
   "Q244819": {
    "ca-ES": "peso colombià",
@@ -6465,9 +7364,11 @@
    "fr-FR": "peso colombien",
    "gl-ES": "peso colombiano",
    "it-IT": "peso colombiano",
+   "nb-NO": "kolombiansk peso",
    "nl-NL": "Colombiaanse peso",
    "pt-BR": "Peso colombiano",
-   "pt-PT": "peso colombiano"
+   "pt-PT": "peso colombiano",
+   "sv-SE": "Colombiansk peso"
   },
   "Q41588": {
    "ca-ES": "rupia indonèsia",
@@ -6479,9 +7380,11 @@
    "fr-FR": "roupie indonésienne",
    "gl-ES": "rupia indonesia",
    "it-IT": "rupia indonesiana",
+   "nb-NO": "indonesisk rupiah",
    "nl-NL": "Indonesische roepia",
    "pt-BR": "rúpia da Indonésia",
-   "pt-PT": "rupia indonésia"
+   "pt-PT": "rupia indonésia",
+   "sv-SE": "Rupiah"
   },
   "Q483725": {
    "ca-ES": "manat azerbaidjanès",
@@ -6493,9 +7396,11 @@
    "fr-FR": "manat azerbaïdjanais",
    "gl-ES": "Manat azerí",
    "it-IT": "Manat azero",
+   "nb-NO": "aserbajdsjansk manat",
    "nl-NL": "Azerbeidzjaanse manat",
    "pt-BR": "manat azeri",
-   "pt-PT": "Manat azeri"
+   "pt-PT": "Manat azeri",
+   "sv-SE": "Azerbajdzjansk manat"
   },
   "Q199471": {
    "ca-ES": "afgani",
@@ -6507,9 +7412,11 @@
    "fr-FR": "afghani",
    "gl-ES": "afgani",
    "it-IT": "afghani afgano",
+   "nb-NO": "afghansk afghani",
    "nl-NL": "Afghaanse afghani",
    "pt-BR": "afegane",
-   "pt-PT": "afegane"
+   "pt-PT": "afegane",
+   "sv-SE": "Afghani"
   },
   "Q21531507": {
    "ca-ES": "ruble belarús",
@@ -6520,9 +7427,11 @@
    "fr-FR": "Rouble biélorusse",
    "gl-ES": "Rublo belaruso",
    "it-IT": "Rublo bielorusso",
+   "nb-NO": "Belarusisk rubel",
    "nl-NL": "Wit-Russische roebel",
    "pt-BR": "Rublo bielorrusso",
-   "pt-PT": "Rublo bielorrusso"
+   "pt-PT": "Rublo bielorrusso",
+   "sv-SE": "Belarusisk rubel"
   },
   "Q47190": {
    "ca-ES": "fòrint",
@@ -6534,9 +7443,11 @@
    "fr-FR": "forint",
    "gl-ES": "Florín húngaro",
    "it-IT": "fiorino ungherese",
+   "nb-NO": "ungarsk forint",
    "nl-NL": "Hongaarse forint",
    "pt-BR": "florim húngaro",
-   "pt-PT": "florim húngaro"
+   "pt-PT": "florim húngaro",
+   "sv-SE": "Forint"
   },
   "Q130498": {
    "ca-ES": "dram",
@@ -6548,9 +7459,11 @@
    "fr-FR": "dram arménien",
    "gl-ES": "Dram armenio",
    "it-IT": "dram armeno",
+   "nb-NO": "armensk dram",
    "nl-NL": "Armeense dram",
    "pt-BR": "dram armênio",
-   "pt-PT": "dram arménio"
+   "pt-PT": "dram arménio",
+   "sv-SE": "Dram"
   },
   "Q188289": {
    "ca-ES": "rupia pakistanesa",
@@ -6561,9 +7474,11 @@
    "eu-ES": "Errupia pakistandar",
    "fr-FR": "roupie pakistanaise",
    "it-IT": "rupia pakistana",
+   "nb-NO": "pakistansk rupi",
    "nl-NL": "Pakistaanse roepie",
    "pt-BR": "Rupia do Paquistão",
-   "pt-PT": "Rupia do Paquistão"
+   "pt-PT": "Rupia do Paquistão",
+   "sv-SE": "Pakistansk rupee"
   },
   "Q131473": {
    "ca-ES": "corona islandesa",
@@ -6575,9 +7490,11 @@
    "fr-FR": "couronne islandaise",
    "gl-ES": "Coroa islandesa",
    "it-IT": "corona islandese",
+   "nb-NO": "islandsk krone",
    "nl-NL": "IJslandse kroon",
    "pt-BR": "coroa islandesa",
-   "pt-PT": "coroa islandesa"
+   "pt-PT": "coroa islandesa",
+   "sv-SE": "Isländsk krona"
   },
   "Q177882": {
    "ca-ES": "baht",
@@ -6589,9 +7506,11 @@
    "fr-FR": "baht",
    "gl-ES": "Baht",
    "it-IT": "baht thailandese",
+   "nb-NO": "thailandsk baht",
    "nl-NL": "Thaise baht",
    "pt-BR": "Baht",
-   "pt-PT": "baht"
+   "pt-PT": "baht",
+   "sv-SE": "Baht"
   },
   "Q131016": {
    "ca-ES": "corona txeca",
@@ -6603,9 +7522,11 @@
    "fr-FR": "couronne tchèque",
    "gl-ES": "Coroa checa",
    "it-IT": "corona ceca",
+   "nb-NO": "tsjekkisk koruna",
    "nl-NL": "Tsjechische kroon",
    "pt-BR": "coroa tcheca",
-   "pt-PT": "coroa checa"
+   "pt-PT": "coroa checa",
+   "sv-SE": "tjeckisk krona"
   },
   "Q1472704": {
    "ca-ES": "dòlar neozelandès",
@@ -6617,9 +7538,11 @@
    "fr-FR": "dollar néo-zélandais",
    "gl-ES": "Dólar neozelandés",
    "it-IT": "dollaro neozelandese",
+   "nb-NO": "Newzealandsk dollar",
    "nl-NL": "Nieuw-Zeelandse dollar",
    "pt-BR": "dólar neozelandês",
-   "pt-PT": "dólar neozelandês"
+   "pt-PT": "dólar neozelandês",
+   "sv-SE": "Nyzeeländsk dollar"
   },
   "Q172524": {
    "ca-ES": "dinar serbi",
@@ -6631,9 +7554,11 @@
    "fr-FR": "dinar serbe",
    "gl-ES": "dinar serbio",
    "it-IT": "dinaro serbo",
+   "nb-NO": "serbisk dinar",
    "nl-NL": "Servische dinar",
    "pt-BR": "Dinar sérvio",
-   "pt-PT": "dinar sérvio"
+   "pt-PT": "dinar sérvio",
+   "sv-SE": "Serbisk dinar"
   },
   "Q4608": {
    "ca-ES": "lari",
@@ -6644,9 +7569,11 @@
    "fr-FR": "lari",
    "gl-ES": "Lari",
    "it-IT": "lari georgiano",
+   "nb-NO": "georgisk lari",
    "nl-NL": "Georgische lari",
    "pt-BR": "lari",
-   "pt-PT": "lari"
+   "pt-PT": "lari",
+   "sv-SE": "Georgiska lari"
   },
   "Q199857": {
    "ca-ES": "riyal saudita",
@@ -6657,9 +7584,11 @@
    "fr-FR": "riyal saoudien",
    "gl-ES": "riyal saudita",
    "it-IT": "riyal saudita",
+   "nb-NO": "Saudiarabisk rijal",
    "nl-NL": "Saoedi-Arabische riyal",
    "pt-BR": "Riyal",
-   "pt-PT": "Riyal"
+   "pt-PT": "Riyal",
+   "sv-SE": "Saudiarabisk rial"
   },
   "Q173751": {
    "ca-ES": "tenge",
@@ -6671,9 +7600,11 @@
    "fr-FR": "tenge kazakh",
    "gl-ES": "tenge kazakh",
    "it-IT": "tenge kazako",
+   "nb-NO": "kasakhstansk tenge",
    "nl-NL": "Kazachse tenge",
    "pt-BR": "tenge",
-   "pt-PT": "tenge"
+   "pt-PT": "tenge",
+   "sv-SE": "Kazakstansk Tenge"
   },
   "Q193094": {
    "ca-ES": "dinar iraquià",
@@ -6683,9 +7614,11 @@
    "es-ES": "dinar iraquí",
    "fr-FR": "dinar irakien",
    "it-IT": "dinaro iracheno",
+   "nb-NO": "irakisk dinar",
    "nl-NL": "Iraakse dinar",
    "pt-BR": "dinar iraquiano",
-   "pt-PT": "dinar iraquiano"
+   "pt-PT": "dinar iraquiano",
+   "sv-SE": "Irakisk dinar"
   },
   "Q203567": {
    "ca-ES": "naira",
@@ -6695,9 +7628,11 @@
    "fr-FR": "naira",
    "gl-ES": "Naira",
    "it-IT": "Naira nigeriana",
+   "nb-NO": "nigeriansk naira",
    "nl-NL": "Nigeriaanse naira",
    "pt-BR": "Naira",
-   "pt-PT": "Naira"
+   "pt-PT": "Naira",
+   "sv-SE": "Nigeriansk naira"
   },
   "Q131645": {
    "ca-ES": "leu romanès",
@@ -6708,9 +7643,11 @@
    "fr-FR": "leu roumain",
    "gl-ES": "Leu romanés",
    "it-IT": "leu romeno",
+   "nb-NO": "rumensk leu",
    "nl-NL": "Roemeense leu",
    "pt-BR": "leu romeno",
-   "pt-PT": "leu romeno"
+   "pt-PT": "leu romeno",
+   "sv-SE": "Rumänsk leu"
   },
   "Q194453": {
    "ca-ES": "taka",
@@ -6720,9 +7657,11 @@
    "fr-FR": "taka",
    "gl-ES": "taka",
    "it-IT": "taka",
+   "nb-NO": "bangladeshisk taka",
    "nl-NL": "Bengalese taka",
    "pt-BR": "Taka",
-   "pt-PT": "taka"
+   "pt-PT": "taka",
+   "sv-SE": "Taka"
   },
   "Q206243": {
    "ca-ES": "birr",
@@ -6733,9 +7672,11 @@
    "fr-FR": "Birr",
    "gl-ES": "Birr etíope",
    "it-IT": "birr etiope",
+   "nb-NO": "etiopisk birr",
    "nl-NL": "Ethiopische birr",
    "pt-BR": "birr etíope",
-   "pt-PT": "Birr etíope"
+   "pt-PT": "Birr etíope",
+   "sv-SE": "Etiopisk Birr"
   },
   "Q163712": {
    "ca-ES": "ringgit",
@@ -6745,9 +7686,11 @@
    "eu-ES": "Ringgit",
    "fr-FR": "ringgit",
    "it-IT": "ringgit malaysiano",
+   "nb-NO": "Malaysisk ringgit",
    "nl-NL": "Maleisische ringgit",
    "pt-BR": "Ringgit malaio",
-   "pt-PT": "ringgit malaio"
+   "pt-PT": "ringgit malaio",
+   "sv-SE": "Malaysisk ringgit"
   },
   "Q202882": {
    "ca-ES": "xíling kenyà",
@@ -6758,9 +7701,11 @@
    "fr-FR": "Shilling kényan",
    "gl-ES": "Xilin kenyano",
    "it-IT": "Scellino keniota",
+   "nb-NO": "kenyansk shilling",
    "nl-NL": "Keniaanse shilling",
    "pt-BR": "xelim queniano",
-   "pt-PT": "Xelim queniano"
+   "pt-PT": "Xelim queniano",
+   "sv-SE": "Kenyansk shilling"
   },
   "Q17193": {
    "ca-ES": "peso filipí",
@@ -6770,9 +7715,11 @@
    "fr-FR": "peso philippin",
    "gl-ES": "peso filipino",
    "it-IT": "peso filippino",
+   "nb-NO": "filippinsk peso",
    "nl-NL": "Filipijnse peso",
    "pt-BR": "peso filipino",
-   "pt-PT": "peso filipino"
+   "pt-PT": "peso filipino",
+   "sv-SE": "Filippinsk peso"
   },
   "Q4734": {
    "ca-ES": "franc congolès",
@@ -6782,9 +7729,11 @@
    "fr-FR": "franc congolais",
    "gl-ES": "franco congolés",
    "it-IT": "franco congolese",
+   "nb-NO": "kongolesisk franc",
    "nl-NL": "Congolese frank",
    "pt-BR": "franco congolês",
-   "pt-PT": "franco congolês"
+   "pt-PT": "franco congolês",
+   "sv-SE": "Kongolesisk franc"
   },
   "Q200192": {
    "ca-ES": "dírham marroquí",
@@ -6795,9 +7744,11 @@
    "fr-FR": "Dirham marocain",
    "gl-ES": "Dirham",
    "it-IT": "dirham marocchino",
+   "nb-NO": "marokkansk dirham",
    "nl-NL": "Marokkaanse dirham",
    "pt-BR": "Dirham marroquino",
-   "pt-PT": "Dirham marroquino"
+   "pt-PT": "Dirham marroquino",
+   "sv-SE": "Marockansk dirham"
   },
   "Q334": {
    "ca-ES": "Singapur",
@@ -6809,9 +7760,11 @@
    "fr-FR": "Singapour",
    "gl-ES": "Singapur",
    "it-IT": "Singapore",
+   "nb-NO": "Singapore",
    "nl-NL": "Singapore",
    "pt-BR": "Singapura",
-   "pt-PT": "Singapura"
+   "pt-PT": "Singapura",
+   "sv-SE": "Singapore"
   },
   "Q190951": {
    "ca-ES": "dòlar singapurès",
@@ -6823,9 +7776,11 @@
    "fr-FR": "dollar de Singapour",
    "gl-ES": "Dólar de Singapur",
    "it-IT": "dollaro di Singapore",
+   "nb-NO": "singaporsk dollar",
    "nl-NL": "Singaporese dollar",
    "pt-BR": "dolár de Singapura",
-   "pt-PT": "dólar de Singapura"
+   "pt-PT": "dólar de Singapura",
+   "sv-SE": "Singaporiansk dollar"
   },
   "Q204737": {
    "ca-ES": "riel",
@@ -6836,9 +7791,11 @@
    "fr-FR": "riel",
    "gl-ES": "riel camboxano",
    "it-IT": "Riel cambogiano",
+   "nb-NO": "kambodsjansk riel",
    "nl-NL": "Cambodjaanse riel",
    "pt-BR": "riel cambojano",
-   "pt-PT": "riel cambojano"
+   "pt-PT": "riel cambojano",
+   "sv-SE": "Kambodjansk riel"
   },
   "Q181129": {
    "ca-ES": "leu moldau",
@@ -6848,9 +7805,11 @@
    "fr-FR": "leu moldave",
    "gl-ES": "leu moldovo",
    "it-IT": "leu moldavo",
+   "nb-NO": "Moldovsk leu",
    "nl-NL": "Moldavische leu",
    "pt-BR": "leu moldávio",
-   "pt-PT": "leu moldávio"
+   "pt-PT": "leu moldávio",
+   "sv-SE": "Moldavisk leu"
   },
   "Q201880": {
    "ca-ES": "lliura libanesa",
@@ -6859,9 +7818,11 @@
    "es-ES": "libra libanesa",
    "fr-FR": "livre libanaise",
    "it-IT": "lira libanese",
+   "nb-NO": "Libanesisk pund",
    "nl-NL": "Libanees pond",
    "pt-BR": "libra libanesa",
-   "pt-PT": "libra libanesa"
+   "pt-PT": "libra libanesa",
+   "sv-SE": "Libanesiskt pund"
   },
   "Q948": {
    "ca-ES": "Tunísia",
@@ -6873,9 +7834,11 @@
    "fr-FR": "Tunisie",
    "gl-ES": "Tunisia",
    "it-IT": "Tunisia",
+   "nb-NO": "Tunisia",
    "nl-NL": "Tunesië",
    "pt-BR": "Tunísia",
-   "pt-PT": "Tunísia"
+   "pt-PT": "Tunísia",
+   "sv-SE": "Tunisien"
   },
   "Q4602": {
    "ca-ES": "dinar tunisià",
@@ -6885,9 +7848,11 @@
    "fr-FR": "dinar tunisien",
    "gl-ES": "dinar tunisiano",
    "it-IT": "dinaro tunisino",
+   "nb-NO": "tunisisk dinar",
    "nl-NL": "tunesische dinar",
    "pt-BR": "dinar tunisiano",
-   "pt-PT": "dinar tunisiano"
+   "pt-PT": "dinar tunisiano",
+   "sv-SE": "Tunisisk dinar"
   },
   "Q221": {
    "ca-ES": "Macedònia del Nord",
@@ -6899,9 +7864,11 @@
    "fr-FR": "Macédoine du Nord",
    "gl-ES": "Macedonia do Norte",
    "it-IT": "Macedonia del Nord",
+   "nb-NO": "Nord-Makedonia",
    "nl-NL": "Noord-Macedonië",
    "pt-BR": "Macedônia do Norte",
-   "pt-PT": "Macedónia do Norte"
+   "pt-PT": "Macedónia do Norte",
+   "sv-SE": "Nordmakedonien"
   },
   "Q177875": {
    "ca-ES": "denar",
@@ -6912,9 +7879,11 @@
    "fr-FR": "denar macédonien",
    "gl-ES": "Dinar macedonio",
    "it-IT": "Dinaro macedone",
+   "nb-NO": "nordmakedonsk denar",
    "nl-NL": "Noord-Macedonische denar",
    "pt-BR": "dinar macedônio",
-   "pt-PT": "dinar macedónio"
+   "pt-PT": "dinar macedónio",
+   "sv-SE": "Makedonisk denar"
   },
   "Q117": {
    "ca-ES": "Ghana",
@@ -6926,9 +7895,11 @@
    "fr-FR": "Ghana",
    "gl-ES": "Ghana",
    "it-IT": "Ghana",
+   "nb-NO": "Ghana",
    "nl-NL": "Ghana",
    "pt-BR": "Gana",
-   "pt-PT": "Gana"
+   "pt-PT": "Gana",
+   "sv-SE": "Ghana"
   },
   "Q183530": {
    "ca-ES": "cedi",
@@ -6939,9 +7910,11 @@
    "fr-FR": "cedi",
    "gl-ES": "Cedi",
    "it-IT": "cedi ghanese",
+   "nb-NO": "ghanesisk cedi",
    "nl-NL": "Ghanese cedi",
    "pt-BR": "cedi de Gana",
-   "pt-PT": "cedi"
+   "pt-PT": "cedi",
+   "sv-SE": "Ghana Cedi"
   },
   "Q1045": {
    "ca-ES": "Somàlia",
@@ -6953,9 +7926,11 @@
    "fr-FR": "Somalie",
    "gl-ES": "Somalia",
    "it-IT": "Somalia",
+   "nb-NO": "Somalia",
    "nl-NL": "Somalië",
    "pt-BR": "Somália",
-   "pt-PT": "Somália"
+   "pt-PT": "Somália",
+   "sv-SE": "Somalia"
   },
   "Q4603": {
    "ca-ES": "xíling somali",
@@ -6966,9 +7941,11 @@
    "eu-ES": "Txelin somaliar",
    "fr-FR": "shilling somalien",
    "it-IT": "scellino somalo",
+   "nb-NO": "somalsk shilling",
    "nl-NL": "Somalische shilling",
    "pt-BR": "xelim somaliano",
-   "pt-PT": "xelim somaliano"
+   "pt-PT": "xelim somaliano",
+   "sv-SE": "Somalisk shilling"
   },
   "Q256": {
    "ca-ES": "turc",
@@ -6980,9 +7957,11 @@
    "fr-FR": "turc",
    "gl-ES": "lingua turca",
    "it-IT": "turco",
+   "nb-NO": "tyrkisk",
    "nl-NL": "Turks",
    "pt-BR": "língua turca",
-   "pt-PT": "língua turca"
+   "pt-PT": "língua turca",
+   "sv-SE": "turkiska"
   },
   "Q150": {
    "ca-ES": "francès",
@@ -6994,9 +7973,11 @@
    "fr-FR": "français",
    "gl-ES": "lingua francesa",
    "it-IT": "francese",
+   "nb-NO": "fransk",
    "nl-NL": "Frans",
    "pt-BR": "francês",
-   "pt-PT": "francês"
+   "pt-PT": "francês",
+   "sv-SE": "franska"
   },
   "Q7737": {
    "ca-ES": "rus",
@@ -7008,9 +7989,11 @@
    "fr-FR": "russe",
    "gl-ES": "lingua rusa",
    "it-IT": "russo",
+   "nb-NO": "russisk",
    "nl-NL": "Russisch",
    "pt-BR": "russo",
-   "pt-PT": "russo"
+   "pt-PT": "russo",
+   "sv-SE": "ryska"
   },
   "Q5287": {
    "ca-ES": "japonès",
@@ -7022,9 +8005,11 @@
    "fr-FR": "japonais",
    "gl-ES": "lingua xaponesa",
    "it-IT": "giapponese",
+   "nb-NO": "japansk",
    "nl-NL": "Japans",
    "pt-BR": "língua japonesa",
-   "pt-PT": "japonês"
+   "pt-PT": "japonês",
+   "sv-SE": "japanska"
   },
   "Q652": {
    "ca-ES": "italià",
@@ -7036,9 +8021,11 @@
    "fr-FR": "italien",
    "gl-ES": "lingua italiana",
    "it-IT": "italiano",
+   "nb-NO": "italiensk",
    "nl-NL": "Italiaans",
    "pt-BR": "italiano",
-   "pt-PT": "italiano"
+   "pt-PT": "italiano",
+   "sv-SE": "italienska"
   },
   "Q188": {
    "ca-ES": "alemany",
@@ -7050,9 +8037,11 @@
    "fr-FR": "allemand",
    "gl-ES": "lingua alemá",
    "it-IT": "tedesco",
+   "nb-NO": "tysk",
    "nl-NL": "Duits",
    "pt-BR": "alemão",
-   "pt-PT": "alemão"
+   "pt-PT": "alemão",
+   "sv-SE": "tyska"
   },
   "Q1321": {
    "ca-ES": "castellà",
@@ -7064,9 +8053,11 @@
    "fr-FR": "espagnol",
    "gl-ES": "lingua castelá",
    "it-IT": "spagnolo",
+   "nb-NO": "spansk",
    "nl-NL": "Spaans",
    "pt-BR": "espanhol",
-   "pt-PT": "espanhol"
+   "pt-PT": "espanhol",
+   "sv-SE": "spanska"
   },
   "Q13955": {
    "ca-ES": "àrab",
@@ -7078,9 +8069,11 @@
    "fr-FR": "arabe",
    "gl-ES": "lingua árabe",
    "it-IT": "arabo",
+   "nb-NO": "arabisk",
    "nl-NL": "Arabisch",
    "pt-BR": "árabe",
-   "pt-PT": "árabe"
+   "pt-PT": "árabe",
+   "sv-SE": "arabiska"
   },
   "Q809": {
    "ca-ES": "polonès",
@@ -7092,9 +8085,11 @@
    "fr-FR": "polonais",
    "gl-ES": "lingua polaca",
    "it-IT": "polacco",
+   "nb-NO": "polsk",
    "nl-NL": "Pools",
    "pt-BR": "polonês",
-   "pt-PT": "polaco"
+   "pt-PT": "polaco",
+   "sv-SE": "polska"
   },
   "Q8798": {
    "ca-ES": "ucraïnès",
@@ -7106,9 +8101,11 @@
    "fr-FR": "ukrainien",
    "gl-ES": "lingua ucraína",
    "it-IT": "ucraino",
+   "nb-NO": "ukrainsk",
    "nl-NL": "Oekraïens",
    "pt-BR": "língua ucraniana",
-   "pt-PT": "ucraniano"
+   "pt-PT": "ucraniano",
+   "sv-SE": "ukrainska"
   },
   "Q5146": {
    "ca-ES": "portuguès",
@@ -7120,9 +8117,11 @@
    "fr-FR": "portugais",
    "gl-ES": "lingua portuguesa",
    "it-IT": "portoghese",
+   "nb-NO": "portugisisk",
    "nl-NL": "Portugees",
    "pt-BR": "português",
-   "pt-PT": "português"
+   "pt-PT": "português",
+   "sv-SE": "portugisiska"
   },
   "Q8748": {
    "ca-ES": "albanès",
@@ -7134,9 +8133,11 @@
    "fr-FR": "albanais",
    "gl-ES": "lingua albanesa",
    "it-IT": "albanese",
+   "nb-NO": "albansk",
    "nl-NL": "Albanees",
    "pt-BR": "língua albanesa",
-   "pt-PT": "língua albanesa"
+   "pt-PT": "língua albanesa",
+   "sv-SE": "albanska"
   },
   "Q9288": {
    "ca-ES": "hebreu",
@@ -7148,9 +8149,11 @@
    "fr-FR": "hébreu",
    "gl-ES": "lingua hebrea",
    "it-IT": "ebraico",
+   "nb-NO": "hebraisk",
    "nl-NL": "Hebreeuws",
    "pt-BR": "hebraico",
-   "pt-PT": "hebraico"
+   "pt-PT": "hebraico",
+   "sv-SE": "hebreiska"
   },
   "Q9168": {
    "ca-ES": "persa",
@@ -7162,9 +8165,11 @@
    "fr-FR": "persan",
    "gl-ES": "lingua persa",
    "it-IT": "persiano",
+   "nb-NO": "persisk",
    "nl-NL": "Perzisch",
    "pt-BR": "persa",
-   "pt-PT": "persa"
+   "pt-PT": "persa",
+   "sv-SE": "persiska"
   },
   "Q9129": {
    "ca-ES": "grec",
@@ -7176,9 +8181,11 @@
    "fr-FR": "grec",
    "gl-ES": "lingua grega",
    "it-IT": "greco",
+   "nb-NO": "gresk",
    "nl-NL": "Grieks",
    "pt-BR": "grego",
-   "pt-PT": "grego"
+   "pt-PT": "grego",
+   "sv-SE": "grekiska"
   },
   "Q9199": {
    "ca-ES": "vietnamita",
@@ -7190,9 +8197,11 @@
    "fr-FR": "vietnamien",
    "gl-ES": "lingua vietnamita",
    "it-IT": "vietnamita",
+   "nb-NO": "vietnamesisk",
    "nl-NL": "Vietnamees",
    "pt-BR": "Língua vietnamita",
-   "pt-PT": "vietnamita"
+   "pt-PT": "vietnamita",
+   "sv-SE": "vietnamesiska"
   },
   "Q9027": {
    "ca-ES": "suec",
@@ -7204,9 +8213,11 @@
    "fr-FR": "suédois",
    "gl-ES": "lingua sueca",
    "it-IT": "svedese",
+   "nb-NO": "svensk",
    "nl-NL": "Zweeds",
    "pt-BR": "língua sueca",
-   "pt-PT": "língua sueca"
+   "pt-PT": "língua sueca",
+   "sv-SE": "svenska"
   },
   "Q9240": {
    "ca-ES": "indonesi",
@@ -7218,9 +8229,11 @@
    "fr-FR": "indonésien",
    "gl-ES": "lingua indonesia",
    "it-IT": "indonesiano",
+   "nb-NO": "indonesisk",
    "nl-NL": "Indonesisch",
    "pt-BR": "língua indonésia",
-   "pt-PT": "língua indonésia"
+   "pt-PT": "língua indonésia",
+   "sv-SE": "indonesiska"
   },
   "Q7918": {
    "ca-ES": "búlgar",
@@ -7232,9 +8245,11 @@
    "fr-FR": "bulgare",
    "gl-ES": "lingua búlgara",
    "it-IT": "bulgaro",
+   "nb-NO": "bulgarsk",
    "nl-NL": "Bulgaars",
    "pt-BR": "língua búlgara",
-   "pt-PT": "língua búlgara"
+   "pt-PT": "língua búlgara",
+   "sv-SE": "bulgariska"
   },
   "Q9067": {
    "ca-ES": "hongarès",
@@ -7246,9 +8261,11 @@
    "fr-FR": "hongrois",
    "gl-ES": "lingua húngara",
    "it-IT": "ungherese",
+   "nb-NO": "ungarsk",
    "nl-NL": "Hongaars",
    "pt-BR": "língua húngara",
-   "pt-PT": "húngaro"
+   "pt-PT": "húngaro",
+   "sv-SE": "ungerska"
   },
   "Q8785": {
    "ca-ES": "armeni",
@@ -7260,9 +8277,11 @@
    "fr-FR": "arménien",
    "gl-ES": "lingua armenia",
    "it-IT": "armeno",
+   "nb-NO": "armensk",
    "nl-NL": "Armeens",
    "pt-BR": "língua armênia",
-   "pt-PT": "língua arménia"
+   "pt-PT": "língua arménia",
+   "sv-SE": "armeniska"
   },
   "Q6654": {
    "ca-ES": "croat",
@@ -7274,9 +8293,11 @@
    "fr-FR": "croate",
    "gl-ES": "lingua croata",
    "it-IT": "croato",
+   "nb-NO": "kroatisk",
    "nl-NL": "Kroatisch",
    "pt-BR": "língua croata",
-   "pt-PT": "croata"
+   "pt-PT": "croata",
+   "sv-SE": "kroatiska"
   },
   "Q9217": {
    "ca-ES": "tai",
@@ -7288,9 +8309,11 @@
    "fr-FR": "thaï",
    "gl-ES": "lingua tailandesa",
    "it-IT": "thailandese",
+   "nb-NO": "thai",
    "nl-NL": "Thai",
    "pt-BR": "tailandês",
-   "pt-PT": "tailandês"
+   "pt-PT": "tailandês",
+   "sv-SE": "thai"
   },
   "Q294": {
    "ca-ES": "islandès",
@@ -7302,9 +8325,11 @@
    "fr-FR": "islandais",
    "gl-ES": "lingua islandesa",
    "it-IT": "islandese",
+   "nb-NO": "islandsk",
    "nl-NL": "IJslands",
    "pt-BR": "língua islandesa",
-   "pt-PT": "islandês"
+   "pt-PT": "islandês",
+   "sv-SE": "isländska"
   },
   "Q9056": {
    "ca-ES": "txec",
@@ -7316,9 +8341,11 @@
    "fr-FR": "tchèque",
    "gl-ES": "lingua checa",
    "it-IT": "ceco",
+   "nb-NO": "tsjekkisk",
    "nl-NL": "Tsjechisch",
    "pt-BR": "língua tcheca",
-   "pt-PT": "checo"
+   "pt-PT": "checo",
+   "sv-SE": "tjeckiska"
   },
   "Q9072": {
    "ca-ES": "estonià",
@@ -7330,9 +8357,11 @@
    "fr-FR": "estonien",
    "gl-ES": "lingua estoniana",
    "it-IT": "estone",
+   "nb-NO": "estisk",
    "nl-NL": "Estisch",
    "pt-BR": "língua estônia",
-   "pt-PT": "estónio"
+   "pt-PT": "estónio",
+   "sv-SE": "estniska"
   },
   "Q9299": {
    "ca-ES": "serbi",
@@ -7344,9 +8373,11 @@
    "fr-FR": "serbe",
    "gl-ES": "lingua serbia",
    "it-IT": "serbo",
+   "nb-NO": "serbisk",
    "nl-NL": "Servisch",
    "pt-BR": "língua sérvia",
-   "pt-PT": "língua sérvia"
+   "pt-PT": "língua sérvia",
+   "sv-SE": "serbiska"
   },
   "Q9083": {
    "ca-ES": "lituà",
@@ -7358,9 +8389,11 @@
    "fr-FR": "lituanien",
    "gl-ES": "lingua lituana",
    "it-IT": "lituano",
+   "nb-NO": "litauisk",
    "nl-NL": "Litouws",
    "pt-BR": "língua lituana",
-   "pt-PT": "língua lituana"
+   "pt-PT": "língua lituana",
+   "sv-SE": "litauiska"
   },
   "Q8108": {
    "ca-ES": "georgià",
@@ -7372,9 +8405,11 @@
    "fr-FR": "géorgien",
    "gl-ES": "lingua xeorxiana",
    "it-IT": "georgiano",
+   "nb-NO": "georgisk",
    "nl-NL": "Georgisch",
    "pt-BR": "língua georgiana",
-   "pt-PT": "língua georgiana"
+   "pt-PT": "língua georgiana",
+   "sv-SE": "georgiska"
   },
   "Q1860": {
    "ca-ES": "anglès",
@@ -7386,9 +8421,11 @@
    "fr-FR": "anglais",
    "gl-ES": "lingua inglesa",
    "it-IT": "inglese",
+   "nb-NO": "engelsk",
    "nl-NL": "Engels",
    "pt-BR": "inglês",
-   "pt-PT": "inglês"
+   "pt-PT": "inglês",
+   "sv-SE": "engelska"
   },
   "Q9610": {
    "ca-ES": "bangla",
@@ -7400,9 +8437,11 @@
    "fr-FR": "bengali",
    "gl-ES": "lingua bengalí",
    "it-IT": "bengali",
+   "nb-NO": "bangla",
    "nl-NL": "Bengaals",
    "pt-BR": "língua bangla",
-   "pt-PT": "língua bangla"
+   "pt-PT": "língua bangla",
+   "sv-SE": "bengali"
   },
   "Q7913": {
    "ca-ES": "romanès",
@@ -7414,9 +8453,11 @@
    "fr-FR": "roumain",
    "gl-ES": "lingua romanesa",
    "it-IT": "romeno",
+   "nb-NO": "rumensk",
    "nl-NL": "Roemeens",
    "pt-BR": "língua romena",
-   "pt-PT": "língua romena"
+   "pt-PT": "língua romena",
+   "sv-SE": "rumänska"
   },
   "Q28244": {
    "ca-ES": "amhàric",
@@ -7428,9 +8469,11 @@
    "fr-FR": "amharique",
    "gl-ES": "lingua amhárica",
    "it-IT": "amarico",
+   "nb-NO": "amharisk",
    "nl-NL": "Amhaars",
    "pt-BR": "língua amárica",
-   "pt-PT": "Língua amárica"
+   "pt-PT": "Língua amárica",
+   "sv-SE": "amhariska"
   },
   "Q9237": {
    "ca-ES": "malai",
@@ -7442,9 +8485,11 @@
    "fr-FR": "malais",
    "gl-ES": "lingua malaia",
    "it-IT": "malese",
+   "nb-NO": "malayisk",
    "nl-NL": "Maleis",
    "pt-BR": "malaio",
-   "pt-PT": "malaio"
+   "pt-PT": "malaio",
+   "sv-SE": "malajiska"
   },
   "Q9058": {
    "ca-ES": "eslovac",
@@ -7456,9 +8501,11 @@
    "fr-FR": "slovaque",
    "gl-ES": "lingua eslovaca",
    "it-IT": "slovacco",
+   "nb-NO": "slovakisk",
    "nl-NL": "Slowaaks",
    "pt-BR": "língua eslovaca",
-   "pt-PT": "eslovaco"
+   "pt-PT": "eslovaco",
+   "sv-SE": "slovakiska"
   },
   "Q9078": {
    "ca-ES": "letó",
@@ -7470,9 +8517,11 @@
    "fr-FR": "letton",
    "gl-ES": "lingua letoa",
    "it-IT": "lettone",
+   "nb-NO": "latvisk",
    "nl-NL": "Lets",
    "pt-BR": "língua letã",
-   "pt-PT": "língua letã"
+   "pt-PT": "língua letã",
+   "sv-SE": "lettiska"
   },
   "Q9205": {
    "ca-ES": "khmer",
@@ -7484,9 +8533,11 @@
    "fr-FR": "khmer",
    "gl-ES": "lingua khmer",
    "it-IT": "khmer",
+   "nb-NO": "khmer",
    "nl-NL": "Khmer",
    "pt-BR": "Língua khmer",
-   "pt-PT": "Língua khmer"
+   "pt-PT": "Língua khmer",
+   "sv-SE": "khmer"
   },
   "Q7026": {
    "ca-ES": "català",
@@ -7498,9 +8549,11 @@
    "fr-FR": "catalan",
    "gl-ES": "lingua catalá",
    "it-IT": "catalano",
+   "nb-NO": "katalansk",
    "nl-NL": "Catalaans",
    "pt-BR": "língua catalã",
-   "pt-PT": "língua catalã"
+   "pt-PT": "língua catalã",
+   "sv-SE": "katalanska"
   },
   "Q9063": {
    "ca-ES": "eslovè",
@@ -7512,9 +8565,11 @@
    "fr-FR": "slovène",
    "gl-ES": "lingua eslovena",
    "it-IT": "sloveno",
+   "nb-NO": "slovensk",
    "nl-NL": "Sloveens",
    "pt-BR": "língua eslovena",
-   "pt-PT": "língua eslovena"
+   "pt-PT": "língua eslovena",
+   "sv-SE": "slovenska"
   },
   "Q837": {
    "ca-ES": "Nepal",
@@ -7526,9 +8581,11 @@
    "fr-FR": "Népal",
    "gl-ES": "Nepal",
    "it-IT": "Nepal",
+   "nb-NO": "Nepal",
    "nl-NL": "Nepal",
    "pt-BR": "Nepal",
-   "pt-PT": "Nepal"
+   "pt-PT": "Nepal",
+   "sv-SE": "Nepal"
   },
   "Q33823": {
    "ca-ES": "nepalès",
@@ -7540,9 +8597,11 @@
    "fr-FR": "népalais",
    "gl-ES": "Lingua nepalesa",
    "it-IT": "nepalese",
+   "nb-NO": "nepali",
    "nl-NL": "Nepalees",
    "pt-BR": "língua nepali",
-   "pt-PT": "língua nepali"
+   "pt-PT": "língua nepali",
+   "sv-SE": "nepali"
   },
   "Q711": {
    "ca-ES": "Mongòlia",
@@ -7554,9 +8613,11 @@
    "fr-FR": "Mongolie",
    "gl-ES": "Mongolia",
    "it-IT": "Mongolia",
+   "nb-NO": "Mongolia",
    "nl-NL": "Mongolië",
    "pt-BR": "Mongólia",
-   "pt-PT": "Mongólia"
+   "pt-PT": "Mongólia",
+   "sv-SE": "Mongoliet"
   },
   "Q9246": {
    "ca-ES": "mongol",
@@ -7568,9 +8629,11 @@
    "fr-FR": "mongol",
    "gl-ES": "lingua mongol",
    "it-IT": "mongolo",
+   "nb-NO": "mongolsk",
    "nl-NL": "Mongools",
    "pt-BR": "Língua mongol",
-   "pt-PT": "Língua mongol"
+   "pt-PT": "Língua mongol",
+   "sv-SE": "mongoliska"
   },
   "Q236": {
    "ca-ES": "Montenegro",
@@ -7582,9 +8645,11 @@
    "fr-FR": "Monténégro",
    "gl-ES": "Montenegro",
    "it-IT": "Montenegro",
+   "nb-NO": "Montenegro",
    "nl-NL": "Montenegro",
    "pt-BR": "Montenegro",
-   "pt-PT": "Montenegro"
+   "pt-PT": "Montenegro",
+   "sv-SE": "Montenegro"
   },
   "Q8821": {
    "ca-ES": "montenegrí",
@@ -7596,9 +8661,11 @@
    "fr-FR": "monténégrin",
    "gl-ES": "lingua montenegrina",
    "it-IT": "montenegrino",
+   "nb-NO": "montenegrinsk",
    "nl-NL": "Montenegrijns",
    "pt-BR": "língua montenegrina",
-   "pt-PT": "língua montenegrina"
+   "pt-PT": "língua montenegrina",
+   "sv-SE": "montenegrinska"
   },
   "Q813": {
    "ca-ES": "Kirguizstan",
@@ -7610,9 +8677,11 @@
    "fr-FR": "Kirghizistan",
    "gl-ES": "Kirguizistán",
    "it-IT": "Kirghizistan",
+   "nb-NO": "Kirgisistan",
    "nl-NL": "Kirgizië",
    "pt-BR": "Quirguistão",
-   "pt-PT": "Quirguistão"
+   "pt-PT": "Quirguistão",
+   "sv-SE": "Kirgizistan"
   },
   "Q9255": {
    "ca-ES": "kirguís",
@@ -7624,9 +8693,11 @@
    "fr-FR": "kirghize",
    "gl-ES": "kirguiz",
    "it-IT": "kirghiso",
+   "nb-NO": "kirgisisk",
    "nl-NL": "Kirgizisch",
    "pt-BR": "Língua quirguiz",
-   "pt-PT": "quirguiz"
+   "pt-PT": "quirguiz",
+   "sv-SE": "kirgiziska"
   },
   "Q819": {
    "ca-ES": "Laos",
@@ -7638,9 +8709,11 @@
    "fr-FR": "Laos",
    "gl-ES": "Laos",
    "it-IT": "Laos",
+   "nb-NO": "Laos",
    "nl-NL": "Laos",
    "pt-BR": "Laos",
-   "pt-PT": "Laos"
+   "pt-PT": "Laos",
+   "sv-SE": "Laos"
   },
   "Q9211": {
    "ca-ES": "laosià",
@@ -7652,9 +8725,11 @@
    "fr-FR": "lao",
    "gl-ES": "Lingua laosiana",
    "it-IT": "lao",
+   "nb-NO": "laotisk",
    "nl-NL": "Laotiaans",
    "pt-BR": "lau",
-   "pt-PT": "Língua laociana"
+   "pt-PT": "Língua laociana",
+   "sv-SE": "lao"
   },
   "Q9228": {
    "ca-ES": "birmà",
@@ -7666,9 +8741,11 @@
    "fr-FR": "birman",
    "gl-ES": "lingua birmana",
    "it-IT": "birmano",
+   "nb-NO": "burmesisk",
    "nl-NL": "Birmaans",
    "pt-BR": "Língua birmanesa",
-   "pt-PT": "birmanês"
+   "pt-PT": "birmanês",
+   "sv-SE": "burmesiska"
   },
   "Q347": {
    "ca-ES": "Liechtenstein",
@@ -7680,9 +8757,11 @@
    "fr-FR": "Liechtenstein",
    "gl-ES": "Liechtenstein",
    "it-IT": "Liechtenstein",
+   "nb-NO": "Liechtenstein",
    "nl-NL": "Liechtenstein",
    "pt-BR": "Liechtenstein",
-   "pt-PT": "Liechtenstein"
+   "pt-PT": "Liechtenstein",
+   "sv-SE": "Liechtenstein"
   },
   "Q238": {
    "ca-ES": "San Marino",
@@ -7694,9 +8773,11 @@
    "fr-FR": "Saint-Marin",
    "gl-ES": "San Marino",
    "it-IT": "San Marino",
+   "nb-NO": "San Marino",
    "nl-NL": "San Marino",
    "pt-BR": "San Marino",
-   "pt-PT": "San Marino"
+   "pt-PT": "San Marino",
+   "sv-SE": "San Marino"
   },
   "Q265": {
    "ca-ES": "Uzbekistan",
@@ -7708,9 +8789,11 @@
    "fr-FR": "Ouzbékistan",
    "gl-ES": "Uzbekistán",
    "it-IT": "Uzbekistan",
+   "nb-NO": "Usbekistan",
    "nl-NL": "Oezbekistan",
    "pt-BR": "Uzbequistão",
-   "pt-PT": "Usbequistão"
+   "pt-PT": "Usbequistão",
+   "sv-SE": "Uzbekistan"
   },
   "Q9264": {
    "ca-ES": "uzbek",
@@ -7722,9 +8805,11 @@
    "fr-FR": "ouzbek",
    "gl-ES": "lingua uzbeka",
    "it-IT": "uzbeco",
+   "nb-NO": "usbekisk",
    "nl-NL": "Oezbeeks",
    "pt-BR": "língua uzbeque",
-   "pt-PT": "língua uzbeque"
+   "pt-PT": "língua uzbeque",
+   "sv-SE": "uzbekiska"
   },
   "Q863": {
    "ca-ES": "Tadjikistan",
@@ -7736,9 +8821,11 @@
    "fr-FR": "Tadjikistan",
    "gl-ES": "Tadjiikistán",
    "it-IT": "Tagikistan",
+   "nb-NO": "Tadsjikistan",
    "nl-NL": "Tadzjikistan",
    "pt-BR": "Tajiquistão",
-   "pt-PT": "Tajiquistão"
+   "pt-PT": "Tajiquistão",
+   "sv-SE": "Tadzjikistan"
   },
   "Q9260": {
    "ca-ES": "tadjik",
@@ -7750,9 +8837,11 @@
    "fr-FR": "tadjik",
    "gl-ES": "Lingua taxica",
    "it-IT": "tagico",
+   "nb-NO": "tadsjikisk",
    "nl-NL": "Tadzjieks",
    "pt-BR": "tadjique",
-   "pt-PT": "tadjique"
+   "pt-PT": "tadjique",
+   "sv-SE": "tadzjikiska"
   },
   "Q917": {
    "ca-ES": "Bhutan",
@@ -7764,9 +8853,11 @@
    "fr-FR": "Bhoutan",
    "gl-ES": "Bután",
    "it-IT": "Bhutan",
+   "nb-NO": "Bhutan",
    "nl-NL": "Bhutan",
    "pt-BR": "Butão",
-   "pt-PT": "Butão"
+   "pt-PT": "Butão",
+   "sv-SE": "Bhutan"
   },
   "Q33081": {
    "ca-ES": "dzongkha",
@@ -7778,9 +8869,11 @@
    "fr-FR": "dzongkha",
    "gl-ES": "Lingua dzongkha",
    "it-IT": "dzongkha",
+   "nb-NO": "dzongkha",
    "nl-NL": "Dzongkha",
    "pt-BR": "Língua butanesa",
-   "pt-PT": "língua butanesa"
+   "pt-PT": "língua butanesa",
+   "sv-SE": "dzongkha"
   },
   "Q874": {
    "ca-ES": "Turkmenistan",
@@ -7792,9 +8885,11 @@
    "fr-FR": "Turkménistan",
    "gl-ES": "Turkmenistán",
    "it-IT": "Turkmenistan",
+   "nb-NO": "Turkmenistan",
    "nl-NL": "Turkmenistan",
    "pt-BR": "Turcomenistão",
-   "pt-PT": "Turquemenistão"
+   "pt-PT": "Turquemenistão",
+   "sv-SE": "Turkmenistan"
   },
   "Q9267": {
    "ca-ES": "turcman",
@@ -7806,9 +8901,11 @@
    "fr-FR": "turkmène",
    "gl-ES": "Lingua turcomá",
    "it-IT": "turkmeno",
+   "nb-NO": "turkmensk",
    "nl-NL": "Turkmeens",
    "pt-BR": "Língua turcomena",
-   "pt-PT": "Língua turcomena"
+   "pt-PT": "Língua turcomena",
+   "sv-SE": "turkmeniska"
   },
   "Q826": {
    "ca-ES": "Maldives",
@@ -7820,9 +8917,11 @@
    "fr-FR": "Maldives",
    "gl-ES": "Maldivas",
    "it-IT": "Maldive",
+   "nb-NO": "Maldivene",
    "nl-NL": "Malediven",
    "pt-BR": "Maldivas",
-   "pt-PT": "Maldivas"
+   "pt-PT": "Maldivas",
+   "sv-SE": "Maldiverna"
   },
   "Q32656": {
    "ca-ES": "divehi",
@@ -7834,9 +8933,11 @@
    "fr-FR": "maldivien",
    "gl-ES": "lingua maldivana",
    "it-IT": "maldiviano",
+   "nb-NO": "dhivehi",
    "nl-NL": "Maldivisch",
    "pt-BR": "Língua divehi",
-   "pt-PT": "Língua divehi"
+   "pt-PT": "Língua divehi",
+   "sv-SE": "divehi"
   },
   "Q730": {
    "ca-ES": "Surinam",
@@ -7848,9 +8949,11 @@
    "fr-FR": "Suriname",
    "gl-ES": "Suriname",
    "it-IT": "Suriname",
+   "nb-NO": "Surinam",
    "nl-NL": "Suriname",
    "pt-BR": "Suriname",
-   "pt-PT": "Suriname"
+   "pt-PT": "Suriname",
+   "sv-SE": "Surinam"
   },
   "Q7411": {
    "ca-ES": "neerlandès",
@@ -7862,9 +8965,11 @@
    "fr-FR": "néerlandais",
    "gl-ES": "lingua neerlandesa",
    "it-IT": "olandese",
+   "nb-NO": "nederlandsk",
    "nl-NL": "Nederlands",
    "pt-BR": "neerlandês",
-   "pt-PT": "neerlandês"
+   "pt-PT": "neerlandês",
+   "sv-SE": "nederländska"
   }
  },
  "kinds": {

@@ -16,7 +16,9 @@
     "pt-PT": "Quantos corações tem um polvo?",
     "ca-ES": "Quants cors té un pop?",
     "gl-ES": "Cantos corazóns ten un polbo?",
-    "eu-ES": "Zenbat bihotz ditu olagarro batek?"
+    "eu-ES": "Zenbat bihotz ditu olagarro batek?",
+    "sv-SE": "Hur många hjärtan har en bläckfisk?",
+    "nb-NO": "Hvor mange hjerter har en blekksprut?"
    },
    "options": {
     "en-US": [
@@ -78,6 +80,16 @@
      "3",
      "1",
      "8"
+    ],
+    "sv-SE": [
+     "3",
+     "1",
+     "8"
+    ],
+    "nb-NO": [
+     "3",
+     "1",
+     "8"
     ]
    }
   },
@@ -96,7 +108,9 @@
     "pt-PT": "Qual é o único mamífero que voa a sério?",
     "ca-ES": "Quin és l'únic mamífer que pot volar de debò?",
     "gl-ES": "Cal é o único mamífero que pode voar de verdade?",
-    "eu-ES": "Zein da benetan hegan egin dezakeen ugaztun bakarra?"
+    "eu-ES": "Zein da benetan hegan egin dezakeen ugaztun bakarra?",
+    "sv-SE": "Vilket är det enda däggdjuret som verkligen kan flyga?",
+    "nb-NO": "Hvilket er det eneste pattedyret som virkelig kan fly?"
    },
    "options": {
     "en-US": [
@@ -158,6 +172,16 @@
      "saguzarra",
      "katagorri hegalaria",
      "pinguinoa"
+    ],
+    "sv-SE": [
+     "fladdermusen",
+     "flygekorren",
+     "pingvinen"
+    ],
+    "nb-NO": [
+     "flaggermusen",
+     "flygeekornet",
+     "pingvinen"
     ]
    }
   },
@@ -176,7 +200,9 @@
     "pt-PT": "Quantas patas tem uma aranha?",
     "ca-ES": "Quantes potes té una aranya?",
     "gl-ES": "Cantas patas ten unha araña?",
-    "eu-ES": "Zenbat hanka ditu armiarma batek?"
+    "eu-ES": "Zenbat hanka ditu armiarma batek?",
+    "sv-SE": "Hur många ben har en spindel?",
+    "nb-NO": "Hvor mange bein har en edderkopp?"
    },
    "options": {
     "en-US": [
@@ -235,6 +261,16 @@
      "10"
     ],
     "eu-ES": [
+     "8",
+     "6",
+     "10"
+    ],
+    "sv-SE": [
+     "8",
+     "6",
+     "10"
+    ],
+    "nb-NO": [
      "8",
      "6",
      "10"
@@ -256,7 +292,9 @@
     "pt-PT": "Quantas patas tem um inseto?",
     "ca-ES": "Quantes potes té un insecte?",
     "gl-ES": "Cantas patas ten un insecto?",
-    "eu-ES": "Zenbat hanka ditu intsektu batek?"
+    "eu-ES": "Zenbat hanka ditu intsektu batek?",
+    "sv-SE": "Hur många ben har en insekt?",
+    "nb-NO": "Hvor mange bein har et insekt?"
    },
    "options": {
     "en-US": [
@@ -318,6 +356,16 @@
      "6",
      "8",
      "4"
+    ],
+    "sv-SE": [
+     "6",
+     "8",
+     "4"
+    ],
+    "nb-NO": [
+     "6",
+     "8",
+     "4"
     ]
    }
   },
@@ -336,7 +384,9 @@
     "pt-PT": "De que cor é a pele do urso-polar debaixo do pelo?",
     "ca-ES": "De quin color és la pell de l'ós polar sota el pelatge?",
     "gl-ES": "De que cor é a pel do oso polar debaixo do pelo?",
-    "eu-ES": "Zer kolore du hartz zuriaren larruak ilearen azpian?"
+    "eu-ES": "Zer kolore du hartz zuriaren larruak ilearen azpian?",
+    "sv-SE": "Vilken färg har isbjörnens hud under pälsen?",
+    "nb-NO": "Hvilken farge har isbjørnens hud under pelsen?"
    },
    "options": {
     "en-US": [
@@ -398,6 +448,16 @@
      "beltza",
      "zuria",
      "arrosa"
+    ],
+    "sv-SE": [
+     "svart",
+     "vit",
+     "rosa"
+    ],
+    "nb-NO": [
+     "svart",
+     "hvit",
+     "rosa"
     ]
    }
   },
@@ -416,7 +476,9 @@
     "pt-PT": "Qual é o maior animal que alguma vez existiu?",
     "ca-ES": "Quin és l'animal més gran que ha existit mai?",
     "gl-ES": "Cal é o animal máis grande que existiu nunca?",
-    "eu-ES": "Zein da inoiz bizi izan den animaliarik handiena?"
+    "eu-ES": "Zein da inoiz bizi izan den animaliarik handiena?",
+    "sv-SE": "Vilket är det största djuret som någonsin har levt?",
+    "nb-NO": "Hvilket er det største dyret som noen gang har levd?"
    },
    "options": {
     "en-US": [
@@ -478,6 +540,16 @@
      "balea urdina",
      "Afrikako elefantea",
      "tiranosauroa"
+    ],
+    "sv-SE": [
+     "blåvalen",
+     "den afrikanska elefanten",
+     "Tyrannosaurus rex"
+    ],
+    "nb-NO": [
+     "blåhvalen",
+     "den afrikanske elefanten",
+     "Tyrannosaurus rex"
     ]
    }
   },
@@ -496,7 +568,9 @@
     "pt-PT": "Qual ave põe os maiores ovos?",
     "ca-ES": "Quin ocell pon els ous més grossos?",
     "gl-ES": "Que ave pon os ovos máis grandes?",
-    "eu-ES": "Zein hegaztik erruten ditu arrautzarik handienak?"
+    "eu-ES": "Zein hegaztik erruten ditu arrautzarik handienak?",
+    "sv-SE": "Vilken fågel lägger de största äggen?",
+    "nb-NO": "Hvilken fugl legger de største eggene?"
    },
    "options": {
     "en-US": [
@@ -558,6 +632,16 @@
      "ostruka",
      "arranoa",
      "beltxarga"
+    ],
+    "sv-SE": [
+     "strutsen",
+     "örnen",
+     "svanen"
+    ],
+    "nb-NO": [
+     "strutsen",
+     "ørnen",
+     "svanen"
     ]
    }
   },
@@ -576,7 +660,9 @@
     "pt-PT": "Que tipo de animal é uma baleia?",
     "ca-ES": "Quina mena d'animal és una balena?",
     "gl-ES": "Que tipo de animal é unha balea?",
-    "eu-ES": "Zer animalia mota da balea?"
+    "eu-ES": "Zer animalia mota da balea?",
+    "sv-SE": "Vilken sorts djur är en val?",
+    "nb-NO": "Hva slags dyr er en hval?"
    },
    "options": {
     "en-US": [
@@ -638,6 +724,16 @@
      "ugaztuna",
      "arraina",
      "narrastia"
+    ],
+    "sv-SE": [
+     "ett däggdjur",
+     "en fisk",
+     "ett kräldjur"
+    ],
+    "nb-NO": [
+     "et pattedyr",
+     "en fisk",
+     "et krypdyr"
     ]
    }
   },
@@ -656,7 +752,9 @@
     "pt-PT": "Que tipo de animal é um pinguim?",
     "ca-ES": "Quina mena d'animal és un pingüí?",
     "gl-ES": "Que tipo de animal é un pingüín?",
-    "eu-ES": "Zer animalia mota da pinguinoa?"
+    "eu-ES": "Zer animalia mota da pinguinoa?",
+    "sv-SE": "Vilken sorts djur är en pingvin?",
+    "nb-NO": "Hva slags dyr er en pingvin?"
    },
    "options": {
     "en-US": [
@@ -718,6 +816,16 @@
      "hegaztia",
      "ugaztuna",
      "arraina"
+    ],
+    "sv-SE": [
+     "en fågel",
+     "ett däggdjur",
+     "en fisk"
+    ],
+    "nb-NO": [
+     "en fugl",
+     "et pattedyr",
+     "en fisk"
     ]
    }
   },
@@ -736,7 +844,9 @@
     "pt-PT": "Que tipo de animal é um cavalo-marinho?",
     "ca-ES": "Quina mena d'animal és un cavallet de mar?",
     "gl-ES": "Que tipo de animal é un cabaliño de mar?",
-    "eu-ES": "Zer animalia mota da itsas zalditxoa?"
+    "eu-ES": "Zer animalia mota da itsas zalditxoa?",
+    "sv-SE": "Vilken sorts djur är en sjöhäst?",
+    "nb-NO": "Hva slags dyr er en sjøhest?"
    },
    "options": {
     "en-US": [
@@ -798,6 +908,16 @@
      "arraina",
      "ugaztuna",
      "intsektua"
+    ],
+    "sv-SE": [
+     "en fisk",
+     "ett däggdjur",
+     "en insekt"
+    ],
+    "nb-NO": [
+     "en fisk",
+     "et pattedyr",
+     "et insekt"
     ]
    }
   },
@@ -816,7 +936,9 @@
     "pt-PT": "Que gás as plantas retiram do ar para crescer?",
     "ca-ES": "Quin gas prenen les plantes de l'aire per créixer?",
     "gl-ES": "Que gas toman as plantas do aire para medrar?",
-    "eu-ES": "Zein gas hartzen dute landareek airetik hazteko?"
+    "eu-ES": "Zein gas hartzen dute landareek airetik hazteko?",
+    "sv-SE": "Vilken gas tar växter upp från luften för att växa?",
+    "nb-NO": "Hvilken gass tar planter opp fra lufta for å vokse?"
    },
    "options": {
     "en-US": [
@@ -878,6 +1000,16 @@
      "karbono dioxidoa",
      "oxigenoa",
      "helioa"
+    ],
+    "sv-SE": [
+     "koldioxid",
+     "syre",
+     "helium"
+    ],
+    "nb-NO": [
+     "karbondioksid",
+     "oksygen",
+     "helium"
     ]
    }
   },
@@ -896,7 +1028,9 @@
     "pt-PT": "Mais ou menos quantos ossos tem um adulto?",
     "ca-ES": "Uns quants ossos té una persona adulta?",
     "gl-ES": "Arredor de cantos ósos ten unha persoa adulta?",
-    "eu-ES": "Gutxi gorabehera zenbat hezur ditu heldu batek?"
+    "eu-ES": "Gutxi gorabehera zenbat hezur ditu heldu batek?",
+    "sv-SE": "Ungefär hur många ben har en vuxen människa?",
+    "nb-NO": "Omtrent hvor mange knokler har et voksent menneske?"
    },
    "options": {
     "en-US": [
@@ -958,6 +1092,16 @@
      "206",
      "106",
      "306"
+    ],
+    "sv-SE": [
+     "206",
+     "106",
+     "306"
+    ],
+    "nb-NO": [
+     "206",
+     "106",
+     "306"
     ]
    }
   },
@@ -976,7 +1120,9 @@
     "pt-PT": "Qual é o maior órgão do corpo humano?",
     "ca-ES": "Quin és l'òrgan més gran del cos humà?",
     "gl-ES": "Cal é o órgano máis grande do corpo humano?",
-    "eu-ES": "Zein da giza gorputzeko organorik handiena?"
+    "eu-ES": "Zein da giza gorputzeko organorik handiena?",
+    "sv-SE": "Vilket är människokroppens största organ?",
+    "nb-NO": "Hva er menneskekroppens største organ?"
    },
    "options": {
     "en-US": [
@@ -1038,6 +1184,16 @@
      "azala",
      "gibela",
      "garuna"
+    ],
+    "sv-SE": [
+     "huden",
+     "levern",
+     "hjärnan"
+    ],
+    "nb-NO": [
+     "huden",
+     "leveren",
+     "hjernen"
     ]
    }
   },
@@ -1056,7 +1212,9 @@
     "pt-PT": "Qual é o material natural mais duro?",
     "ca-ES": "Quin és el material natural més dur?",
     "gl-ES": "Cal é o material natural máis duro?",
-    "eu-ES": "Zein da naturako materialik gogorrena?"
+    "eu-ES": "Zein da naturako materialik gogorrena?",
+    "sv-SE": "Vilket är det hårdaste materialet i naturen?",
+    "nb-NO": "Hva er det hardeste materialet i naturen?"
    },
    "options": {
     "en-US": [
@@ -1118,6 +1276,16 @@
      "diamantea",
      "urrea",
      "burdina"
+    ],
+    "sv-SE": [
+     "diamant",
+     "guld",
+     "järn"
+    ],
+    "nb-NO": [
+     "diamant",
+     "gull",
+     "jern"
     ]
    }
   },
@@ -1136,7 +1304,9 @@
     "pt-PT": "Mais ou menos quanto tempo demora a luz do sol a chegar à Terra?",
     "ca-ES": "Més o menys quant triga la llum del sol a arribar a la Terra?",
     "gl-ES": "Máis ou menos canto tarda a luz do sol en chegar á Terra?",
-    "eu-ES": "Gutxi gorabehera zenbat behar du eguzkiaren argiak Lurrera iristeko?"
+    "eu-ES": "Gutxi gorabehera zenbat behar du eguzkiaren argiak Lurrera iristeko?",
+    "sv-SE": "Ungefär hur lång tid tar det för solljuset att nå jorden?",
+    "nb-NO": "Omtrent hvor lang tid bruker sollyset på å nå jorda?"
    },
    "options": {
     "en-US": [
@@ -1198,6 +1368,16 @@
      "8 minutu",
      "8 segundo",
      "8 ordu"
+    ],
+    "sv-SE": [
+     "8 minuter",
+     "8 sekunder",
+     "8 timmar"
+    ],
+    "nb-NO": [
+     "8 minutter",
+     "8 sekunder",
+     "8 timer"
     ]
    }
   },
@@ -1216,7 +1396,9 @@
     "pt-PT": "Qual é o maior oceano?",
     "ca-ES": "Quin és l'oceà més gran?",
     "gl-ES": "Cal é o océano máis grande?",
-    "eu-ES": "Zein da ozeanorik handiena?"
+    "eu-ES": "Zein da ozeanorik handiena?",
+    "sv-SE": "Vilket är det största havet?",
+    "nb-NO": "Hvilket er det største havet?"
    },
    "options": {
     "en-US": [
@@ -1278,6 +1460,16 @@
      "Ozeano Barea",
      "Ozeano Atlantikoa",
      "Ozeano Indikoa"
+    ],
+    "sv-SE": [
+     "Stilla havet",
+     "Atlanten",
+     "Indiska oceanen"
+    ],
+    "nb-NO": [
+     "Stillehavet",
+     "Atlanterhavet",
+     "Det indiske hav"
     ]
    }
   },
@@ -1296,7 +1488,9 @@
     "pt-PT": "Qual é o continente mais frio?",
     "ca-ES": "Quin és el continent més fred?",
     "gl-ES": "Cal é o continente máis frío?",
-    "eu-ES": "Zein da kontinenterik hotzena?"
+    "eu-ES": "Zein da kontinenterik hotzena?",
+    "sv-SE": "Vilken är den kallaste kontinenten?",
+    "nb-NO": "Hvilket er det kaldeste kontinentet?"
    },
    "options": {
     "en-US": [
@@ -1358,6 +1552,16 @@
      "Antartika",
      "Europa",
      "Asia"
+    ],
+    "sv-SE": [
+     "Antarktis",
+     "Europa",
+     "Asien"
+    ],
+    "nb-NO": [
+     "Antarktis",
+     "Europa",
+     "Asia"
     ]
    }
   },
@@ -1376,7 +1580,9 @@
     "pt-PT": "Qual é a montanha mais alta acima do nível do mar?",
     "ca-ES": "Quina és la muntanya més alta sobre el nivell del mar?",
     "gl-ES": "Cal é a montaña máis alta sobre o nivel do mar?",
-    "eu-ES": "Zein da itsas mailaren gaineko mendirik altuena?"
+    "eu-ES": "Zein da itsas mailaren gaineko mendirik altuena?",
+    "sv-SE": "Vilket är det högsta berget över havet?",
+    "nb-NO": "Hvilket er det høyeste fjellet over havet?"
    },
    "options": {
     "en-US": [
@@ -1438,6 +1644,16 @@
      "Everest",
      "K2",
      "Kilimanjaro"
+    ],
+    "sv-SE": [
+     "Mount Everest",
+     "K2",
+     "Kilimanjaro"
+    ],
+    "nb-NO": [
+     "Mount Everest",
+     "K2",
+     "Kilimanjaro"
     ]
    }
   },
@@ -1456,7 +1672,9 @@
     "pt-PT": "Qual é o país mais pequeno do mundo?",
     "ca-ES": "Quin és el país més petit del món?",
     "gl-ES": "Cal é o país máis pequeno do mundo?",
-    "eu-ES": "Zein da munduko herrialderik txikiena?"
+    "eu-ES": "Zein da munduko herrialderik txikiena?",
+    "sv-SE": "Vilket är världens minsta land?",
+    "nb-NO": "Hvilket er verdens minste land?"
    },
    "options": {
     "en-US": [
@@ -1518,6 +1736,16 @@
      "Vatikano Hiria",
      "Monako",
      "Luxenburgo"
+    ],
+    "sv-SE": [
+     "Vatikanstaten",
+     "Monaco",
+     "Luxemburg"
+    ],
+    "nb-NO": [
+     "Vatikanstaten",
+     "Monaco",
+     "Luxembourg"
     ]
    }
   },
@@ -1536,7 +1764,9 @@
     "pt-PT": "Que país tem a forma de uma bota?",
     "ca-ES": "Quin país té forma de bota?",
     "gl-ES": "Que país ten forma de bota?",
-    "eu-ES": "Zein herrialdek du bota baten forma?"
+    "eu-ES": "Zein herrialdek du bota baten forma?",
+    "sv-SE": "Vilket land är format som en stövel?",
+    "nb-NO": "Hvilket land er formet som en støvel?"
    },
    "options": {
     "en-US": [
@@ -1598,6 +1828,16 @@
      "Italia",
      "Espainia",
      "Grezia"
+    ],
+    "sv-SE": [
+     "Italien",
+     "Spanien",
+     "Grekland"
+    ],
+    "nb-NO": [
+     "Italia",
+     "Spania",
+     "Hellas"
     ]
    }
   },
@@ -1616,7 +1856,9 @@
     "pt-PT": "Em que continente fica o deserto do Sara?",
     "ca-ES": "A quin continent és el desert del Sàhara?",
     "gl-ES": "En que continente está o deserto do Sáhara?",
-    "eu-ES": "Zein kontinentetan dago Sahara basamortua?"
+    "eu-ES": "Zein kontinentetan dago Sahara basamortua?",
+    "sv-SE": "På vilken kontinent ligger öknen Sahara?",
+    "nb-NO": "På hvilket kontinent ligger Sahara-ørkenen?"
    },
    "options": {
     "en-US": [
@@ -1678,6 +1920,16 @@
      "Afrika",
      "Asia",
      "Australia"
+    ],
+    "sv-SE": [
+     "Afrika",
+     "Asien",
+     "Australien"
+    ],
+    "nb-NO": [
+     "Afrika",
+     "Asia",
+     "Australia"
     ]
    }
   },
@@ -1696,7 +1948,9 @@
     "pt-PT": "Quem escreveu O Patinho Feio?",
     "ca-ES": "Qui va escriure L'aneguet lleig?",
     "gl-ES": "Quen escribiu O patiño feo?",
-    "eu-ES": "Nork idatzi zuen Ahatetxo itsusia?"
+    "eu-ES": "Nork idatzi zuen Ahatetxo itsusia?",
+    "sv-SE": "Vem skrev Den fula ankungen?",
+    "nb-NO": "Hvem skrev Den stygge andungen?"
    },
    "options": {
     "en-US": [
@@ -1758,6 +2012,16 @@
      "Hans Christian Andersen",
      "Grimm anaiak",
      "Charles Perrault"
+    ],
+    "sv-SE": [
+     "H.C. Andersen",
+     "bröderna Grimm",
+     "Charles Perrault"
+    ],
+    "nb-NO": [
+     "H.C. Andersen",
+     "brødrene Grimm",
+     "Charles Perrault"
     ]
    }
   },
@@ -1776,7 +2040,9 @@
     "pt-PT": "Quem escreveu o conto da Branca de Neve tal como o conhecemos?",
     "ca-ES": "Qui va escriure el conte de la Blancaneu tal com el coneixem?",
     "gl-ES": "Quen escribiu o conto de Brancaneves tal como o coñecemos?",
-    "eu-ES": "Nork idatzi zuen Elurzuri ipuina ezagutzen dugun bezala?"
+    "eu-ES": "Nork idatzi zuen Elurzuri ipuina ezagutzen dugun bezala?",
+    "sv-SE": "Vem skrev ner sagan om Snövit, så som de flesta av oss känner den?",
+    "nb-NO": "Hvem skrev ned eventyret om Snøhvit, slik de fleste av oss kjenner det?"
    },
    "options": {
     "en-US": [
@@ -1838,6 +2104,16 @@
      "Grimm anaiak",
      "Hans Christian Andersen",
      "Esopo"
+    ],
+    "sv-SE": [
+     "bröderna Grimm",
+     "H.C. Andersen",
+     "Aisopos"
+    ],
+    "nb-NO": [
+     "brødrene Grimm",
+     "H.C. Andersen",
+     "Æsop"
     ]
    }
   },
@@ -1856,7 +2132,9 @@
     "pt-PT": "Quantas cordas tem uma guitarra normal?",
     "ca-ES": "Quantes cordes té una guitarra normal?",
     "gl-ES": "Cantas cordas ten unha guitarra normal?",
-    "eu-ES": "Zenbat soka ditu gitarra arrunt batek?"
+    "eu-ES": "Zenbat soka ditu gitarra arrunt batek?",
+    "sv-SE": "Hur många strängar har en vanlig gitarr?",
+    "nb-NO": "Hvor mange strenger har en vanlig gitar?"
    },
    "options": {
     "en-US": [
@@ -1915,6 +2193,16 @@
      "12"
     ],
     "eu-ES": [
+     "6",
+     "4",
+     "12"
+    ],
+    "sv-SE": [
+     "6",
+     "4",
+     "12"
+    ],
+    "nb-NO": [
      "6",
      "4",
      "12"
@@ -1936,7 +2224,9 @@
     "pt-PT": "Quantas teclas tem um piano normal?",
     "ca-ES": "Quantes tecles té un piano normal?",
     "gl-ES": "Cantas teclas ten un piano normal?",
-    "eu-ES": "Zenbat tekla ditu piano arrunt batek?"
+    "eu-ES": "Zenbat tekla ditu piano arrunt batek?",
+    "sv-SE": "Hur många tangenter har ett vanligt piano?",
+    "nb-NO": "Hvor mange tangenter har et vanlig piano?"
    },
    "options": {
     "en-US": [
@@ -1998,6 +2288,16 @@
      "88",
      "66",
      "100"
+    ],
+    "sv-SE": [
+     "88",
+     "66",
+     "100"
+    ],
+    "nb-NO": [
+     "88",
+     "66",
+     "100"
     ]
    }
   },
@@ -2016,7 +2316,9 @@
     "pt-PT": "Como se chama a pessoa que dirige uma orquestra?",
     "ca-ES": "Com es diu la persona que dirigeix una orquestra?",
     "gl-ES": "Como se chama a persoa que dirixe unha orquestra?",
-    "eu-ES": "Nola deitzen da orkestra bat zuzentzen duen pertsona?"
+    "eu-ES": "Nola deitzen da orkestra bat zuzentzen duen pertsona?",
+    "sv-SE": "Vad kallas personen som leder en orkester?",
+    "nb-NO": "Hva kaller man personen som leder et orkester?"
    },
    "options": {
     "en-US": [
@@ -2078,6 +2380,16 @@
      "zuzendaria",
      "konpositorea",
      "bateria-jolea"
+    ],
+    "sv-SE": [
+     "en dirigent",
+     "en kompositör",
+     "en trumslagare"
+    ],
+    "nb-NO": [
+     "en dirigent",
+     "en komponist",
+     "en trommeslager"
     ]
    }
   },
@@ -2096,7 +2408,9 @@
     "pt-PT": "Que cor se obtém ao misturar azul e amarelo?",
     "ca-ES": "Quin color surt si barreges blau i groc?",
     "gl-ES": "Que cor sae ao mesturar azul e amarelo?",
-    "eu-ES": "Zer kolore lortzen da urdina eta horia nahastuta?"
+    "eu-ES": "Zer kolore lortzen da urdina eta horia nahastuta?",
+    "sv-SE": "Vilken färg får du när du blandar blått och gult?",
+    "nb-NO": "Hvilken farge får du når du blander blått og gult?"
    },
    "options": {
     "en-US": [
@@ -2158,6 +2472,16 @@
      "berdea",
      "morea",
      "laranja"
+    ],
+    "sv-SE": [
+     "grön",
+     "lila",
+     "orange"
+    ],
+    "nb-NO": [
+     "grønn",
+     "lilla",
+     "oransje"
     ]
    }
   },
@@ -2176,7 +2500,9 @@
     "pt-PT": "Quantos lados tem um hexágono?",
     "ca-ES": "Quants costats té un hexàgon?",
     "gl-ES": "Cantos lados ten un hexágono?",
-    "eu-ES": "Zenbat alde ditu hexagono batek?"
+    "eu-ES": "Zenbat alde ditu hexagono batek?",
+    "sv-SE": "Hur många sidor har en hexagon?",
+    "nb-NO": "Hvor mange sider har en sekskant?"
    },
    "options": {
     "en-US": [
@@ -2235,6 +2561,16 @@
      "8"
     ],
     "eu-ES": [
+     "6",
+     "5",
+     "8"
+    ],
+    "sv-SE": [
+     "6",
+     "5",
+     "8"
+    ],
+    "nb-NO": [
      "6",
      "5",
      "8"
@@ -2256,7 +2592,9 @@
     "pt-PT": "Quantos minutos tem um dia?",
     "ca-ES": "Quants minuts té un dia?",
     "gl-ES": "Cantos minutos ten un día?",
-    "eu-ES": "Zenbat minutu ditu egun batek?"
+    "eu-ES": "Zenbat minutu ditu egun batek?",
+    "sv-SE": "Hur många minuter finns det på ett dygn?",
+    "nb-NO": "Hvor mange minutter er det i et døgn?"
    },
    "options": {
     "en-US": [
@@ -2315,6 +2653,16 @@
      "1000"
     ],
     "eu-ES": [
+     "1440",
+     "1240",
+     "1000"
+    ],
+    "sv-SE": [
+     "1440",
+     "1240",
+     "1000"
+    ],
+    "nb-NO": [
      "1440",
      "1240",
      "1000"
@@ -2336,7 +2684,9 @@
     "pt-PT": "Quantos jogadores tem uma equipa de futebol em campo?",
     "ca-ES": "Quants jugadors té un equip de futbol al camp?",
     "gl-ES": "Cantos xogadores ten un equipo de fútbol no campo?",
-    "eu-ES": "Zenbat jokalari ditu futbol talde batek zelaian?"
+    "eu-ES": "Zenbat jokalari ditu futbol talde batek zelaian?",
+    "sv-SE": "Hur många spelare har ett fotbollslag på planen?",
+    "nb-NO": "Hvor mange spillere har et fotballag på banen?"
    },
    "options": {
     "en-US": [
@@ -2398,6 +2748,16 @@
      "11",
      "9",
      "7"
+    ],
+    "sv-SE": [
+     "11",
+     "9",
+     "7"
+    ],
+    "nb-NO": [
+     "11",
+     "9",
+     "7"
     ]
    }
   },
@@ -2416,7 +2776,9 @@
     "pt-PT": "Em que país se realizaram os primeiros Jogos Olímpicos, na Antiguidade?",
     "ca-ES": "A quin país es van fer per primer cop els Jocs Olímpics, a l'antiguitat?",
     "gl-ES": "En que país se celebraron por primeira vez os Xogos Olímpicos, na antigüidade?",
-    "eu-ES": "Zein herrialdetan egin ziren lehen aldiz Joko Olinpikoak, antzinaroan?"
+    "eu-ES": "Zein herrialdetan egin ziren lehen aldiz Joko Olinpikoak, antzinaroan?",
+    "sv-SE": "I vilket land hölls de olympiska spelen först, under antiken?",
+    "nb-NO": "I hvilket land ble de olympiske leker holdt første gang, i oldtiden?"
    },
    "options": {
     "en-US": [
@@ -2478,6 +2840,16 @@
      "Grezia",
      "Italia",
      "Egipto"
+    ],
+    "sv-SE": [
+     "Grekland",
+     "Italien",
+     "Egypten"
+    ],
+    "nb-NO": [
+     "Hellas",
+     "Italia",
+     "Egypt"
     ]
    }
   },
@@ -2496,7 +2868,9 @@
     "pt-PT": "De onde vem o nome Emkay?",
     "ca-ES": "D'on ve el nom d'Emkay?",
     "gl-ES": "De onde vén o nome Emkay?",
-    "eu-ES": "Nondik dator Emkay izena?"
+    "eu-ES": "Nondik dator Emkay izena?",
+    "sv-SE": "Var kommer Emkays namn ifrån?",
+    "nb-NO": "Hvor kommer navnet Emkay fra?"
    },
    "options": {
     "en-US": [
@@ -2558,6 +2932,16 @@
      "Mycroft-en Mark 1 eta Mark II",
      "marrazki bizidunetako robot bat",
      "perretxiko mota bat"
+    ],
+    "sv-SE": [
+     "Mycrofts Mark 1 och Mark II",
+     "en robot i en tecknad film",
+     "en sorts svamp"
+    ],
+    "nb-NO": [
+     "Mycrofts Mark 1 og Mark II",
+     "en robot i en tegnefilm",
+     "en slags sopp"
     ]
    }
   },
@@ -2576,7 +2960,9 @@
     "pt-PT": "Em que assistente de voz de código aberto se baseia o Emkay?",
     "ca-ES": "Sobre quin assistent de veu de codi obert està fet l'Emkay?",
     "gl-ES": "Sobre que asistente de voz de código aberto está feito Emkay?",
-    "eu-ES": "Zein kode irekiko ahots-laguntzailetan oinarritzen da Emkay?"
+    "eu-ES": "Zein kode irekiko ahots-laguntzailetan oinarritzen da Emkay?",
+    "sv-SE": "Vilken röstassistent med öppen källkod är Emkay byggd på?",
+    "nb-NO": "Hvilken stemmeassistent med åpen kildekode er Emkay bygget på?"
    },
    "options": {
     "en-US": [
@@ -2638,6 +3024,16 @@
      "OpenVoiceOS",
      "Alexa",
      "Siri"
+    ],
+    "sv-SE": [
+     "OpenVoiceOS",
+     "Alexa",
+     "Siri"
+    ],
+    "nb-NO": [
+     "OpenVoiceOS",
+     "Alexa",
+     "Siri"
     ]
    }
   },
@@ -2656,7 +3052,9 @@
     "pt-PT": "Onde é que o Emkay pensa, se não escolheres outra coisa?",
     "ca-ES": "On pensa l'Emkay, si no tries una altra cosa?",
     "gl-ES": "Onde pensa Emkay, se non escolles outra cousa?",
-    "eu-ES": "Non pentsatzen du Emkayk, beste ezer aukeratzen ez baduzu?"
+    "eu-ES": "Non pentsatzen du Emkayk, beste ezer aukeratzen ez baduzu?",
+    "sv-SE": "Var tänker Emkay, om du inte väljer något annat?",
+    "nb-NO": "Hvor tenker Emkay, med mindre du velger noe annet?"
    },
    "options": {
     "en-US": [
@@ -2718,6 +3116,16 @@
      "hementxe, gailuan bertan",
      "datu-zentro handi batean",
      "Ilargian"
+    ],
+    "sv-SE": [
+     "här på enheten",
+     "i ett stort datacenter",
+     "på månen"
+    ],
+    "nb-NO": [
+     "her på enheten",
+     "i et stort datasenter",
+     "på månen"
     ]
    }
   },
@@ -2736,7 +3144,9 @@
     "pt-PT": "De que assistente de voz anterior nasceu o OpenVoiceOS?",
     "ca-ES": "De quin assistent de veu anterior va néixer OpenVoiceOS?",
     "gl-ES": "De que asistente de voz anterior naceu OpenVoiceOS?",
-    "eu-ES": "Zein ahots-laguntzaile zaharragotatik sortu zen OpenVoiceOS?"
+    "eu-ES": "Zein ahots-laguntzaile zaharragotatik sortu zen OpenVoiceOS?",
+    "sv-SE": "Ur vilken tidigare röstassistent växte OpenVoiceOS fram?",
+    "nb-NO": "Hvilken tidligere stemmeassistent vokste OpenVoiceOS ut av?"
    },
    "options": {
     "en-US": [
@@ -2798,6 +3208,16 @@
      "Mycroft",
      "Sherlock",
      "Watson"
+    ],
+    "sv-SE": [
+     "Mycroft",
+     "Sherlock",
+     "Watson"
+    ],
+    "nb-NO": [
+     "Mycroft",
+     "Sherlock",
+     "Watson"
     ]
    }
   },
@@ -2816,7 +3236,9 @@
     "pt-PT": "O que se diz para acordar o Emkay?",
     "ca-ES": "Què es diu per despertar l'Emkay?",
     "gl-ES": "Que se di para espertar a Emkay?",
-    "eu-ES": "Zer esaten da Emkay esnatzeko?"
+    "eu-ES": "Zer esaten da Emkay esnatzeko?",
+    "sv-SE": "Vad säger du för att väcka Emkay?",
+    "nb-NO": "Hva sier du for å vekke Emkay?"
    },
    "options": {
     "en-US": [
@@ -2877,6 +3299,16 @@
     "eu-ES": [
      "hey Emkay",
      "ireki zaitez, sesamo",
+     "abrakadabra"
+    ],
+    "sv-SE": [
+     "hey Emkay",
+     "Sesam, öppna dig",
+     "abrakadabra"
+    ],
+    "nb-NO": [
+     "hey Emkay",
+     "Sesam, sesam, lukk deg opp",
      "abrakadabra"
     ]
    }

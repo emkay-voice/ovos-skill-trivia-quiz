@@ -32,7 +32,7 @@ def fields(path):
 
 def test_all_emkay_languages():
     assert LANGS == ["ca-ES", "da-DK", "de-DE", "en-US", "es-ES", "eu-ES", "fr-FR", "gl-ES",
-                     "it-IT", "nl-NL", "pt-BR", "pt-PT"]
+                     "it-IT", "nb-NO", "nl-NL", "pt-BR", "pt-PT", "sv-SE"]
 
 
 @pytest.mark.parametrize("lang", LANGS)

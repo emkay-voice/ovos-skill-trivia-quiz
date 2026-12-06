@@ -29,9 +29,11 @@ from ovos_bus_client.message import Message
 from ovos_bus_client.session import SessionManager
 from ovos_utils.ocp import MediaEntry, MediaType, PlaybackType, PlayerState, Playlist
 from ovos_workshop.decorators import intent_handler, ocp_featured_media, ocp_search
+from ovos_workshop.skills.converse import ConversationalSkill
 from ovos_workshop.skills.common_play import OVOSCommonPlaybackSkill
 from numtag import Reason, UnsupportedLanguageError, tag_numbers
 
+from .asking import Asking
 from . import trivia as T
 from .screen import QuizScreen, choices, text, text_block, GREY
 
@@ -72,6 +74,7 @@ def stoppable(handler):
         state["active"].add(sid)
         state["requested"].discard(sid)
         state["local"].sid = sid
+        state["local"].message = message
         try:
             return handler(self, message, *args)
         except QuizStopped:
@@ -86,6 +89,8 @@ def stoppable(handler):
             state["active"].discard(sid)
             state["requested"].discard(sid)
             state["local"].sid = None
+            state["local"].message = None
+            self.leave()
     return wrapper
 
 
@@ -103,7 +108,7 @@ def question_picture(question_text, category_name, category, options, picked=Non
 ICON = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-trivia-quiz/main/icon.png"
 
 
-class TriviaQuiz(OVOSCommonPlaybackSkill):
+class TriviaQuiz(Asking, ConversationalSkill, OVOSCommonPlaybackSkill):
     """A common play skill too: OCP takes every "play ...", so "let's play trivia"
     comes here through OCP's search, as a game (MediaType.GAME)."""
 
@@ -130,12 +135,26 @@ class TriviaQuiz(OVOSCommonPlaybackSkill):
         if sid is not None and sid in state["requested"]:
             raise QuizStopped()
 
-    def _ask(self, *args, **kwargs):
-        kwargs.setdefault("num_retries", ASK_RETRIES)
+    def _ask(self, dialog="", data=None, num_retries=ASK_RETRIES, end_on_no_answer=True, **_):
+        """Ask and wait for the answer through converse (asking.py), and end
+        the quiz/lesson once stop was requested - before asking, and after
+        the (then woken) wait.
+
+        Listens at most num_retries more times for an answer, and when there
+        is still none (or the user said "cancel"), ends the quiz via
+        QuizAbandoned instead of asking the next question.
+        end_on_no_answer=False is for prompts where silence means "go on"."""
         self._raise_if_stopped()
-        response = self.get_response(*args, **kwargs)
+        message = getattr(self._stop_state()["local"], "message", None) or Message("")
+        response = self.listen_for_answer(dialog=dialog, data=data, num_retries=num_retries, message=message)
         self._raise_if_stopped()
-        if response is None:
+        if response:
+            try:
+                if self.voc_match(response, "cancel"):
+                    response = None
+            except Exception:  # no cancel words for this language
+                pass
+        if response is None and end_on_no_answer:
             raise QuizAbandoned()
         return response
 
@@ -146,13 +165,7 @@ class TriviaQuiz(OVOSCommonPlaybackSkill):
         state = self._stop_state()
         if session.session_id in state["active"]:
             state["requested"].add(session.session_id)
-            self.bus.emit(Message("mycroft.skills.abort_question",
-                                  {"skill_id": self.skill_id},
-                                  {"session": session.serialize(),
-                                   "skill_id": self.skill_id}))
-            validated = getattr(self, "_OVOSSkill__validated_responses", None)
-            if isinstance(validated, dict):
-                validated[session.session_id] = None
+            self.wake(session.session_id)   # a question waiting right now ends at once
             return True
         return False
 
@@ -209,8 +222,7 @@ class TriviaQuiz(OVOSCommonPlaybackSkill):
         """OCP's own stop ("stop" while OCP thinks we play): end every round."""
         state = self._stop_state()
         state["requested"].update(state["active"])
-        if state["active"]:
-            self.bus.emit(Message("mycroft.skills.abort_question", {"skill_id": self.skill_id}))
+        self.wake()
 
     def _ocp_stopped(self):
         """Tell OCP the round is over, so "next", "pause" and "play" are its own again."""

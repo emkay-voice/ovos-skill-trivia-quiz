@@ -28,7 +28,7 @@ Q3 = {"id": "capital:Q90", "category": "geography", "kind": "capital", "subject"
 
 
 def play(skill, questions, *answers, category=None):
-    skill.get_response = MagicMock(side_effect=list(answers))
+    skill.listen_for_answer = MagicMock(side_effect=list(answers))
     with patch.object(T, "pick_round", return_value=questions) as pick:
         if category:
             skill.handle_play_category(msg(category=category, utterance=f"{category} trivia"))
@@ -38,7 +38,7 @@ def play(skill, questions, *answers, category=None):
 
 
 def asked(skill):
-    return [c[1]["data"] for c in skill.get_response.call_args_list]
+    return [c[1]["data"] for c in skill.listen_for_answer.call_args_list]
 
 
 def test_a_round(skill):
@@ -75,12 +75,12 @@ def test_category_round(skill):
 
 
 def test_unknown_category(skill):
-    skill.get_response = MagicMock()
+    skill.listen_for_answer = MagicMock()
     skill.handle_play_category(msg(category="cheese", utterance="cheese trivia"))
     assert said(skill) == ["category_not_understood"]
     data = skill.speak_dialog.call_args[0][1]
     assert data["categories"].endswith("or Emkay")
-    skill.get_response.assert_not_called()
+    skill.listen_for_answer.assert_not_called()
 
 
 def test_danish_round(danish):
@@ -97,15 +97,15 @@ def test_danish_category(danish):
 
 def test_round_length_from_settings(monkeypatch):
     s = make_skill(monkeypatch, settings={"questions_per_round": 5})
-    s.get_response = MagicMock(return_value="a")
+    s.listen_for_answer = MagicMock(return_value="a")
     s.handle_play(msg())
-    assert s.get_response.call_count == 5
+    assert s.listen_for_answer.call_count == 5
     s = make_skill(monkeypatch, settings={"questions_per_round": "lots"})
     assert s._round_length() == 10
 
 
 def test_questions_are_remembered_between_rounds(skill):
-    skill.get_response = MagicMock(return_value="a")
+    skill.listen_for_answer = MagicMock(return_value="a")
     skill.handle_play(msg())
     first = list(skill._recent)
     assert len(first) == 10
@@ -115,7 +115,7 @@ def test_questions_are_remembered_between_rounds(skill):
 
 def test_no_answer_ends_the_round(skill):
     play(skill, [Q1, Q2], None)
-    assert skill.get_response.call_count == 1
+    assert skill.listen_for_answer.call_count == 1
     assert "quiz_no_answer" in said(skill)
     assert not any(d.startswith("finished") for d in said(skill))
 
@@ -129,10 +129,10 @@ def test_stop(skill):
         assert skill.can_stop(m)
         skill.stop_session(Session("s1"))
         return None
-    skill.get_response = MagicMock(side_effect=answer)
+    skill.listen_for_answer = MagicMock(side_effect=answer)
     with patch.object(T, "pick_round", return_value=[Q1, Q2]):
         skill.handle_play(m)
-    assert skill.get_response.call_count == 1
+    assert skill.listen_for_answer.call_count == 1
     assert "quiz_no_answer" not in said(skill)
     assert not skill.can_stop(m)
 

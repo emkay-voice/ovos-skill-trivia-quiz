@@ -29,6 +29,12 @@ import threading
 from ovos_bus_client.message import Message
 from ovos_bus_client.session import SessionManager
 
+try:
+    from ovos_bus_client.message import dig_for_message
+except ImportError:  # older ovos-bus-client
+    def dig_for_message():
+        return None
+
 #: Seconds to wait for an answer before listening once more.
 ANSWER_WAIT = 20
 
@@ -42,7 +48,9 @@ def session_id(message):
 
 class Asking:
     """Mixed into a ConversationalSkill. The skill calls listen_for_answer()
-    where it used to call get_response(), and wake(session_id) on stop."""
+    where it used to call get_response() (ask_yes_no() for ask_yesno()),
+    and wake() on stop. A skill with its own converse() asks answer_wanted()
+    and take_answer() first."""
 
     def _waiters(self):
         waiters = self.__dict__.get("_asking_waiters")
@@ -57,8 +65,11 @@ class Asking:
         """Say the question and wait for the next thing the user says.
         Returns it, or None when nothing came after num_retries more
         listening windows, or when wake() ended the wait."""
+        message = message or dig_for_message()
+        # asked outside a handler (a thread of the skill's own): the answer may
+        # come from whichever session, as there is no telling which one asked
+        sid = session_id(message) if message is not None else "*"
         message = message or Message("")
-        sid = session_id(message)
         waiter = self._waiter(sid)
         waiter["answer"] = None
         waiter["event"].clear()
@@ -79,6 +90,17 @@ class Asking:
             return waiter["answer"]
         finally:
             waiter["open"] = False
+
+    def ask_yes_no(self, dialog, data=None, message=None):
+        """ask_yesno() through converse: "yes", "no", what else was said, or None."""
+        response = self.listen_for_answer(dialog=dialog, data=data, num_retries=0, message=message)
+        if not response:
+            return None
+        try:
+            answer = self._get_yesno_engine().yes_or_no(question=dialog, response=response, lang=self.lang)
+        except Exception:  # no yes/no engine in this ovos-workshop
+            answer = None
+        return "yes" if answer is True else "no" if answer is False else response
 
     def _answer_wait(self):
         try:
@@ -108,16 +130,34 @@ class Asking:
 
     # -- converse: ovos-core asks the active skills first ---------------------
 
-    def can_converse(self, message=None):
-        waiter = self._waiters().get(session_id(message))
-        return bool(waiter and waiter["open"])
+    def _open_waiter(self, message):
+        waiters = self._waiters()
+        for key in (session_id(message), "*"):
+            waiter = waiters.get(key)
+            if waiter and waiter["open"]:
+                return waiter
+        return None
 
-    def converse(self, message=None):
-        waiter = self._waiters().get(session_id(message))
+    def is_asking(self):
+        """A question is waiting for its answer (in any session)."""
+        return any(w["open"] for w in self._waiters().values())
+
+    def answer_wanted(self, message=None):
+        return self._open_waiter(message) is not None
+
+    def take_answer(self, message=None):
+        """Hand what was said to the question waiting for it; False if none waits."""
+        waiter = self._open_waiter(message)
         utterances = (message.data.get("utterances") if message else None) or []
-        if not (waiter and waiter["open"] and utterances and utterances[0]):
+        if not (waiter and utterances and utterances[0]):
             return False
         waiter["answer"] = utterances[0]
         waiter["open"] = False
         waiter["event"].set()
         return True
+
+    def can_converse(self, message=None):
+        return self.answer_wanted(message)
+
+    def converse(self, message=None):
+        return self.take_answer(message)

@@ -27,8 +27,9 @@ import threading
 
 from ovos_bus_client.message import Message
 from ovos_bus_client.session import SessionManager
-from ovos_workshop.decorators import intent_handler
-from ovos_workshop.skills import OVOSSkill
+from ovos_utils.ocp import MediaEntry, MediaType, PlaybackType, PlayerState, Playlist
+from ovos_workshop.decorators import intent_handler, ocp_featured_media, ocp_search
+from ovos_workshop.skills.common_play import OVOSCommonPlaybackSkill
 from numtag import Reason, UnsupportedLanguageError, tag_numbers
 
 from . import trivia as T
@@ -65,14 +66,14 @@ def stoppable(handler):
     """Marks an intent handler as stoppable: while it runs, can_stop()
     answers True for its session, and a stop for that session ends it."""
     @functools.wraps(handler)
-    def wrapper(self, message):
+    def wrapper(self, message, *args):
         sid = _session_id(message)
         state = self._stop_state()
         state["active"].add(sid)
         state["requested"].discard(sid)
         state["local"].sid = sid
         try:
-            return handler(self, message)
+            return handler(self, message, *args)
         except QuizStopped:
             self.log.info(f"stopped in session {sid}")
         except QuizAbandoned:
@@ -99,7 +100,18 @@ def question_picture(question_text, category_name, category, options, picked=Non
     return body + choices(options, top=180, picked=picked, correct=correct, size=19)
 
 
-class TriviaQuiz(OVOSSkill):
+ICON = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-trivia-quiz/main/icon.png"
+
+
+class TriviaQuiz(OVOSCommonPlaybackSkill):
+    """A common play skill too: OCP takes every "play ...", so "let's play trivia"
+    comes here through OCP's search, as a game (MediaType.GAME)."""
+
+    def __init__(self, *args, **kwargs):
+        kwargs.setdefault("supported_media", list(MediaType))   # OCP may not know it is a game
+        kwargs.setdefault("skill_voc_filename", "trivia_skill")
+        kwargs.setdefault("skill_icon", ICON)
+        super().__init__(*args, playback_handler=self._ocp_play, **kwargs)
 
     # ------------------------------------------------------------------
     # Stop support (session-scoped) - as in the *-practice skills
@@ -146,6 +158,66 @@ class TriviaQuiz(OVOSSkill):
 
     def initialize(self):
         self._recent = []  # ids of questions asked lately, newest last
+
+    # ------------------------------------------------------------------
+    # OCP: "play trivia", "lad os spille quiz"
+    # ------------------------------------------------------------------
+
+    def _title(self):
+        return (self.__dict__.get("skill_aliases") or ["Trivia Quiz"])[0]
+
+    def _entry(self, category, confidence):
+        return MediaEntry(uri=f"trivia:{category or ''}", title=self._title(), image=ICON,
+                          skill_icon=ICON, playback=PlaybackType.SKILL, media_type=MediaType.GAME,
+                          match_confidence=confidence)
+
+    @ocp_search()
+    def search_trivia(self, phrase, media_type=MediaType.GENERIC):
+        """"play trivia", "play a geography quiz" -> a round (of that category)."""
+        if not self.voc_match(phrase, "trivia_skill"):
+            return []
+        game = media_type in (MediaType.GAME, MediaType.GENERIC)
+        return [self._entry(self._category(phrase), 100 if game else 80)]
+
+    @ocp_featured_media()
+    def featured_trivia(self):
+        playlist = Playlist(title=self._title(), image=ICON, skill_icon=ICON,
+                            playback=PlaybackType.SKILL, media_type=MediaType.GAME, match_confidence=100)
+        playlist.add_entry(self._entry(None, 100))
+        return playlist
+
+    def _ocp_play(self, message=None):
+        """OCP calls this and then marks the player PLAYING, so the round runs in
+        its own thread and tells OCP when it is over."""
+        message = message or Message("")
+        uri = (message.data or {}).get("uri") or ((message.data or {}).get("media") or {}).get("uri") or ""
+        category = uri.split(":", 1)[1] if uri.startswith("trivia:") else ""
+        category = category if category in T.CATEGORIES else None
+        threading.Thread(target=self._ocp_thread, args=(message, category), daemon=True).start()
+
+    def _ocp_thread(self, message, category):
+        try:
+            self._ocp_round(message, category)
+        finally:
+            self._ocp_stopped()
+
+    @stoppable
+    def _ocp_round(self, message, category=None):
+        self._play(category)
+
+    def stop(self):
+        """OCP's own stop ("stop" while OCP thinks we play): end every round."""
+        state = self._stop_state()
+        state["requested"].update(state["active"])
+        if state["active"]:
+            self.bus.emit(Message("mycroft.skills.abort_question", {"skill_id": self.skill_id}))
+
+    def _ocp_stopped(self):
+        """Tell OCP the round is over, so "next", "pause" and "play" are its own again."""
+        playing = getattr(self, "_playing", None)
+        if playing is not None and playing.is_set():
+            playing.clear()
+            self.bus.emit(Message("ovos.common_play.player.state", {"state": PlayerState.STOPPED}))
 
     # ------------------------------------------------------------------
     # The screen

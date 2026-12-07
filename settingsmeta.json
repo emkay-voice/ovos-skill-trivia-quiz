@@ -22,6 +22,21 @@
             "value": "true"
           }
         ]
+      },
+      {
+        "name": "Answers",
+        "fields": [
+          {
+            "name": "answer_seconds",
+            "type": "number",
+            "label": "Time to think (seconds)",
+            "value": "30"
+          },
+          {
+            "type": "label",
+            "label": "How long it waits quietly for an answer – listening without the wake word – before a kind reminder."
+          }
+        ]
       }
     ]
   }

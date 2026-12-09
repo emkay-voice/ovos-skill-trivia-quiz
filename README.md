@@ -1,4 +1,4 @@
-# <img src='icon.png' card_color='#F39C12' width='50' height='50' style='vertical-align:bottom'/> Trivia Quiz
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-trivia-quiz/main/icon.png' card_color='#F39C12' width='50' height='50' style='vertical-align:bottom'/> Trivia Quiz
 
 A general-knowledge game: a round of ten questions about art, books, music,
 geography, nature, everyday things and Emkay itself. Each question has
@@ -10,7 +10,7 @@ Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS.
 [![Build](https://github.com/emkay-voice/ovos-skill-trivia-quiz/actions/workflows/publish.yml/badge.svg)](https://github.com/emkay-voice/ovos-skill-trivia-quiz/actions/workflows/publish.yml)
 [![PyPI version](https://img.shields.io/pypi/v/ovos-skill-trivia-quiz.svg)](https://pypi.org/project/ovos-skill-trivia-quiz/)
 
-<p align="center"><img src="docs/screens.svg" width="900" alt="Five screens: an art question with options A, B, C; the same with the right answer green; a nature question where A was picked and B was right; an Emkay question; the score, 9 of 10."></p>
+<p align="center"><img src="https://raw.githubusercontent.com/emkay-voice/ovos-skill-trivia-quiz/main/docs/screens.svg" width="900" alt="Five screens: an art question with options A, B, C; the same with the right answer green; a nature question where A was picked and B was right; an Emkay question; the score, 9 of 10."></p>
 
 ## Examples
 

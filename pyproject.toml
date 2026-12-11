@@ -21,7 +21,7 @@ classifiers = [
     "Topic :: Games/Entertainment",
 ]
 dependencies = [
-    "ovos-patient-listening>=0.1.0a1",
+    "ovos-patient-listening>=0.2.0",
     "ovos-workshop>=0.0.15,<10.0.0",
     "numtag>=0.19.0a1",
 ]

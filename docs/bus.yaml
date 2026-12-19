@@ -1,0 +1,9 @@
+# The bus messages this repo sends and hears – read by the Emkay technical manual
+# (emkay.ai/technical-manual), format: github.com/emkay-voice/design/blob/main/guide/bus.md
+
+emits:
+  mycroft.mic.listen:
+    when: say the question and wait for the next thing the user says, listening without the wake word
+  ovos.common_play.player.state:
+    when: tell OCP the round is over, so "next", "pause" and "play" are its own again
+    data: '{state}'

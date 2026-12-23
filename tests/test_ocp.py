@@ -40,8 +40,10 @@ def test_danish_search(monkeypatch):
 
 def test_every_language_has_ocp_words():
     from pathlib import Path
+
+    from test_locale import LANGS
     root = Path(__file__).resolve().parents[1] / "locale"
-    for lang in root.iterdir():
+    for lang in (root / name for name in LANGS):
         assert (lang / "trivia_skill.voc").read_text().strip(), lang.name
 
 

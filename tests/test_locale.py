@@ -22,17 +22,15 @@ from pathlib import Path
 import pytest
 
 LOCALE = Path(__file__).resolve().parents[1] / "locale"
-LANGS = sorted(p.name for p in LOCALE.iterdir())
+#: Emkay's languages (emkay-voice/design's languages.json) have every text. Other
+#: languages come one file at a time from OVOS Localize, so they may be partial.
+LANGS = ["ca-ES", "da-DK", "de-DE", "en-US", "es-ES", "eu-ES", "fr-FR", "gl-ES", "it-IT", "nb-NO", "nl-NL",
+         "pt-BR", "pt-PT", "sv-SE"]
 EN = LOCALE / "en-US"
 
 
 def fields(path):
     return {f for line in path.read_text(encoding="utf-8").splitlines() for f in re.findall(r"\{(\w+)\}", line)}
-
-
-def test_all_emkay_languages():
-    assert LANGS == ["ca-ES", "da-DK", "de-DE", "en-US", "es-ES", "eu-ES", "fr-FR", "gl-ES",
-                     "it-IT", "nb-NO", "nl-NL", "pt-BR", "pt-PT", "sv-SE"]
 
 
 @pytest.mark.parametrize("lang", LANGS)
